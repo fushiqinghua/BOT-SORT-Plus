@@ -1,6 +1,6 @@
 # G：基于可靠性评估的自适应相机运动补偿与关联保护
 
-最终 G_core = adaptive GMC + dual_low。R 为 G/B 联合长间隔保护，R5 八因子组合中关闭，Final 含 R。原生 KF 不变；不是 IR GMC、图像去模糊、三维运动估计或新 LightGlue 模型。此处为论文阅读快照，不是独立运行包。原始位置与 Git blob 在 [manifest](manifest.json)，集成见 [公共实现](../common/README.md)。
+最终 G_core = adaptive GMC + dual_low。R 为 G/B 联合长间隔保护，R5 三因子八组组合中关闭，Final 含 R。原生 KF 不变；不是 IR GMC、图像去模糊、三维运动估计或新 LightGlue 模型。此处为论文阅读快照，不是独立运行包。原始位置与 Git blob 在 [manifest](manifest.json)，集成见 [公共实现](../common/README.md)。
 
 ## 实现入口
 - [frozen_gmc.py](code/frozen_gmc.py)：POLICY、foreground_free、heldout、residual、Matcher；原生像素坐标、前景屏蔽、4×4空间分区、留出 LK 双向光流验证、SuperPoint+LightGlue。

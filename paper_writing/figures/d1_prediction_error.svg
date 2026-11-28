@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="680" height="430" viewBox="0 0 680 430" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="450" viewBox="0 0 680 450" role="img" aria-labelledby="title desc">
 <title id="title">D1 距最近真实观测的间隔与中心误差中位数</title>
 <desc id="desc">依据冻结 B_early_moderate 在 30 段上同一身份可配对样本分桶统计。预测误差 1.097, 1.625, 2.273, 14.157, 22.783 像素；检测误差 0.985, 0.879, 0.820, 0.818, 0.844 像素。折线连接离散桶，不是连续拟合。</desc>
-<rect width="680" height="430" fill="#fff"/>
+<rect width="680" height="450" fill="#fff"/>
 <g font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif" fill="#202a37">
 <text x="340" y="32" text-anchor="middle" font-size="19" font-weight="600">D1：预测与检测中心误差</text>
 <text x="340" y="53" text-anchor="middle" font-size="12" fill="#546477">B_early_moderate · 同身份可配对轨迹帧</text>
@@ -13,12 +13,12 @@
 <line x1="68" x2="612" y1="68" y2="68" stroke="#dee5eb" stroke-dasharray="4 3"/><text x="58" y="72" font-size="12" text-anchor="end">25</text>
 <path d="M68 68 V318 H612" stroke="#536577" fill="none"/>
 <text transform="translate(20 192) rotate(-90)" text-anchor="middle" font-size="13">中心误差中位数 / px</text>
-<text x="102" y="338" text-anchor="middle" font-size="13">1</text>
-<text x="216" y="338" text-anchor="middle" font-size="13">2–3</text>
-<text x="330" y="338" text-anchor="middle" font-size="13">4–10</text>
-<text x="444" y="338" text-anchor="middle" font-size="13">11–30</text>
-<text x="558" y="338" text-anchor="middle" font-size="13">≥31</text>
-<text x="340" y="366" text-anchor="middle" font-size="14">距最近一次真实观测的帧数（离散分桶）</text>
+<text x="102" y="352" text-anchor="middle" font-size="13">1</text>
+<text x="216" y="352" text-anchor="middle" font-size="13">2–3</text>
+<text x="330" y="352" text-anchor="middle" font-size="13">4–10</text>
+<text x="444" y="352" text-anchor="middle" font-size="13">11–30</text>
+<text x="558" y="352" text-anchor="middle" font-size="13">≥31</text>
+<text x="340" y="378" text-anchor="middle" font-size="14">距最近一次真实观测的帧数（离散分桶）</text>
 <path d="M102 307.03 L216 301.75 L330 295.27 L444 176.43 L558 90.17" stroke="#365b83" stroke-width="2.5" fill="none"/>
 <path d="M102 308.15 L216 309.21 L330 309.8 L444 309.82 L558 309.56" stroke="#b06d36" stroke-width="2.5" fill="none"/>
 <circle cx="102" cy="307.03" r="4" fill="#365b83"/><text x="102" y="295.03" font-size="12" text-anchor="middle" fill="#365b83">1.097</text>
@@ -31,6 +31,6 @@
 <circle cx="330" cy="309.8" r="3.5" fill="#b06d36"/><text x="330" y="329.8" text-anchor="middle" font-size="11" fill="#b06d36">0.820</text>
 <circle cx="444" cy="309.82" r="3.5" fill="#b06d36"/><text x="444" y="329.82" text-anchor="middle" font-size="11" fill="#b06d36">0.818</text>
 <circle cx="558" cy="309.56" r="3.5" fill="#b06d36"/><text x="558" y="329.56" text-anchor="middle" font-size="11" fill="#b06d36">0.844</text>
-<line x1="195" x2="219" y1="392" y2="392" stroke="#365b83" stroke-width="2.5"/><text x="227" y="396" font-size="13">预测</text><line x1="340" x2="364" y1="392" y2="392" stroke="#b06d36" stroke-width="2.5"/><text x="372" y="396" font-size="13">检测</text>
-<text x="340" y="417" text-anchor="middle" font-size="10" fill="#546477">来源：v0.4 D1，原 Word 数据重绘；不是独立测试或连续误差模型。</text>
+<line x1="195" x2="219" y1="404" y2="404" stroke="#365b83" stroke-width="2.5"/><text x="227" y="408" font-size="13">预测</text><line x1="340" x2="364" y1="404" y2="404" stroke="#b06d36" stroke-width="2.5"/><text x="372" y="408" font-size="13">检测</text>
+<text x="340" y="435" text-anchor="middle" font-size="10" fill="#546477">来源：v0.4 D1，原 Word 数据重绘；不是独立测试或连续误差模型。</text>
 </g></svg>
