@@ -1,0 +1,60 @@
+{
+  "snapshot_commit": "c739cc84a37d9073219d6bebd0e2f8b0afb023d2",
+  "scope": "read-only snapshots for thesis writing; original repository paths remain canonical; not standalone package",
+  "files": [
+    {
+      "dest": "paper_writing/modules/B/code/recovery.py",
+      "src": "botsort_plus/recovery.py",
+      "sha": "5afea3d4d901f7a946ed1771db9407f7c80def74"
+    },
+    {
+      "dest": "paper_writing/modules/B/code/candidates.py",
+      "src": "botsort_plus/candidates.py",
+      "sha": "cd024f8a38a205a6b91509dfb3882214fe244b7e"
+    },
+    {
+      "dest": "paper_writing/modules/B/code/geometry.py",
+      "src": "botsort_plus/geometry.py",
+      "sha": "816e2854f0476654455aebe1fbc40dc2d6845871"
+    },
+    {
+      "dest": "paper_writing/modules/B/code/B_early_moderate.json",
+      "src": "configs/botsort_plus/B_early_moderate.json",
+      "sha": "fcedb6a738acd9aabc9113271e8da5bde2565731"
+    },
+    {
+      "dest": "paper_writing/modules/B/code/appearance.py",
+      "src": "botsort_plus/appearance.py",
+      "sha": "b53d4f184ba93667e1c54e111f03d16d797132ea"
+    },
+    {
+      "dest": "paper_writing/modules/B/experiments/historical_all_methods.csv",
+      "src": "results/vttiny/iterations/v0.3-c2-identity/03-b-recovery/evidence/all_methods.csv",
+      "sha": "d8240f4145efdebfb80c4a1d0e6fede7cbc5d26e"
+    },
+    {
+      "dest": "paper_writing/modules/B/experiments/historical_early_counts.json",
+      "src": "results/vttiny/iterations/v0.3-c2-identity/03-b-recovery/evidence/early_counts.json",
+      "sha": "20c5cf633776606d0689685a60008b9eceaf1f17"
+    },
+    {
+      "dest": "paper_writing/modules/B/experiments/D1_paired_by_group.csv",
+      "src": "results/vttiny/iterations/v0.4-motion-blur/D1_paired_by_group.csv",
+      "sha": "987a07186b38d0b4af6b45fa1b258b1d7883554a"
+    },
+    {
+      "dest": "paper_writing/modules/B/experiments/D3_recovery_windows.csv",
+      "src": "results/vttiny/iterations/v0.4-motion-blur/D3_recovery_windows.csv",
+      "sha": "6d3c4aae61e99cee472216cb253a1a23419aa92f"
+    }
+  ],
+  "unavailable": [],
+  "derived": [
+    {
+      "dest": "paper_writing/modules/B/experiments/conditional_effects_B.csv",
+      "src": "results/vttiny/thesis-finalization/r5/a-factorial/report/conditional_effects.csv",
+      "source_blob": "32c790d66babfc145beac5c21e9b446822ba1e47",
+      "transform": "keep header and factor=B rows, remove BOM, normalize LF"
+    }
+  ]
+}

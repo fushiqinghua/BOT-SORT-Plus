@@ -1,0 +1,58 @@
+{
+  "snapshot_commit": "c739cc84a37d9073219d6bebd0e2f8b0afb023d2",
+  "evidence_commit": "fb3f6967d010633af95fd3bf6ac14b86bc30e0fb",
+  "scope": "copied full-precision source CSVs; source directory unchanged; earlier compiled evidence tables remain at docs/botsort_plus/thesis_writing/EVIDENCE_TABLES.md (relative links there remain valid)",
+  "files": [
+    {
+      "dest": "paper_writing/experiments/factorial.csv",
+      "src": "results/vttiny/thesis-finalization/r5/a-factorial/report/factorial.csv",
+      "sha": "64e1f26cb2aadf133d5b2e26d57dc3d01aeaf58a"
+    },
+    {
+      "dest": "paper_writing/experiments/conditional_effects.csv",
+      "src": "results/vttiny/thesis-finalization/r5/a-factorial/report/conditional_effects.csv",
+      "sha": "32c790d66babfc145beac5c21e9b446822ba1e47"
+    },
+    {
+      "dest": "paper_writing/experiments/interactions.csv",
+      "src": "results/vttiny/thesis-finalization/r5/a-factorial/report/interactions.csv",
+      "sha": "15c23a13b3b5d5fe5d56ee090431b14acf2498d4"
+    },
+    {
+      "dest": "paper_writing/experiments/grouped_sensitivity.csv",
+      "src": "results/vttiny/thesis-finalization/r5/d-sensitivity/report/grouped_sensitivity.csv",
+      "sha": "5290169abc4e2fe0f83553e9ea6c5620dbc46404"
+    },
+    {
+      "dest": "paper_writing/experiments/t4_comparison.csv",
+      "src": "results/vttiny/thesis-finalization/r6/report/t4_comparison.csv",
+      "sha": "7cdebf333194a4513afe146d5a61146ede3d15c6"
+    },
+    {
+      "dest": "paper_writing/experiments/f8_difficulty_strata.csv",
+      "src": "results/vttiny/thesis-finalization/r6/report/f8_difficulty_strata.csv",
+      "sha": "36b14034809f6d851389ab478c421244f0d63d8b"
+    },
+    {
+      "dest": "paper_writing/experiments/case_events.csv",
+      "src": "results/vttiny/thesis-finalization/r7/case_events.csv",
+      "sha": "0553dfcab42eb48d25139e47c73af5958bd71239"
+    },
+    {
+      "dest": "paper_writing/experiments/case_index.csv",
+      "src": "results/vttiny/thesis-finalization/r7/case_index.csv",
+      "sha": "a81814aaecd4b23f7c934b51c1e58d677da2a013"
+    },
+    {
+      "dest": "paper_writing/experiments/t5_runtime.csv",
+      "src": "results/vttiny/thesis-finalization/r8/report/t5_runtime.csv",
+      "sha": "9ee3d0cbfdb2a0734a77a144b81360e225c9bcd5"
+    },
+    {
+      "dest": "paper_writing/experiments/t5_method_deltas.csv",
+      "src": "results/vttiny/thesis-finalization/r8/report/t5_method_deltas.csv",
+      "sha": "4d6d3a07dc4101ca0e6a9b5fab5edb22d25759c8"
+    }
+  ],
+  "unavailable": []
+}

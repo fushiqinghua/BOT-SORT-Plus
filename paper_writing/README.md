@@ -1,0 +1,25 @@
+# 海上落水目标跟踪 · 论文写作素材库
+
+**分支：paper_writing｜阶段：研究素材整理，未开始撰写论文初稿。**
+
+本分支由 `research/vttiny-thesis-finalization` 的 `c739cc84a37d9073219d6bebd0e2f8b0afb023d2` 冻结派生，完整继承已验证 B/G/W 原始实现、运行协议、R5–R8 原始归档及已复核数值底稿。实验证据锁定 `fb3f6967d010633af95fd3bf6ac14b86bc30e0fb`；历史执行代码源提交 `6451312bf8c96d66291cf3a850d9f1770998331c`。本分支用于后续论文写作上下文，不再开展算法搜索或直接改动生产代码；TCMO 仍在独立研究分支，未经验证不合并。
+
+## 从这里开始（新会话优先读取）
+| 素材 | 入口 | 当前状态 |
+|---|---|---|
+| 01 引言、研究意义与问题定位 | [01_introduction.md](materials/01_introduction.md) | 已完成 Word→Markdown，保留 E01–E16 |
+| 02 方法素材 | [公共集成](modules/common/README.md)、[G](modules/G/README.md)、[W](modules/W/README.md)、[B](modules/B/README.md) | 已归并源码副本、真实参数、关键实现边界；深入数学推导/伪代码待下一批 |
+| 03 实验素材 | [实验总览](experiments/README.md)、[完整数值底稿](../docs/botsort_plus/thesis_writing/EVIDENCE_TABLES.md) | 全因子、各模块内部消融、阈值强对照、横向比较、分层、效率已索引 |
+| 04 可视化素材 | [图表入口](figures/README.md) | 已有 F5–F10 源图与数据保留；真实图卡需本地、正式方法图待整理 |
+
+## 文件组织
+- `modules/G|W|B/code/`：实际源码及配置的冻结阅读副本；`experiments/`（每模块内）：实际历史与最终消融的原始 CSV/JSON 和本模块四个条件增量。
+- `modules/common/code/`：原始集成、调用链、配置、评测、R5/R8 复现源码的阅读副本。
+- 各目录 `manifest.json` 保留快照提交、原始路径、Git blob SHA、整理后的路径。原表及源码通过原 blob 引用，派生条件表另注明过滤规则，禁止把副本当作新的独立实现或另一次实验。
+- 原仓库 `botsort_plus/`、`tools/`、`experiments/`、`configs/` 仍是实际执行代码；原 `results/vttiny/` 仍是完整原始结果。阅读副本中相对导入和短文件名可能不兼容，**只从原目录运行复现，不执行本目录副本**。
+- [R5–R8 原始归档](../results/vttiny/thesis-finalization/README.md)、[继承时的原 README](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/c739cc84a37d9073219d6bebd0e2f8b0afb023d2/README.md)。
+
+## 必须保留的科学口径
+N=原生 BoT-SORT+RGB ReID+SOF；G=adaptive GMC+dual_low，R=长间隔重连额外保护；B=B_early_moderate；W=W0；Final=B+G+R+W0（原生 low=.10）。历史 BG/evidence_both=BG_R，不等同无 R 的 BG_core。B/G/W 后端不直接使用独立 IR，前端固定 RGB-T 检测。实际顺序原生/G→B及正常起轨→W→最终整理，G→W→B 只表示问题层次。三模块最终质量比较以 30 段12590帧、179772有效 RGB GT实例、全类别 pooled 的 TrackEval COMBINED_SEQ 为准；官方测试划分已用于开发，不是盲测。
+Final 相对 N：HOTA +1.1731、IDF1 +1.7864 pp、FN −2921、IDSW −70，FP +3126、MOTA −0.0751 pp。W0 对 .075/.05 降阈值并非全面占优，必须保留强对照。G 的独立与条件换号收益、B 的主要收益与 FP 代价、W 的状态反馈及边界见模块入口。R7 原图卡/完整 GT/MOT/权重/缓存不公开；R8 仅服务器测量，NX 未实测。
+后续整理优先详细方法，再组织实验解读和论文图表；只在用户提出正式写作后开始论文正文。任何新增结论均应重新读取固定 commit 的原表与源码，不以历史口头总结替代证据。

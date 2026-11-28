@@ -1,0 +1,100 @@
+{
+  "snapshot_commit": "c739cc84a37d9073219d6bebd0e2f8b0afb023d2",
+  "scope": "read-only thesis snapshots; W0 active; W1-W3 and emit-only/relaxed-anchor are comparison mechanisms, not final",
+  "files": [
+    {
+      "dest": "paper_writing/modules/W/code/r41_online.py",
+      "src": "tools/research/wem_r41/online.py",
+      "sha": "3a998ecd6177e562827c4d2999d7669b7f3bd531"
+    },
+    {
+      "dest": "paper_writing/modules/W/code/r4_online.py",
+      "src": "tools/research/vttiny_wem_r4/online.py",
+      "sha": "6918f8f35d9e702d3874aed19efc98348ef8bd88"
+    },
+    {
+      "dest": "paper_writing/modules/W/code/r31_engine.py",
+      "src": "tools/research/wem_r31/engine.py",
+      "sha": "0e229fb2a77136239c7a8eddf00bbe32779821d4"
+    },
+    {
+      "dest": "paper_writing/modules/W/code/capture.py",
+      "src": "tools/research/vttiny_wem_r3/observer/capture.py",
+      "sha": "0c912f7e37eae7ce10042b6985582c00ff43d659"
+    },
+    {
+      "dest": "paper_writing/modules/W/code/score_features.py",
+      "src": "tools/research/vttiny_wem_r3/score_features.py",
+      "sha": "426b951e86cfdab2f43ac4f937aef08c63e1ddbc"
+    },
+    {
+      "dest": "paper_writing/modules/W/code/r42_online.py",
+      "src": "tools/research/wem_r42/online.py",
+      "sha": "0d08bd9a4d326630922ec642991746c4ef2096f4"
+    },
+    {
+      "dest": "paper_writing/modules/W/code/wem_r4_1_protocol.json",
+      "src": "configs/research/wem_r4_1_protocol.json",
+      "sha": "1619f271c185206ff877896843ec0e2419ad722a"
+    },
+    {
+      "dest": "paper_writing/modules/W/code/wem_r4_2_protocol.json",
+      "src": "configs/research/wem_r4_2_protocol.json",
+      "sha": "3e9e47166cf481ebbb43e7fb2d63fb91447c7354"
+    },
+    {
+      "dest": "paper_writing/modules/W/experiments/r41_comparison.csv",
+      "src": "results/vttiny/wem_r4_1/full_20261128/report/comparison.csv",
+      "sha": "d66e4d527319c6eac20a4d950f775830f07a37df"
+    },
+    {
+      "dest": "paper_writing/modules/W/experiments/r41_component_deltas.csv",
+      "src": "results/vttiny/wem_r4_1/full_20261128/report/component_deltas.csv",
+      "sha": "092d100958e3cb7a222f4d38dfe87ccb6f9aadf5"
+    },
+    {
+      "dest": "paper_writing/modules/W/experiments/r42_comparison.csv",
+      "src": "results/vttiny/wem_r4_2/full_20261128/report/comparison.csv",
+      "sha": "f53d6d8b35f30b27764ba6c266b43edcb1e0c710"
+    },
+    {
+      "dest": "paper_writing/modules/W/experiments/r42_component_deltas.csv",
+      "src": "results/vttiny/wem_r4_2/full_20261128/report/component_deltas.csv",
+      "sha": "36c5a4fb37078be0b779dfcd17a4bb772ff211d1"
+    },
+    {
+      "dest": "paper_writing/modules/W/experiments/r42_exposure.csv",
+      "src": "results/vttiny/wem_r4_2/full_20261128/report/exposure.csv",
+      "sha": "546fabce72e4dc054392e81925430bb5d2920a99"
+    },
+    {
+      "dest": "paper_writing/modules/W/experiments/r5_threshold_tradeoff.csv",
+      "src": "results/vttiny/thesis-finalization/r5/b-threshold/report/threshold_tradeoff.csv",
+      "sha": "d152d1da5997270595d2a0d78fd677f96cc98c98"
+    },
+    {
+      "dest": "paper_writing/modules/W/experiments/r5_threshold_pairwise.csv",
+      "src": "results/vttiny/thesis-finalization/r5/b-threshold/report/pairwise.csv",
+      "sha": "0cc5440d818bea1da77901bc8fc5064994345a00"
+    },
+    {
+      "dest": "paper_writing/modules/W/experiments/r5_coverage_summary.json",
+      "src": "results/vttiny/thesis-finalization/r5/c-attribution/coverage_summary.json",
+      "sha": "10b1689645ee11d0d1f387b43f2989fa9b854b1c"
+    },
+    {
+      "dest": "paper_writing/modules/W/experiments/r5_gains_by_origin.csv",
+      "src": "results/vttiny/thesis-finalization/r5/c-attribution/gains_by_origin.csv",
+      "sha": "b28f318a54d1f1d087383c6e1163a6dd238f030f"
+    }
+  ],
+  "unavailable": [],
+  "derived": [
+    {
+      "dest": "paper_writing/modules/W/experiments/conditional_effects_W.csv",
+      "src": "results/vttiny/thesis-finalization/r5/a-factorial/report/conditional_effects.csv",
+      "source_blob": "32c790d66babfc145beac5c21e9b446822ba1e47",
+      "transform": "keep header and factor=W rows, remove BOM, normalize LF"
+    }
+  ]
+}

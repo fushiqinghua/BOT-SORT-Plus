@@ -1,0 +1,15 @@
+# 图表导航与后续工作（非最终论文图片）
+
+本目录只新增引言中 D1 图的 SVG 重绘，其余已有定量图在原归档中，直接链接，不重新绘制或改变图像证据。
+
+| 编号 | 已有文件及数值源 | 论文用途 |
+|---|---|---|
+| 引言 D1 | [D1 预测误差 SVG](d1_prediction_error.svg) · [源表](../modules/B/experiments/D1_paired_by_group.csv) | 间断观测问题定位，按间隔分桶的误差中位数 |
+| F5 | [PDF](../../results/vttiny/thesis-finalization/r5/t3-f5/f5_conditional_effects.pdf) · [数据](../../results/vttiny/thesis-finalization/r5/t3-f5/f5_data.csv) | 条件增量 |
+| F6 | [PDF](../../results/vttiny/thesis-finalization/r5/b-threshold/report/fn_fp_tradeoff.pdf) · [数据](../../results/vttiny/thesis-finalization/r5/b-threshold/report/figure_data.csv) | FP–FN 实测取舍，不虚构连续曲线 |
+| F7 | [PDF](../../results/vttiny/thesis-finalization/r5/d-sensitivity/report/f7_paired_delta_heatmap.pdf) · [数据](../../results/vttiny/thesis-finalization/r5/d-sensitivity/report/paired_per_sequence.csv) | 逐序列增量 |
+| F8 | [PDF](../../results/vttiny/thesis-finalization/r6/report/f8_difficulty_strata.pdf) · [数据](../experiments/f8_difficulty_strata.csv) | 困难目标分层覆盖与换号 |
+| F9 | [PDF](../../results/vttiny/thesis-finalization/r7/figures/F9_case_timelines.pdf) · [索引](../experiments/case_index.csv) | 公开的逐帧时间线，不是原图卡；原图卡在本地 |
+| F10 | [PDF](../../results/vttiny/thesis-finalization/r8/report/f10_runtime_latency.pdf) · [数据](../experiments/t5_runtime.csv) | 两类延迟测量 |
+
+F1–F4 正式方法图、B/G 真实场景正负图像补充、R7 本地图卡最终选图及配色统一留给第四阶段素材整理。禁止用示意图代替真实跟踪输出或将 IR 背景当作独立 IR 跟踪机制。引言中 D1 SVG 基于原 Word 表格的相同 5 个桶数值重新绘制，非原 PNG 像素副本。

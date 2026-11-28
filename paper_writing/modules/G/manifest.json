@@ -1,0 +1,70 @@
+{
+  "snapshot_commit": "c739cc84a37d9073219d6bebd0e2f8b0afb023d2",
+  "scope": "read-only thesis snapshots; R is joint protection, not pure G",
+  "files": [
+    {
+      "dest": "paper_writing/modules/G/code/frozen_gmc.py",
+      "src": "experiments/vttiny_gmc/native_botsort_gmc_factorial_v1/frozen_gmc.py",
+      "sha": "7a81b9aa94405a2e53f3f8469f431f9bca0bf403"
+    },
+    {
+      "dest": "paper_writing/modules/G/code/gmc_variants.py",
+      "src": "experiments/vttiny_gmc/native_botsort_gmc_factorial_v1/gmc_variants.py",
+      "sha": "9fc03bfff057d9da72b38ef70cced845b9f11af6"
+    },
+    {
+      "dest": "paper_writing/modules/G/code/camera.py",
+      "src": "experiments/vttiny_gmc/round3_joint/camera.py",
+      "sha": "ceb5088c307f4917c565542931a6bb6818c34fee"
+    },
+    {
+      "dest": "paper_writing/modules/G/code/worker.py",
+      "src": "experiments/vttiny_gmc/round3_joint/worker.py",
+      "sha": "1611bb7f5527cd7ca9fd539b9535ab763325a416"
+    },
+    {
+      "dest": "paper_writing/modules/G/code/reference.json",
+      "src": "experiments/vttiny_gmc/reference.json",
+      "sha": "bd3dd878692ad2fca2c4d1471f2b0eb331b6bfd0"
+    },
+    {
+      "dest": "paper_writing/modules/G/code/lost_camera_margin.py",
+      "src": "experiments/vttiny_gmc/b_gmc_recovery/forensics/lost_camera_margin.py",
+      "sha": "69c3291268d2437642f40a435485208a33ef675a"
+    },
+    {
+      "dest": "paper_writing/modules/G/experiments/t3_arms.csv",
+      "src": "results/vttiny/thesis-finalization/r5/t3-f5/t3_arms.csv",
+      "sha": "04f357f0fd599ee98e0e9540fad40b7a933d6d88"
+    },
+    {
+      "dest": "paper_writing/modules/G/experiments/t3_contrasts.csv",
+      "src": "results/vttiny/thesis-finalization/r5/t3-f5/t3_contrasts.csv",
+      "sha": "0225ba3d91dd75944ef9059e9728569820f8a4bf"
+    },
+    {
+      "dest": "paper_writing/modules/G/experiments/D2_frame_effect.csv",
+      "src": "results/vttiny/iterations/v0.4-motion-blur/D2_frame_effect.csv",
+      "sha": "784635ada039c7e1809863e5f516294f94330315"
+    },
+    {
+      "dest": "paper_writing/modules/G/experiments/gmc_factorial_by_sequence.csv",
+      "src": "results/vttiny/iterations/v0.4-motion-blur/gmc/02-factorial/full/analysis/metrics_by_sequence.csv",
+      "sha": "48189a16e5a7e3228fdd29e123fa651a2d09efa1"
+    },
+    {
+      "dest": "paper_writing/modules/G/experiments/dji0030_single_frame_intervention.csv",
+      "src": "results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/counterfactual/metrics_rows.csv",
+      "sha": "d4881c3f5e581fa99c4544229e140993c7b6509a"
+    }
+  ],
+  "unavailable": [],
+  "derived": [
+    {
+      "dest": "paper_writing/modules/G/experiments/conditional_effects_G.csv",
+      "src": "results/vttiny/thesis-finalization/r5/a-factorial/report/conditional_effects.csv",
+      "source_blob": "32c790d66babfc145beac5c21e9b446822ba1e47",
+      "transform": "keep header and factor=G rows, remove BOM, normalize LF"
+    }
+  ]
+}

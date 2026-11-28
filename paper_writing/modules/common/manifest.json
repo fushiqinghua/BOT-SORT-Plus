@@ -1,0 +1,82 @@
+{
+  "snapshot_commit": "c739cc84a37d9073219d6bebd0e2f8b0afb023d2",
+  "scope": "shared integration and reproduction source, reading copies; execute original paths only",
+  "files": [
+    {
+      "dest": "paper_writing/modules/common/code/native_adapter.py",
+      "src": "botsort_plus/native_adapter.py",
+      "sha": "319ff5508bd73139f5214b4c3b7fe849ad43f130"
+    },
+    {
+      "dest": "paper_writing/modules/common/code/adapter_v2.py",
+      "src": "botsort_plus/adapter_v2.py",
+      "sha": "6818f98fb9b02b32c33e89e603e68a0f06928f79"
+    },
+    {
+      "dest": "paper_writing/modules/common/code/config.py",
+      "src": "botsort_plus/config.py",
+      "sha": "ba8625411fe33c42f03f2196794e4f86648b2624"
+    },
+    {
+      "dest": "paper_writing/modules/common/code/assignment.py",
+      "src": "botsort_plus/assignment.py",
+      "sha": "60c4d9889e1e2ccbad96f77ee4c269517f569a53"
+    },
+    {
+      "dest": "paper_writing/modules/common/code/types.py",
+      "src": "botsort_plus/types.py",
+      "sha": "a66f20b91985713780d78832afdf3db3e9006f75"
+    },
+    {
+      "dest": "paper_writing/modules/common/code/joint_common.py",
+      "src": "experiments/vttiny_gmc/round3_joint/common.py",
+      "sha": "a48eac8f15b0c82f0f7f49a8c6b06b9c22fb974a"
+    },
+    {
+      "dest": "paper_writing/modules/common/code/r41_batch.py",
+      "src": "tools/research/wem_r41/batch.py",
+      "sha": "2593e8daaba6d41d26501416d979bb6049f982ee"
+    },
+    {
+      "dest": "paper_writing/modules/common/code/r41_assets.py",
+      "src": "tools/research/wem_r41/assets.py",
+      "sha": "5402e4935bbcdf0c2524834606393c16e19c29a3"
+    },
+    {
+      "dest": "paper_writing/modules/common/code/run_wem_r41.py",
+      "src": "tools/run_wem_r41.py",
+      "sha": "aff60c0aee3a2fa029a704213eb837738831edcf"
+    },
+    {
+      "dest": "paper_writing/modules/common/code/run_wem_r42.py",
+      "src": "tools/run_wem_r42.py",
+      "sha": "c408bf2cf6f689c9cc3c9cff1ad5f953593bb4f4"
+    },
+    {
+      "dest": "paper_writing/modules/common/code/evaluate_botsort_plus.py",
+      "src": "tools/evaluate_botsort_plus.py",
+      "sha": "bea38792ccb56f0c401524cfca142f9b9ce511b2"
+    },
+    {
+      "dest": "paper_writing/modules/common/code/r5_native_core.py",
+      "src": "results/vttiny/thesis-finalization/r5/a-factorial/reproduction/native_core.py",
+      "sha": "c06bec915ebe339fd32824b8598b2bcf8e1f18fc"
+    },
+    {
+      "dest": "paper_writing/modules/common/code/r5_runner.py",
+      "src": "results/vttiny/thesis-finalization/r5/a-factorial/reproduction/runner.py",
+      "sha": "7a2f8c34ac56c0e5f966c87ab385dbea6edc44d3"
+    },
+    {
+      "dest": "paper_writing/modules/common/code/r8_replay.py",
+      "src": "results/vttiny/thesis-finalization/r8/reproduction/replay.py",
+      "sha": "156a3e5e7cd3f7ae5b82484ad9d635cd326ace66"
+    },
+    {
+      "dest": "paper_writing/modules/common/code/r8_live.py",
+      "src": "results/vttiny/thesis-finalization/r8/reproduction/live.py",
+      "sha": "bbf0eb80a9c80afd85d416dfdd7a769b4eb166c5"
+    }
+  ],
+  "unavailable": []
+}
