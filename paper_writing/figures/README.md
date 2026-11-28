@@ -1,9 +1,10 @@
 # 图表导航与后续工作（非最终论文图片）
 
-本目录只新增引言中 D1 图的 SVG 重绘，其余已有定量图在原归档中，直接链接，不重新绘制或改变图像证据。
+本目录保留引言研究思路图 I-1 与 D1 误差图的 SVG 重绘，其余已有定量图在原归档中，直接链接，不重新绘制或改变图像证据。I-1 依据此前对话完整示意图及用户提供的局部截图恢复，保留 G/W/B 三列配色和层次，嵌入 [引言第 02 节](../materials/01_introduction.md)；不属于定量实验图，也不代表执行顺序。
 
 | 编号 | 已有文件及数值源 | 论文用途 |
 |---|---|---|
+| 引言 I-1 | [现实困难—科学问题—模块映射 SVG](intro_problem_mapping.svg) · [引言正文及 E01–E03、E08–E09 依据](../materials/01_introduction.md) | 研究意义与问题定位：真实困难、失效、科学问题、改进方案、主要作用（正式编号待定） |
 | 引言 D1 | [D1 预测误差 SVG](d1_prediction_error.svg) · [源表](../modules/B/experiments/D1_paired_by_group.csv) | 间断观测问题定位，按间隔分桶的误差中位数 |
 | F5 | [PDF](../../results/vttiny/thesis-finalization/r5/t3-f5/f5_conditional_effects.pdf) · [数据](../../results/vttiny/thesis-finalization/r5/t3-f5/f5_data.csv) | 条件增量 |
 | F6 | [PDF](../../results/vttiny/thesis-finalization/r5/b-threshold/report/fn_fp_tradeoff.pdf) · [数据](../../results/vttiny/thesis-finalization/r5/b-threshold/report/figure_data.csv) | FP–FN 实测取舍，不虚构连续曲线 |

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1172" viewBox="0 0 1080 1172" role="img" aria-labelledby="title desc">
+<title id="title">海上无人机弱小目标跟踪：现实困难、科学问题与改进模块</title>
+<desc id="desc">三列分别展示 G、W、B 的现实因素、算法失效、科学问题、改进方案及作用；最后汇合为复杂条件下的可靠连续目标跟踪。根据此前对话的完整三列示意图重绘，非实验结果图，不表示算法执行顺序。</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8 Z" fill="#8593A3"/></marker></defs>
+<rect width="1080" height="1172" fill="#FFFFFF"/>
+<g font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC','Source Han Sans SC',sans-serif">
+<rect x="164" y="20" width="752" height="76" rx="12" fill="#F3F5F7" stroke="#97A7B9" stroke-width="2.5"/>
+<text x="540" y="69" text-anchor="middle" font-size="34" font-weight="600" fill="#202830">海上无人机弱小目标跟踪</text>
+<path d="M540 96 V115" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M540 115 H200 V133" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M540 115 V133" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M540 115 H880 V133" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="36" y="134" width="328" height="166" rx="12" fill="#F6F0E7" stroke="#BF833A" stroke-width="2.5"/>
+<text x="200" y="180" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">机体与云台运动</text>
+<text x="200" y="223" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">海面背景变化</text>
+<text x="200" y="266" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">运动模糊</text>
+<path d="M200 300 V339" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="36" y="340" width="328" height="112" rx="12" fill="#F3F5F7" stroke="#97A7B9" stroke-width="2.5"/>
+<text x="200" y="383" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">相机运动估计</text>
+<text x="200" y="426" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">存在不可靠性</text>
+<path d="M200 452 V491" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="36" y="492" width="328" height="166" rx="12" fill="#F6F0E7" stroke="#BF833A" stroke-width="2.5"/>
+<text x="200" y="537" text-anchor="middle" font-size="27" font-weight="400" fill="#202830">动态观测条件下</text>
+<text x="200" y="580" text-anchor="middle" font-size="27" font-weight="400" fill="#202830">可靠的空间状态</text>
+<text x="200" y="623" text-anchor="middle" font-size="27" font-weight="400" fill="#202830">预测与关联</text>
+<path d="M200 658 V697" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="36" y="698" width="328" height="172" rx="12" fill="#F1E7D9" stroke="#BF833A" stroke-width="2.5"/>
+<text x="200" y="744" text-anchor="middle" font-size="35" font-weight="700" fill="#BF833A">G</text>
+<text x="200" y="791" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">可靠性感知的</text>
+<text x="200" y="834" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">自适应 GMC</text>
+<path d="M200 870 V909" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="36" y="910" width="328" height="76" rx="12" fill="#F0E7DA"/>
+<text x="200" y="959" text-anchor="middle" font-size="31" font-weight="700" fill="#BF833A">空间一致性</text>
+<rect x="376" y="134" width="328" height="166" rx="12" fill="#EEF4F0" stroke="#44866C" stroke-width="2.5"/>
+<text x="540" y="180" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">目标像素少</text>
+<text x="540" y="223" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">局部遮挡</text>
+<text x="540" y="266" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">检测响应波动</text>
+<path d="M540 300 V339" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="376" y="340" width="328" height="112" rx="12" fill="#F3F5F7" stroke="#97A7B9" stroke-width="2.5"/>
+<text x="540" y="383" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">观测置信度下降</text>
+<text x="540" y="426" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">短时关联中断</text>
+<path d="M540 452 V491" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="376" y="492" width="328" height="166" rx="12" fill="#EEF4F0" stroke="#44866C" stroke-width="2.5"/>
+<text x="540" y="537" text-anchor="middle" font-size="27" font-weight="400" fill="#202830">退化观测条件下</text>
+<text x="540" y="580" text-anchor="middle" font-size="27" font-weight="400" fill="#202830">弱观测的可信</text>
+<text x="540" y="623" text-anchor="middle" font-size="27" font-weight="400" fill="#202830">利用与状态反馈</text>
+<path d="M540 658 V697" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="376" y="698" width="328" height="172" rx="12" fill="#E0ECE5" stroke="#44866C" stroke-width="2.5"/>
+<text x="540" y="744" text-anchor="middle" font-size="35" font-weight="700" fill="#44866C">W</text>
+<text x="540" y="791" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">轨迹引导的</text>
+<text x="540" y="834" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">受约束弱续接</text>
+<path d="M540 870 V909" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="376" y="910" width="328" height="76" rx="12" fill="#E0ECE5"/>
+<text x="540" y="959" text-anchor="middle" font-size="31" font-weight="700" fill="#44866C">观测连续性</text>
+<rect x="716" y="134" width="328" height="166" rx="12" fill="#EDF2F7" stroke="#477EAE" stroke-width="2.5"/>
+<text x="880" y="180" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">目标暂时消失</text>
+<text x="880" y="223" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">外观辨识困难</text>
+<text x="880" y="266" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">重新出现</text>
+<path d="M880 300 V339" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="716" y="340" width="328" height="112" rx="12" fill="#F3F5F7" stroke="#97A7B9" stroke-width="2.5"/>
+<text x="880" y="383" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">历史预测偏离</text>
+<text x="880" y="426" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">重新关联歧义</text>
+<path d="M880 452 V491" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="716" y="492" width="328" height="166" rx="12" fill="#EDF2F7" stroke="#477EAE" stroke-width="2.5"/>
+<text x="880" y="537" text-anchor="middle" font-size="27" font-weight="400" fill="#202830">间断观测条件下</text>
+<text x="880" y="580" text-anchor="middle" font-size="27" font-weight="400" fill="#202830">基于时序证据的</text>
+<text x="880" y="623" text-anchor="middle" font-size="27" font-weight="400" fill="#202830">身份一致性恢复</text>
+<path d="M880 658 V697" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="716" y="698" width="328" height="172" rx="12" fill="#E0E8F1" stroke="#477EAE" stroke-width="2.5"/>
+<text x="880" y="744" text-anchor="middle" font-size="35" font-weight="700" fill="#477EAE">B</text>
+<text x="880" y="791" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">时序证据驱动的</text>
+<text x="880" y="834" text-anchor="middle" font-size="29" font-weight="400" fill="#202830">失联身份恢复</text>
+<path d="M880 870 V909" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="716" y="910" width="328" height="76" rx="12" fill="#E0E8F1"/>
+<text x="880" y="959" text-anchor="middle" font-size="31" font-weight="700" fill="#477EAE">身份一致性</text>
+<path d="M200 986 V1021 H540" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M880 986 V1021 H540" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M540 986 V1061" fill="none" stroke="#8593A3" stroke-width="2.6" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="103" y="1062" width="874" height="84" rx="12" fill="#F3F5F7" stroke="#97A7B9" stroke-width="2.5"/>
+<text x="540" y="1115" text-anchor="middle" font-size="34" font-weight="700" fill="#202830">复杂条件下的可靠连续目标跟踪</text>
+</g>
+</svg>

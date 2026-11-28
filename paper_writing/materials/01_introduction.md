@@ -62,6 +62,18 @@ R5–R8 汇总入口：[results/vttiny/thesis-finalization/README.md](https://gi
 
 海上无人机观测的关键不是笼统的“场景复杂”，而是识别现实因素如何破坏检测驱动跟踪对稳定空间参考、有效观测及可辨识身份的假设。三个层次具有递进关系，但问题与模块并非一一排他：错误空间预测可能导致失配，失配又可能造成身份中断。
 
+![海上无人机弱小目标跟踪的现实困难—算法失效—科学问题—改进模块映射](../figures/intro_problem_mapping.svg)
+
+**图 I-1　现实难题、科学问题与改进方案的总体映射（研究素材图，正式编号待定）。** 自上而下依次是现实因素、基线失效表现、凝练的科学问题、对应模块和预期作用；三列汇聚于可靠连续目标跟踪。橙色 G 关注空间一致性，绿色 W 关注观测连续性，蓝色 B 关注身份一致性。该图按此前对话中的完整图恢复截图顶部内容，并重绘为可编辑 SVG；它不是定量结果、真实海试图或程序执行顺序。
+
+读图时应结合真实问题诊断，不能只从模块名称倒推研究动机：
+
+- **G：空间预测是否可信？** D2 在冻结 `B_early_moderate` 的 9,675 个同状态比较帧中，原生 SOF 补偿使 5,337 帧中心误差减小、4,338 帧增大（其中 229 帧恶化超过 1 px）。这说明原生补偿整体有益但存在局部失效，因而需要可靠性评估，而非无条件改用新的匹配器。见 [E01 · v0.4 D2](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/fb3f6967d010633af95fd3bf6ac14b86bc30e0fb/results/vttiny/iterations/v0.4-motion-blur/README.md)。
+- **W：当前弱观测是否还能被可信利用？** D3 的 210 个可观察首次中断中有 188 个缺少满足几何与分数要求的检测；其中 89 个已有足够重叠的框但分数不在跟踪可用区间。R5-B 的 `BG_R_low10`、`BG_R_low075`、`BG_R_low05` 与 `Final` 又表明降阈值有召回收益，也伴随误报与身份风险。这是受约束弱续接的直接问题依据，不代表 W 可以补出完全不存在的检测。见 [E03 · v0.4 D3](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/fb3f6967d010633af95fd3bf6ac14b86bc30e0fb/results/vttiny/iterations/v0.4-motion-blur/README.md)、[E08 · R5-B](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/fb3f6967d010633af95fd3bf6ac14b86bc30e0fb/results/vttiny/thesis-finalization/r5/b-threshold/report/REPORT.md)、[E09 · W R4.2](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/fb3f6967d010633af95fd3bf6ac14b86bc30e0fb/results/vttiny/wem_r4_2/full_20261128/README.md)。
+- **B：重新出现的候选是否属于旧身份？** D1 中距最近一次真实观测 11–30 帧的 1,511 个同身份可配对轨迹帧，预测中心误差中位数达 14.157 px，而检测为 0.818 px。此证据说明失联后单时刻预测可靠性下降，支持引入短轨迹时序证据，而非声称已证实所有身份错误均来自海浪遮挡。见 [E02 · v0.4 D1](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/fb3f6967d010633af95fd3bf6ac14b86bc30e0fb/results/vttiny/iterations/v0.4-motion-blur/README.md)。
+
+下表进一步将图中的三条研究主线与具体方法对应；各模块的作用和代价见第 03–05 节及 E06 等证据。
+
 | 现实困难 | 基线失效与科学问题 | 对应改进及主要目标 |
 | --- | --- | --- |
 | 无人机平移、姿态和云台变化；海浪/反光使背景难以稳定匹配 | 空间预测偏离；GMC 估计可能错误。科学问题：动态非稳定背景下，如何评估相机补偿可靠性并保持空间状态一致？ | G：可靠性评估、候选变换选择、双几何确认。主要改善空间关联与换号风险。 |
