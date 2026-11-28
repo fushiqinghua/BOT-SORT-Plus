@@ -1,0 +1,23 @@
+{
+  "status": "R5B_THRESHOLD_COMPLETE",
+  "sequences": 30,
+  "frames_per_arm": 12590,
+  "source_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "arms": [
+    "BG_R_low10",
+    "BG_R_low075",
+    "BG_R_low05",
+    "Final"
+  ],
+  "metric_sha256": "6fe207552e8d7b52d140489cd0035e3cd7562139c2eb3e7385aef5a6d5aaeec1",
+  "checks_sha256": "66b9b9a8d01e5490b87c6ba48c027bed2010c16b20f9ec673287d529d6da7b42",
+  "executed": [
+    "BG_R_low075"
+  ],
+  "imported": [
+    "BG_R_low10",
+    "BG_R_low05",
+    "Final"
+  ],
+  "equal_historical_trackeval_rows": 93
+}

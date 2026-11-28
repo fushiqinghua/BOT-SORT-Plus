@@ -1,0 +1,136 @@
+{
+  "status": "PASS",
+  "scope": "official test development set",
+  "frames_per_arm": 12590,
+  "gt_instances": 179772,
+  "base": "BG_R_low10",
+  "totals": {
+    "BG_R_low10": {
+      "gained": 0,
+      "lost": 0,
+      "retained": 62538,
+      "missed_both": 117234,
+      "fp_delta": 0,
+      "fn_delta": 0,
+      "idsw_delta": 0,
+      "fp_gross_added": 0,
+      "fp_gross_removed": 0,
+      "fp_paired_retained": 15945,
+      "fp_unpaired_variant": 0,
+      "fp_unpaired_reference": 0,
+      "switches_added": 0,
+      "switches_removed": 0,
+      "switches_shared": 352,
+      "w_emitted": 0,
+      "w_state_updates": 0,
+      "b_recovered": 922,
+      "lower_low_admissions": 0,
+      "downstream_fp": 4874
+    },
+    "BG_R_low075": {
+      "gained": 1242,
+      "lost": 315,
+      "retained": 62223,
+      "missed_both": 115992,
+      "fp_delta": 930,
+      "fn_delta": -927,
+      "idsw_delta": 15,
+      "fp_gross_added": 1511,
+      "fp_gross_removed": 581,
+      "fp_paired_retained": 15364,
+      "fp_unpaired_variant": 0,
+      "fp_unpaired_reference": 0,
+      "switches_added": 82,
+      "switches_removed": 67,
+      "switches_shared": 285,
+      "w_emitted": 0,
+      "w_state_updates": 0,
+      "b_recovered": 968,
+      "lower_low_admissions": 761,
+      "downstream_fp": 6134
+    },
+    "BG_R_low05": {
+      "gained": 2176,
+      "lost": 521,
+      "retained": 62017,
+      "missed_both": 115058,
+      "fp_delta": 2173,
+      "fn_delta": -1655,
+      "idsw_delta": 3,
+      "fp_gross_added": 3004,
+      "fp_gross_removed": 831,
+      "fp_paired_retained": 15114,
+      "fp_unpaired_variant": 0,
+      "fp_unpaired_reference": 0,
+      "switches_added": 93,
+      "switches_removed": 90,
+      "switches_shared": 262,
+      "w_emitted": 0,
+      "w_state_updates": 0,
+      "b_recovered": 950,
+      "lower_low_admissions": 2009,
+      "downstream_fp": 6977
+    },
+    "Final": {
+      "gained": 646,
+      "lost": 136,
+      "retained": 62402,
+      "missed_both": 116588,
+      "fp_delta": 578,
+      "fn_delta": -510,
+      "idsw_delta": 0,
+      "fp_gross_added": 887,
+      "fp_gross_removed": 309,
+      "fp_paired_retained": 15636,
+      "fp_unpaired_variant": 0,
+      "fp_unpaired_reference": 0,
+      "switches_added": 36,
+      "switches_removed": 36,
+      "switches_shared": 316,
+      "w_emitted": 730,
+      "w_state_updates": 730,
+      "b_recovered": 771,
+      "lower_low_admissions": 0,
+      "downstream_fp": 5504
+    }
+  },
+  "cases": {
+    "DJI_0327_3": {
+      "sequence": "DJI_0327_3",
+      "frame_rows": 75,
+      "switch_comparison_rows": 225,
+      "switch_counts": {
+        "BG_R_low10": 21,
+        "BG_R_low075": 25,
+        "BG_R_low05": 24,
+        "Final": 19,
+        "BG_W0_emit_only": 22
+      },
+      "files": [
+        "DJI_0327_3_frames.csv",
+        "DJI_0327_3_switches.csv",
+        "DJI_0327_3_cases.json"
+      ],
+      "emit_only_native_events_and_canonical_state_equal_baseline": true,
+      "interpretation": "Independent replay. W0/emit-only compares formal state feedback; no single-event rerun."
+    },
+    "DJI_0339_2": {
+      "sequence": "DJI_0339_2",
+      "frame_rows": 90,
+      "switch_comparison_rows": 0,
+      "switch_counts": {
+        "BG_R_low10": 0,
+        "BG_R_low075": 0,
+        "BG_R_low05": 0,
+        "Final": 0,
+        "BG_W0_relaxed_anchor": 0
+      },
+      "files": [
+        "DJI_0339_2_frames.csv",
+        "DJI_0339_2_switches.csv",
+        "DJI_0339_2_cases.json"
+      ]
+    }
+  },
+  "attribution": "Event origin is the current logged output stage. Same-run continuation does not establish causality."
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "thesis_t3_f5_v1",
+  "source_commits": {
+    "round3_J2": "e62bb9b8b4a95528b7eaba2538d7d2f80f07d592",
+    "R5": "6451312bf8c96d66291cf3a850d9f1770998331c"
+  },
+  "scope": "COMBINED_SEQ official RGB development evaluation",
+  "sequence_count": 30,
+  "input_frames_per_arm": 12590,
+  "round3_arm_count": 7,
+  "factorial_contrasts": 12,
+  "separate_protection_contrasts": 2,
+  "inputs": {
+    "round3": {
+      "name": "comparison.csv",
+      "sha256": "d7ef84bc93ad62ae47aed5cfc54f72771acd6e4c9c7c4a65aee45104d7ec7984"
+    },
+    "factorial": {
+      "name": "factorial.csv",
+      "sha256": "4cfebdca557f7c3719a58f3f2d8c843741ee62b802591fc9a853cd76840df739"
+    },
+    "conditional": {
+      "name": "conditional_effects.csv",
+      "sha256": "317c9a4427604c038a3613794e7d739ee980c1f18d35e7bfc76a453ddbe96f86"
+    },
+    "threshold": {
+      "name": "threshold_tradeoff.csv",
+      "sha256": "748f03765d95626f3370cbf293ff884357cdfe04903b892d84656ea575b64023"
+    }
+  },
+  "output_sha256": {
+    "README.md": "793df14dd978fa5b2ca0e2ce2a110c42352f0de79025a79782f0ef99d83fbfac",
+    "t3_arms.csv": "5238813f9de71fdb0aa949ef74f044f9e41e4f2f392fd06e8aff3f69444b9ec9",
+    "t3_contrasts.csv": "b1c57b714a5388b4ffb304c7596ace4499dbac9bbbb90d9ac16c50e12fe480d4",
+    "f5_data.csv": "6e0d8cc61513a975f417f797b54f1946b8855d5c4bd90e2c1338f5986d8fae3a",
+    "f5_conditional_effects.svg": "4bd9a29b74dab5057f4508cd03e2c439ab7316e0f051c2fcd98f572884ce05e2",
+    "f5_conditional_effects.pdf": "cda3f6da39aa269cee217d0554bfe36876328bbcd907f09647a3c9e1f03d45e8"
+  }
+}

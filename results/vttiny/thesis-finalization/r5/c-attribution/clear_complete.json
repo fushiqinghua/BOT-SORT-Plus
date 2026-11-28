@@ -1,0 +1,914 @@
+{
+  "status": "R5C_CLEAR_COMPLETE",
+  "clear_sha256": {
+    "DJI_0028_3": {
+      "receipt_sha256": "2c55b9baa39ee73afaba6402ea627202d7ef074c9fe15d71091f9da5b4117c1c",
+      "BG_R_low10": {
+        "TP": 4079,
+        "FP": 531,
+        "FN": 982,
+        "IDSW": 25
+      },
+      "BG_R_low075": {
+        "TP": 4105,
+        "FP": 588,
+        "FN": 956,
+        "IDSW": 24
+      },
+      "BG_R_low05": {
+        "TP": 4132,
+        "FP": 612,
+        "FN": 929,
+        "IDSW": 25
+      },
+      "Final": {
+        "TP": 4086,
+        "FP": 550,
+        "FN": 975,
+        "IDSW": 25
+      }
+    },
+    "DJI_0030_2": {
+      "receipt_sha256": "1738e43a0cf01e8eead567e51c2598354144215a9414c65e5cc13735422e97ab",
+      "BG_R_low10": {
+        "TP": 1557,
+        "FP": 1280,
+        "FN": 3039,
+        "IDSW": 0
+      },
+      "BG_R_low075": {
+        "TP": 1557,
+        "FP": 1377,
+        "FN": 3039,
+        "IDSW": 0
+      },
+      "BG_R_low05": {
+        "TP": 1558,
+        "FP": 1423,
+        "FN": 3038,
+        "IDSW": 0
+      },
+      "Final": {
+        "TP": 1559,
+        "FP": 1294,
+        "FN": 3037,
+        "IDSW": 0
+      }
+    },
+    "DJI_0032_3": {
+      "receipt_sha256": "2e2250f66eb97cf33f785a15a9e0b1e6c448a6bfbac104c7c5344635ff1ab4d4",
+      "BG_R_low10": {
+        "TP": 2876,
+        "FP": 179,
+        "FN": 1812,
+        "IDSW": 9
+      },
+      "BG_R_low075": {
+        "TP": 2869,
+        "FP": 183,
+        "FN": 1819,
+        "IDSW": 8
+      },
+      "BG_R_low05": {
+        "TP": 2865,
+        "FP": 181,
+        "FN": 1823,
+        "IDSW": 9
+      },
+      "Final": {
+        "TP": 2878,
+        "FP": 184,
+        "FN": 1810,
+        "IDSW": 9
+      }
+    },
+    "DJI_0049_2": {
+      "receipt_sha256": "1958ffe468cd4c359a17112bb9df93d0eca23e095f4398ce136c1e7cf2ea65a3",
+      "BG_R_low10": {
+        "TP": 88,
+        "FP": 50,
+        "FN": 484,
+        "IDSW": 0
+      },
+      "BG_R_low075": {
+        "TP": 93,
+        "FP": 50,
+        "FN": 479,
+        "IDSW": 0
+      },
+      "BG_R_low05": {
+        "TP": 101,
+        "FP": 50,
+        "FN": 471,
+        "IDSW": 0
+      },
+      "Final": {
+        "TP": 95,
+        "FP": 50,
+        "FN": 477,
+        "IDSW": 0
+      }
+    },
+    "DJI_0051_2": {
+      "receipt_sha256": "dfe438a10c6914c2183e795d03e239371f0e95b497d3b1497889bc2ecc7725db",
+      "BG_R_low10": {
+        "TP": 798,
+        "FP": 0,
+        "FN": 322,
+        "IDSW": 5
+      },
+      "BG_R_low075": {
+        "TP": 813,
+        "FP": 0,
+        "FN": 307,
+        "IDSW": 5
+      },
+      "BG_R_low05": {
+        "TP": 830,
+        "FP": 0,
+        "FN": 290,
+        "IDSW": 5
+      },
+      "Final": {
+        "TP": 810,
+        "FP": 0,
+        "FN": 310,
+        "IDSW": 5
+      }
+    },
+    "DJI_0061_2": {
+      "receipt_sha256": "33a09317342d4c747cbd98f364df18282344b9331eebc6ef2171bdb72593ca22",
+      "BG_R_low10": {
+        "TP": 8325,
+        "FP": 2301,
+        "FN": 17253,
+        "IDSW": 178
+      },
+      "BG_R_low075": {
+        "TP": 8430,
+        "FP": 2389,
+        "FN": 17148,
+        "IDSW": 197
+      },
+      "BG_R_low05": {
+        "TP": 8434,
+        "FP": 2445,
+        "FN": 17144,
+        "IDSW": 182
+      },
+      "Final": {
+        "TP": 8390,
+        "FP": 2399,
+        "FN": 17188,
+        "IDSW": 182
+      }
+    },
+    "DJI_0073_3": {
+      "receipt_sha256": "6dd00bbcaab7769de0a465c6748f18cca16b3882d198ae8016f510f792626fe4",
+      "BG_R_low10": {
+        "TP": 11711,
+        "FP": 1270,
+        "FN": 7479,
+        "IDSW": 20
+      },
+      "BG_R_low075": {
+        "TP": 11720,
+        "FP": 1300,
+        "FN": 7470,
+        "IDSW": 17
+      },
+      "BG_R_low05": {
+        "TP": 11757,
+        "FP": 1479,
+        "FN": 7433,
+        "IDSW": 17
+      },
+      "Final": {
+        "TP": 11745,
+        "FP": 1269,
+        "FN": 7445,
+        "IDSW": 18
+      }
+    },
+    "DJI_0109_1": {
+      "receipt_sha256": "c32cfc0f6aa9c45972c2b7dad27aa150002fb0bfce579c7ef642fcb6b365d5d4",
+      "BG_R_low10": {
+        "TP": 77,
+        "FP": 0,
+        "FN": 13,
+        "IDSW": 0
+      },
+      "BG_R_low075": {
+        "TP": 81,
+        "FP": 0,
+        "FN": 9,
+        "IDSW": 0
+      },
+      "BG_R_low05": {
+        "TP": 83,
+        "FP": 0,
+        "FN": 7,
+        "IDSW": 0
+      },
+      "Final": {
+        "TP": 80,
+        "FP": 0,
+        "FN": 10,
+        "IDSW": 0
+      }
+    },
+    "DJI_0119_2": {
+      "receipt_sha256": "81e00d50a2a2e61a20a78dd29e0798ee96dcc2a0100d497927cd974a0f4dea2c",
+      "BG_R_low10": {
+        "TP": 167,
+        "FP": 0,
+        "FN": 193,
+        "IDSW": 0
+      },
+      "BG_R_low075": {
+        "TP": 167,
+        "FP": 0,
+        "FN": 193,
+        "IDSW": 0
+      },
+      "BG_R_low05": {
+        "TP": 167,
+        "FP": 0,
+        "FN": 193,
+        "IDSW": 0
+      },
+      "Final": {
+        "TP": 167,
+        "FP": 0,
+        "FN": 193,
+        "IDSW": 0
+      }
+    },
+    "DJI_0129_2": {
+      "receipt_sha256": "04887e2d1263639c05fdee5c4ed62037a7a71ad860b75b7cd36a60fff6ce45c1",
+      "BG_R_low10": {
+        "TP": 550,
+        "FP": 7,
+        "FN": 40,
+        "IDSW": 0
+      },
+      "BG_R_low075": {
+        "TP": 553,
+        "FP": 7,
+        "FN": 37,
+        "IDSW": 0
+      },
+      "BG_R_low05": {
+        "TP": 570,
+        "FP": 7,
+        "FN": 20,
+        "IDSW": 0
+      },
+      "Final": {
+        "TP": 565,
+        "FP": 7,
+        "FN": 25,
+        "IDSW": 0
+      }
+    },
+    "DJI_0141_2": {
+      "receipt_sha256": "c0521ca980039bf3998bae7ec060d0ea7e64a2606877d6b91e2312f895e88064",
+      "BG_R_low10": {
+        "TP": 6670,
+        "FP": 1539,
+        "FN": 10476,
+        "IDSW": 11
+      },
+      "BG_R_low075": {
+        "TP": 6791,
+        "FP": 1652,
+        "FN": 10355,
+        "IDSW": 12
+      },
+      "BG_R_low05": {
+        "TP": 6906,
+        "FP": 1812,
+        "FN": 10240,
+        "IDSW": 11
+      },
+      "Final": {
+        "TP": 6729,
+        "FP": 1607,
+        "FN": 10417,
+        "IDSW": 11
+      }
+    },
+    "DJI_0155_2": {
+      "receipt_sha256": "e1145e51b32d1e0eb5e52def393b9fc4ea23d20b2db078653aa47eedb3da3c61",
+      "BG_R_low10": {
+        "TP": 71,
+        "FP": 12,
+        "FN": 289,
+        "IDSW": 2
+      },
+      "BG_R_low075": {
+        "TP": 75,
+        "FP": 22,
+        "FN": 285,
+        "IDSW": 2
+      },
+      "BG_R_low05": {
+        "TP": 76,
+        "FP": 28,
+        "FN": 284,
+        "IDSW": 2
+      },
+      "Final": {
+        "TP": 74,
+        "FP": 13,
+        "FN": 286,
+        "IDSW": 2
+      }
+    },
+    "DJI_0159_2": {
+      "receipt_sha256": "09b820166e7b9875b5cc0b016826a878a33cf72b0e758578b0224f801d68cf38",
+      "BG_R_low10": {
+        "TP": 54,
+        "FP": 2,
+        "FN": 196,
+        "IDSW": 0
+      },
+      "BG_R_low075": {
+        "TP": 56,
+        "FP": 2,
+        "FN": 194,
+        "IDSW": 0
+      },
+      "BG_R_low05": {
+        "TP": 58,
+        "FP": 2,
+        "FN": 192,
+        "IDSW": 0
+      },
+      "Final": {
+        "TP": 54,
+        "FP": 2,
+        "FN": 196,
+        "IDSW": 0
+      }
+    },
+    "DJI_0169_3": {
+      "receipt_sha256": "1aa306f0549f734566f8715a74649f2bbe86778499038265c592c18d44df0935",
+      "BG_R_low10": {
+        "TP": 2536,
+        "FP": 1504,
+        "FN": 2906,
+        "IDSW": 11
+      },
+      "BG_R_low075": {
+        "TP": 2549,
+        "FP": 1502,
+        "FN": 2893,
+        "IDSW": 11
+      },
+      "BG_R_low05": {
+        "TP": 2551,
+        "FP": 1575,
+        "FN": 2891,
+        "IDSW": 13
+      },
+      "Final": {
+        "TP": 2544,
+        "FP": 1566,
+        "FN": 2898,
+        "IDSW": 13
+      }
+    },
+    "DJI_0173_2": {
+      "receipt_sha256": "714ea69897e3f5ea7995bc82e4f16b4a4e23e9bdf53cf1b0db152f0039a8fe93",
+      "BG_R_low10": {
+        "TP": 209,
+        "FP": 157,
+        "FN": 241,
+        "IDSW": 18
+      },
+      "BG_R_low075": {
+        "TP": 208,
+        "FP": 158,
+        "FN": 242,
+        "IDSW": 18
+      },
+      "BG_R_low05": {
+        "TP": 208,
+        "FP": 158,
+        "FN": 242,
+        "IDSW": 18
+      },
+      "Final": {
+        "TP": 209,
+        "FP": 157,
+        "FN": 241,
+        "IDSW": 18
+      }
+    },
+    "DJI_0181_3": {
+      "receipt_sha256": "f35b5094bc0a725a706993d1b9e9fe1093a59cc25c4c7a78b5ef96cb7512a2ee",
+      "BG_R_low10": {
+        "TP": 3771,
+        "FP": 1133,
+        "FN": 4099,
+        "IDSW": 4
+      },
+      "BG_R_low075": {
+        "TP": 3792,
+        "FP": 1131,
+        "FN": 4078,
+        "IDSW": 3
+      },
+      "BG_R_low05": {
+        "TP": 3806,
+        "FP": 1307,
+        "FN": 4064,
+        "IDSW": 2
+      },
+      "Final": {
+        "TP": 3788,
+        "FP": 1259,
+        "FN": 4082,
+        "IDSW": 2
+      }
+    },
+    "DJI_0221_2": {
+      "receipt_sha256": "347f8cc9d12d739a787e5f0c760de8e689100b98643abb9f8162331acaf66e5f",
+      "BG_R_low10": {
+        "TP": 150,
+        "FP": 113,
+        "FN": 547,
+        "IDSW": 3
+      },
+      "BG_R_low075": {
+        "TP": 140,
+        "FP": 110,
+        "FN": 557,
+        "IDSW": 2
+      },
+      "BG_R_low05": {
+        "TP": 143,
+        "FP": 110,
+        "FN": 554,
+        "IDSW": 2
+      },
+      "Final": {
+        "TP": 153,
+        "FP": 113,
+        "FN": 544,
+        "IDSW": 3
+      }
+    },
+    "DJI_0225_1": {
+      "receipt_sha256": "34bcd79199fdf0ab7f9d5398aa6122a449ad81e9a3431449a521caade98e65a7",
+      "BG_R_low10": {
+        "TP": 1837,
+        "FP": 165,
+        "FN": 1845,
+        "IDSW": 5
+      },
+      "BG_R_low075": {
+        "TP": 1841,
+        "FP": 202,
+        "FN": 1841,
+        "IDSW": 5
+      },
+      "BG_R_low05": {
+        "TP": 1844,
+        "FP": 232,
+        "FN": 1838,
+        "IDSW": 5
+      },
+      "Final": {
+        "TP": 1844,
+        "FP": 187,
+        "FN": 1838,
+        "IDSW": 5
+      }
+    },
+    "DJI_0237_2": {
+      "receipt_sha256": "2bca5e49cacdd171fc2110e78e3283a8e1a52d9f40ce0e39f4361cec5a865961",
+      "BG_R_low10": {
+        "TP": 517,
+        "FP": 30,
+        "FN": 682,
+        "IDSW": 0
+      },
+      "BG_R_low075": {
+        "TP": 528,
+        "FP": 33,
+        "FN": 671,
+        "IDSW": 0
+      },
+      "BG_R_low05": {
+        "TP": 533,
+        "FP": 34,
+        "FN": 666,
+        "IDSW": 0
+      },
+      "Final": {
+        "TP": 530,
+        "FP": 32,
+        "FN": 669,
+        "IDSW": 0
+      }
+    },
+    "DJI_0255_1": {
+      "receipt_sha256": "91bb290eedc7e0fe920e04b43a313342ad3dfe2a79738df0526bf8f4a51df4a6",
+      "BG_R_low10": {
+        "TP": 397,
+        "FP": 5,
+        "FN": 203,
+        "IDSW": 7
+      },
+      "BG_R_low075": {
+        "TP": 397,
+        "FP": 5,
+        "FN": 203,
+        "IDSW": 7
+      },
+      "BG_R_low05": {
+        "TP": 398,
+        "FP": 5,
+        "FN": 202,
+        "IDSW": 7
+      },
+      "Final": {
+        "TP": 398,
+        "FP": 5,
+        "FN": 202,
+        "IDSW": 7
+      }
+    },
+    "DJI_0257_2": {
+      "receipt_sha256": "470dffc7f999c5ca6db2f724ace550710e5450a73b7da678eb5e9568ca8b2804",
+      "BG_R_low10": {
+        "TP": 541,
+        "FP": 156,
+        "FN": 476,
+        "IDSW": 10
+      },
+      "BG_R_low075": {
+        "TP": 536,
+        "FP": 157,
+        "FN": 481,
+        "IDSW": 9
+      },
+      "BG_R_low05": {
+        "TP": 542,
+        "FP": 157,
+        "FN": 475,
+        "IDSW": 10
+      },
+      "Final": {
+        "TP": 541,
+        "FP": 157,
+        "FN": 476,
+        "IDSW": 10
+      }
+    },
+    "DJI_0277_2": {
+      "receipt_sha256": "4407d2673cd2e60b9359df3a5c74a22265d55bccd6e0a47cb014b086c7e4e5a7",
+      "BG_R_low10": {
+        "TP": 908,
+        "FP": 0,
+        "FN": 76,
+        "IDSW": 4
+      },
+      "BG_R_low075": {
+        "TP": 927,
+        "FP": 0,
+        "FN": 57,
+        "IDSW": 4
+      },
+      "BG_R_low05": {
+        "TP": 942,
+        "FP": 1,
+        "FN": 42,
+        "IDSW": 4
+      },
+      "Final": {
+        "TP": 918,
+        "FP": 1,
+        "FN": 66,
+        "IDSW": 4
+      }
+    },
+    "DJI_0283_1": {
+      "receipt_sha256": "6b2a42aa2556209eb054e0f2a80681478068862994fddf9952de4ebbeab0ecd7",
+      "BG_R_low10": {
+        "TP": 3199,
+        "FP": 1367,
+        "FN": 2769,
+        "IDSW": 2
+      },
+      "BG_R_low075": {
+        "TP": 3201,
+        "FP": 1503,
+        "FN": 2767,
+        "IDSW": 2
+      },
+      "BG_R_low05": {
+        "TP": 3211,
+        "FP": 1558,
+        "FN": 2757,
+        "IDSW": 2
+      },
+      "Final": {
+        "TP": 3208,
+        "FP": 1416,
+        "FN": 2760,
+        "IDSW": 2
+      }
+    },
+    "DJI_0303_2": {
+      "receipt_sha256": "adb383e1cd78816b458c2cfe9b48a627a2677c6abb0ad1910b7d27aeb91f4256",
+      "BG_R_low10": {
+        "TP": 1160,
+        "FP": 127,
+        "FN": 1390,
+        "IDSW": 10
+      },
+      "BG_R_low075": {
+        "TP": 1179,
+        "FP": 139,
+        "FN": 1371,
+        "IDSW": 9
+      },
+      "BG_R_low05": {
+        "TP": 1145,
+        "FP": 134,
+        "FN": 1405,
+        "IDSW": 11
+      },
+      "Final": {
+        "TP": 1180,
+        "FP": 128,
+        "FN": 1370,
+        "IDSW": 10
+      }
+    },
+    "DJI_0307_2": {
+      "receipt_sha256": "f96adf104e180b9f67a63e5065c79bb0a9bb9cc32e832a41cc6d6ef96ee810d8",
+      "BG_R_low10": {
+        "TP": 39,
+        "FP": 0,
+        "FN": 38,
+        "IDSW": 0
+      },
+      "BG_R_low075": {
+        "TP": 39,
+        "FP": 0,
+        "FN": 38,
+        "IDSW": 0
+      },
+      "BG_R_low05": {
+        "TP": 33,
+        "FP": 0,
+        "FN": 44,
+        "IDSW": 0
+      },
+      "Final": {
+        "TP": 39,
+        "FP": 0,
+        "FN": 38,
+        "IDSW": 0
+      }
+    },
+    "DJI_0309_4": {
+      "receipt_sha256": "b29abf93c7a402e636fb6c29191e69df2f2acdffee5d87407db2c337eeeadd70",
+      "BG_R_low10": {
+        "TP": 572,
+        "FP": 29,
+        "FN": 843,
+        "IDSW": 7
+      },
+      "BG_R_low075": {
+        "TP": 601,
+        "FP": 34,
+        "FN": 814,
+        "IDSW": 7
+      },
+      "BG_R_low05": {
+        "TP": 638,
+        "FP": 38,
+        "FN": 777,
+        "IDSW": 6
+      },
+      "Final": {
+        "TP": 590,
+        "FP": 30,
+        "FN": 825,
+        "IDSW": 7
+      }
+    },
+    "DJI_0325_2": {
+      "receipt_sha256": "c55c08231a93b3c45605fd5e85be7e94b8a407e1ebecaaf7386ee6330a48103a",
+      "BG_R_low10": {
+        "TP": 0,
+        "FP": 29,
+        "FN": 0,
+        "IDSW": 0
+      },
+      "BG_R_low075": {
+        "TP": 0,
+        "FP": 29,
+        "FN": 0,
+        "IDSW": 0
+      },
+      "BG_R_low05": {
+        "TP": 0,
+        "FP": 29,
+        "FN": 0,
+        "IDSW": 0
+      },
+      "Final": {
+        "TP": 0,
+        "FP": 29,
+        "FN": 0,
+        "IDSW": 0
+      }
+    },
+    "DJI_0327_3": {
+      "receipt_sha256": "ec035e59ad2381be57f71c73ac28b4b61d5ed931bb411c9766fdc08c19929945",
+      "BG_R_low10": {
+        "TP": 9256,
+        "FP": 1906,
+        "FN": 54907,
+        "IDSW": 21
+      },
+      "BG_R_low075": {
+        "TP": 9794,
+        "FP": 2020,
+        "FN": 54369,
+        "IDSW": 25
+      },
+      "BG_R_low05": {
+        "TP": 10239,
+        "FP": 2219,
+        "FN": 53924,
+        "IDSW": 24
+      },
+      "Final": {
+        "TP": 9451,
+        "FP": 1977,
+        "FN": 54712,
+        "IDSW": 19
+      },
+      "BG_W0_emit_only": {
+        "TP": 9378,
+        "FP": 1949,
+        "FN": 54785,
+        "IDSW": 22
+      }
+    },
+    "DJI_0339_2": {
+      "receipt_sha256": "0ca640e3b0936e1e7e08a47e7df430d70a13458efad845b68177ccddb673220b",
+      "BG_R_low10": {
+        "TP": 411,
+        "FP": 1155,
+        "FN": 1389,
+        "IDSW": 0
+      },
+      "BG_R_low075": {
+        "TP": 411,
+        "FP": 1363,
+        "FN": 1389,
+        "IDSW": 0
+      },
+      "BG_R_low05": {
+        "TP": 411,
+        "FP": 1507,
+        "FN": 1389,
+        "IDSW": 0
+      },
+      "Final": {
+        "TP": 411,
+        "FP": 1172,
+        "FN": 1389,
+        "IDSW": 0
+      },
+      "BG_W0_relaxed_anchor": {
+        "TP": 411,
+        "FP": 1384,
+        "FN": 1389,
+        "IDSW": 0
+      }
+    },
+    "DJI_0345_2": {
+      "receipt_sha256": "1ce89a5806fb0608618a2eaa68e1995193562534f9dc51fb6a24541d83fd3b69",
+      "BG_R_low10": {
+        "TP": 12,
+        "FP": 898,
+        "FN": 2245,
+        "IDSW": 0
+      },
+      "BG_R_low075": {
+        "TP": 12,
+        "FP": 919,
+        "FN": 2245,
+        "IDSW": 0
+      },
+      "BG_R_low05": {
+        "TP": 12,
+        "FP": 1015,
+        "FN": 2245,
+        "IDSW": 0
+      },
+      "Final": {
+        "TP": 12,
+        "FP": 919,
+        "FN": 2245,
+        "IDSW": 0
+      }
+    }
+  },
+  "sequences": {
+    "DJI_0028_3": 570,
+    "DJI_0030_2": 590,
+    "DJI_0032_3": 290,
+    "DJI_0049_2": 90,
+    "DJI_0051_2": 580,
+    "DJI_0061_2": 240,
+    "DJI_0073_3": 360,
+    "DJI_0109_1": 90,
+    "DJI_0119_2": 180,
+    "DJI_0129_2": 590,
+    "DJI_0141_2": 410,
+    "DJI_0155_2": 410,
+    "DJI_0159_2": 250,
+    "DJI_0169_3": 290,
+    "DJI_0173_2": 450,
+    "DJI_0181_3": 320,
+    "DJI_0221_2": 590,
+    "DJI_0225_1": 329,
+    "DJI_0237_2": 410,
+    "DJI_0255_1": 600,
+    "DJI_0257_2": 590,
+    "DJI_0277_2": 366,
+    "DJI_0283_1": 450,
+    "DJI_0303_2": 577,
+    "DJI_0307_2": 180,
+    "DJI_0309_4": 603,
+    "DJI_0325_2": 595,
+    "DJI_0327_3": 390,
+    "DJI_0339_2": 600,
+    "DJI_0345_2": 600
+  },
+  "frames_per_arm": 12590,
+  "source_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "trackeval_commit": "12c8791b303e0a0b50f753af204249e622d0281a",
+  "core_arms": [
+    "BG_R_low10",
+    "BG_R_low075",
+    "BG_R_low05",
+    "Final"
+  ],
+  "auxiliary_case_arms": {
+    "DJI_0327_3": [
+      "BG_W0_emit_only"
+    ],
+    "DJI_0339_2": [
+      "BG_W0_relaxed_anchor"
+    ]
+  },
+  "pooled": {
+    "BG_R_low10": {
+      "TP": 62538,
+      "FP": 15945,
+      "FN": 117234,
+      "IDSW": 352
+    },
+    "BG_R_low075": {
+      "TP": 63465,
+      "FP": 16875,
+      "FN": 116307,
+      "IDSW": 367
+    },
+    "BG_R_low05": {
+      "TP": 64193,
+      "FP": 18118,
+      "FN": 115579,
+      "IDSW": 355
+    },
+    "Final": {
+      "TP": 63048,
+      "FP": 16523,
+      "FN": 116724,
+      "IDSW": 352
+    },
+    "BG_W0_emit_only": {
+      "TP": 9378,
+      "FP": 1949,
+      "FN": 54785,
+      "IDSW": 22
+    },
+    "BG_W0_relaxed_anchor": {
+      "TP": 411,
+      "FP": 1384,
+      "FN": 1389,
+      "IDSW": 0
+    }
+  }
+}

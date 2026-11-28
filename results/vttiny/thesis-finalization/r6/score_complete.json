@@ -1,0 +1,18 @@
+{
+  "status": "R6_TRACK_EVAL_COMPLETE",
+  "sequences": 30,
+  "arms": [
+    "bytetrack",
+    "ocsort",
+    "botsort_no_reid",
+    "native",
+    "BG_R_low10",
+    "BG_R_low075",
+    "BG_R_low05",
+    "Final"
+  ],
+  "frames_per_arm": 12590,
+  "metric_rows": 248,
+  "metrics_sha256": "41b09dea72279d02ce70a70a636c62274d45fd1930bc4bbbc251429f409b027f",
+  "protocol_sha256": "d2d7a4cef3fd200f1c45b7ae48d1a086b2ff8be0032f04a706cc0f362ea5971f"
+}

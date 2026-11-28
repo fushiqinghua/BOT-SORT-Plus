@@ -1,0 +1,31 @@
+device,stage,stage_label,arm,method,component,component_label,status,repeats,frames,latency_basis,latency_repeats,p50_ms,p95_ms,p99_ms,mean_ms
+CPU,cached,缓存回放,native,原版 BoT-SORT,gmc,相机补偿,COMPLETE,3,900,pooled_frame_quantiles,3,0.00063,0.00087,0.0010002,0.0006693733333333333
+CPU,cached,缓存回放,native,原版 BoT-SORT,association,轨迹关联与更新,COMPLETE,3,900,pooled_frame_quantiles,3,0.498011,4.2487985,4.45302961,1.5486353955555556
+CPU,cached,缓存回放,B,B,gmc,相机补偿,COMPLETE,3,900,pooled_frame_quantiles,3,0.00067,0.0011904999999999997,0.0014906999999999993,0.00077252
+CPU,cached,缓存回放,B,B,association,轨迹关联与更新,COMPLETE,3,900,pooled_frame_quantiles,3,1.507103,34.03451324999999,38.212166059999994,9.5339286
+CPU,cached,缓存回放,BG_R,BG_R 0.10,gmc,相机补偿,COMPLETE,3,900,pooled_frame_quantiles,3,0.00066,0.0012404999999999996,0.001643199999999997,0.0007734744444444444
+CPU,cached,缓存回放,BG_R,BG_R 0.10,association,轨迹关联与更新,COMPLETE,3,900,pooled_frame_quantiles,3,1.497023,34.69236395,39.54018925999999,9.57429591
+CPU,cached,缓存回放,Final,BG_R + W0,gmc,相机补偿,COMPLETE,3,900,pooled_frame_quantiles,3,0.00066,0.0015104999999999997,0.0039024999999999976,0.0008651455555555557
+CPU,cached,缓存回放,Final,BG_R + W0,association,轨迹关联与更新,COMPLETE,3,900,pooled_frame_quantiles,3,1.763481,37.68531375,42.136986729999975,10.637624006666668
+CPU,cached,缓存回放,BG_R_low05,BG_R 0.05,gmc,相机补偿,COMPLETE,3,900,pooled_frame_quantiles,3,0.00069,0.00134,0.004101499999999999,0.0008555022222222223
+CPU,cached,缓存回放,BG_R_low05,BG_R 0.05,association,轨迹关联与更新,COMPLETE,3,900,pooled_frame_quantiles,3,1.787152,47.32365234999997,55.80080445999999,13.335210594444442
+GPU 0 + CPU,end_to_end,在线端到端,native,原版 BoT-SORT,gmc,相机补偿,COMPLETE,3,900,pooled_frame_quantiles,3,1.28174,5.2686565,5.5400027199999995,2.3134645933333338
+GPU 0 + CPU,end_to_end,在线端到端,native,原版 BoT-SORT,association,轨迹关联与更新,COMPLETE,3,900,pooled_frame_quantiles,3,0.6506679999999999,4.604508549999999,4.9550889,1.7453569522222223
+GPU 0 + CPU,end_to_end,在线端到端,native,原版 BoT-SORT,detect,目标检测,COMPLETE,3,900,pooled_frame_quantiles,3,18.024438500000002,18.86915645,21.3540369,18.166464563333335
+GPU 0 + CPU,end_to_end,在线端到端,native,原版 BoT-SORT,reid,RGB ReID,COMPLETE,3,900,pooled_frame_quantiles,3,9.7194565,67.48343189999993,71.4468875,26.152713447777778
+GPU 0 + CPU,end_to_end,在线端到端,B,B,gmc,相机补偿,COMPLETE,3,900,pooled_frame_quantiles,3,1.285895,5.265387049999999,5.530065609999999,2.31416257
+GPU 0 + CPU,end_to_end,在线端到端,B,B,association,轨迹关联与更新,COMPLETE,3,900,pooled_frame_quantiles,3,1.7193555,34.935691,39.98485572,9.86536617
+GPU 0 + CPU,end_to_end,在线端到端,B,B,detect,目标检测,COMPLETE,3,900,pooled_frame_quantiles,3,17.970983,18.6571495,21.255542600000002,18.13509991
+GPU 0 + CPU,end_to_end,在线端到端,B,B,reid,RGB ReID,COMPLETE,3,900,pooled_frame_quantiles,3,9.741101,67.19059814999991,71.43036663,26.133775087777778
+GPU 0 + CPU,end_to_end,在线端到端,BG_R,BG_R 0.10,gmc,相机补偿,COMPLETE,3,900,pooled_frame_quantiles,3,3.9933575,27.265776,28.256232,10.851771306666667
+GPU 0 + CPU,end_to_end,在线端到端,BG_R,BG_R 0.10,association,轨迹关联与更新,COMPLETE,3,900,pooled_frame_quantiles,3,1.7047355,34.47215164999999,38.698269289999985,9.79935171111111
+GPU 0 + CPU,end_to_end,在线端到端,BG_R,BG_R 0.10,detect,目标检测,COMPLETE,3,900,pooled_frame_quantiles,3,18.008554,26.6539195,27.0159493,18.905250223333333
+GPU 0 + CPU,end_to_end,在线端到端,BG_R,BG_R 0.10,reid,RGB ReID,COMPLETE,3,900,pooled_frame_quantiles,3,9.71302,66.9349937999999,71.29088577,26.16175522555556
+GPU 0 + CPU,end_to_end,在线端到端,Final,BG_R + W0,gmc,相机补偿,COMPLETE,3,900,pooled_frame_quantiles,3,3.994662,27.180584999999997,28.156425130000002,10.823546032222223
+GPU 0 + CPU,end_to_end,在线端到端,Final,BG_R + W0,association,轨迹关联与更新,COMPLETE,3,900,pooled_frame_quantiles,3,1.9926425000000003,37.798909849999994,42.836005499999985,10.917034154444444
+GPU 0 + CPU,end_to_end,在线端到端,Final,BG_R + W0,detect,目标检测,COMPLETE,3,900,pooled_frame_quantiles,3,18.014607499999997,20.901417,24.43318681,18.459395832222224
+GPU 0 + CPU,end_to_end,在线端到端,Final,BG_R + W0,reid,RGB ReID,COMPLETE,3,900,pooled_frame_quantiles,3,9.71408,67.0327378999999,71.52415529,26.11565012666667
+GPU 0 + CPU,end_to_end,在线端到端,BG_R_low05,BG_R 0.05,gmc,相机补偿,COMPLETE,3,900,pooled_frame_quantiles,3,3.9882169999999997,27.167365899999997,28.18947992,10.833172185555554
+GPU 0 + CPU,end_to_end,在线端到端,BG_R_low05,BG_R 0.05,association,轨迹关联与更新,COMPLETE,3,900,pooled_frame_quantiles,3,1.976268,47.95372069999999,56.22139624,13.52708076888889
+GPU 0 + CPU,end_to_end,在线端到端,BG_R_low05,BG_R 0.05,detect,目标检测,COMPLETE,3,900,pooled_frame_quantiles,3,18.5159295,26.3654281,26.74221801,19.962527135555554
+GPU 0 + CPU,end_to_end,在线端到端,BG_R_low05,BG_R 0.05,reid,RGB ReID,COMPLETE,3,900,pooled_frame_quantiles,3,9.7232255,67.1121549499999,71.2512475,26.132931982222225

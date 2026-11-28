@@ -1,0 +1,52 @@
+{
+  "schema": "r5_factorial_report_v1",
+  "input_sha256": {
+    "plan.json": "50ccca0264c2fb16789b2c093e4afd3af3c0b24146f791d2f34a7ef5688975f1",
+    "complete.json": "56f2d212134cce5a59d818fc667e5aa55ab62a003e299e5b222c2e0386a88bbb",
+    "checks.json": "8009bdf9b5db462619f591e6b9698f7622645c9e07fd80fe3e86a8ab88342e33",
+    "metrics/summary.json": "0431d7d6bed9adecd2a7bc656ff4bac07b3fa05d39dff01752f258149d1d65cb",
+    "smoke/verification.json": "0548dac80456580439e5bae934c31673157db76108d971f5286b6f714cc81901",
+    "full/verification.json": "30033691797028230cb29d60e5c15335dc1963aaef265f528b6f3ae34694922a"
+  },
+  "output_sha256": {
+    "factorial.csv": "4cfebdca557f7c3719a58f3f2d8c843741ee62b802591fc9a853cd76840df739",
+    "paired_per_sequence.csv": "ebe139ba9e69bd4b7e4c2f91a348c337bd1382d53eb14a46d2a296e7e7e27741",
+    "conditional_effects.csv": "317c9a4427604c038a3613794e7d739ee980c1f18d35e7bfc76a453ddbe96f86",
+    "conditional_per_sequence.csv": "3199f1e52b9ac1bb929e7d493f9a086235025dce6a4604fdccba1baecc1b148d",
+    "sequence_directions.csv": "115e77ae1e809f39cdfb3042e72d2a73a3876ebd57f6e67110e6fb4e13ebeb56",
+    "interactions.csv": "172c1cb052694f63634e9d9d4936054a5b290e41a11935fa9136e3b8eedee90d",
+    "REPORT.md": "af37f576787eb833045d3d7765ed6a27a32d4163fa456aa79a62400f5d5316d2"
+  },
+  "sequence_lengths": {
+    "DJI_0028_3": 570,
+    "DJI_0030_2": 590,
+    "DJI_0032_3": 290,
+    "DJI_0049_2": 90,
+    "DJI_0051_2": 580,
+    "DJI_0061_2": 240,
+    "DJI_0073_3": 360,
+    "DJI_0109_1": 90,
+    "DJI_0119_2": 180,
+    "DJI_0129_2": 590,
+    "DJI_0141_2": 410,
+    "DJI_0155_2": 410,
+    "DJI_0159_2": 250,
+    "DJI_0169_3": 290,
+    "DJI_0173_2": 450,
+    "DJI_0181_3": 320,
+    "DJI_0221_2": 590,
+    "DJI_0225_1": 329,
+    "DJI_0237_2": 410,
+    "DJI_0255_1": 600,
+    "DJI_0257_2": 590,
+    "DJI_0277_2": 366,
+    "DJI_0283_1": 450,
+    "DJI_0303_2": 577,
+    "DJI_0307_2": 180,
+    "DJI_0309_4": 603,
+    "DJI_0325_2": 595,
+    "DJI_0327_3": 390,
+    "DJI_0339_2": 600,
+    "DJI_0345_2": 600
+  }
+}

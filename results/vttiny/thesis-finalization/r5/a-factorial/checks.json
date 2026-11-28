@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "smoke_sha256": "0548dac80456580439e5bae934c31673157db76108d971f5286b6f714cc81901",
+  "full_sha256": "30033691797028230cb29d60e5c15335dc1963aaef265f528b6f3ae34694922a",
+  "original_native_off_reused": true,
+  "original_native_w_reused": true,
+  "frozen_inputs": true,
+  "full_off_mot_parity": [
+    "G",
+    "BG_core"
+  ],
+  "shadow_force_reject_state_and_events_parity": [
+    "N",
+    "G",
+    "BG_core"
+  ]
+}

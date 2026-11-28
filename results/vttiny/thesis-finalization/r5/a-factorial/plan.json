@@ -1,0 +1,102 @@
+{
+  "source_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "lengths": {
+    "DJI_0028_3": 570,
+    "DJI_0030_2": 590,
+    "DJI_0032_3": 290,
+    "DJI_0049_2": 90,
+    "DJI_0051_2": 580,
+    "DJI_0061_2": 240,
+    "DJI_0073_3": 360,
+    "DJI_0109_1": 90,
+    "DJI_0119_2": 180,
+    "DJI_0129_2": 590,
+    "DJI_0141_2": 410,
+    "DJI_0155_2": 410,
+    "DJI_0159_2": 250,
+    "DJI_0169_3": 290,
+    "DJI_0173_2": 450,
+    "DJI_0181_3": 320,
+    "DJI_0221_2": 590,
+    "DJI_0225_1": 329,
+    "DJI_0237_2": 410,
+    "DJI_0255_1": 600,
+    "DJI_0257_2": 590,
+    "DJI_0277_2": 366,
+    "DJI_0283_1": 450,
+    "DJI_0303_2": 577,
+    "DJI_0307_2": 180,
+    "DJI_0309_4": 603,
+    "DJI_0325_2": 595,
+    "DJI_0327_3": 390,
+    "DJI_0339_2": 600,
+    "DJI_0345_2": 600
+  },
+  "factors": {
+    "N": [
+      0,
+      0,
+      0
+    ],
+    "B": [
+      1,
+      0,
+      0
+    ],
+    "G": [
+      0,
+      1,
+      0
+    ],
+    "W": [
+      0,
+      0,
+      1
+    ],
+    "BG_core": [
+      1,
+      1,
+      0
+    ],
+    "BW": [
+      1,
+      0,
+      1
+    ],
+    "GW": [
+      0,
+      1,
+      1
+    ],
+    "BG_core_W": [
+      1,
+      1,
+      1
+    ]
+  },
+  "smoke": [
+    "DJI_0030_2",
+    "DJI_0169_3",
+    "DJI_0109_1",
+    "DJI_0173_2",
+    "DJI_0221_2",
+    "DJI_0028_3",
+    "DJI_0339_2"
+  ],
+  "smoke_frames": 3180,
+  "prediction_bundle_sha256": "557ce26799793b80666d62533ae4ad4b7d37695a131dab9ecbb90612e7009ce0",
+  "evaluation_inputs_sha256": "0169dd9f9536f548767a38cd32b9bc29da87715ff7155cc67e71d9917e1ce9b9",
+  "reused_protocol_sha256": {
+    "N": "fbe726f6c381118c6b2f5aa468f78dde70788492adba36abb17c8ed8e55c6287",
+    "W": "ba9add6dc3eb1698a9fba646a2f309abe2a6b8dc7770c969e1a4b1cb3e8a9450",
+    "B": "77a5472a2d90b63f95d6147f0711b38cff465015dfac3fe276d68aec755d2499",
+    "BW": "b2560193bc1f65ee1ccbd89830bd60f7a390e3763068c3013ef056e54c2e79b2",
+    "G": "984578ffea2db8977ba41797b7a544fdc694971b71089765e51ff16cb3416869",
+    "BG_core": "99b3ccbb75ee49bdcfc7b54620926d02e9e8d67eef12f7b0c4c9257412b4894c"
+  },
+  "trackeval_commit": "12c8791b303e0a0b50f753af204249e622d0281a",
+  "trackeval_source_manifest_sha256": "76e6608c3027a601f7cd8e724a4c3d967be8b153e811f7648ad2150b1f9a5e82",
+  "only_core_factorial": true,
+  "r_in_factorial": false,
+  "worker_limit": 6
+}

@@ -1,0 +1,35 @@
+{
+  "status": "R5_FACTORIAL_COMPLETE",
+  "sequences": 30,
+  "frames_per_arm": 12590,
+  "metric_sha256": "0431d7d6bed9adecd2a7bc656ff4bac07b3fa05d39dff01752f258149d1d65cb",
+  "full_verification_sha256": "8009bdf9b5db462619f591e6b9698f7622645c9e07fd80fe3e86a8ab88342e33",
+  "arms": [
+    "N",
+    "B",
+    "G",
+    "W",
+    "BG_core",
+    "BW",
+    "GW",
+    "BG_core_W"
+  ],
+  "imported": [
+    "N",
+    "W",
+    "B",
+    "BW",
+    "G",
+    "BG_core"
+  ],
+  "executed_factorial": [
+    "GW",
+    "BG_core_W"
+  ],
+  "technical_full_replays": [
+    "G_off",
+    "BG_core_off"
+  ],
+  "source_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "r_in_factorial": false
+}

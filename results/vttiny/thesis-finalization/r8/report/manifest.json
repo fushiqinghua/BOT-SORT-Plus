@@ -1,0 +1,18 @@
+{
+  "schema": "r8_runtime_report_v1",
+  "source_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "measurements_sha256": "a850b9225dc6642791cd689198358e3a78420e07245953a639ccbb139815afea",
+  "generator_sha256": "34d5b69c984f9282c24ac8ff9c64b8049ee020836617bffa491584ae9ba5e748",
+  "parity_sha256": "716b545fa41779317a20d04e84c076e83655ce83f8fded7cc0fed2ec7a3f6110",
+  "output_sha256": {
+    "t5_runtime.csv": "2100bd876fef4c595e55fdf2dad0c93b1b57a5ef8a988e7e9dc3ff82aff9ecfa",
+    "t5_repeats.csv": "6058985449900da8a707a5d49392bb949d0fbd9e0dd449e75247fcfdb18476f5",
+    "t5_method_deltas.csv": "5c57b27d6502709698954cc5124694bd1ab7edbdd04459cee1a1737c535fac82",
+    "t5_stage_breakdown.csv": "e817a3225a2e7a490e2f0ede61299c5a75431f5f9fed1a9964da298d0a398b93",
+    "REPORT.md": "aa3af1a8d1feedc55ae181ea7bdc46c8b031e4504d81bda07f4c197c61e75500",
+    "f10_runtime_latency.svg": "e8a27f68a992917670cadb5987b144f4ec40971f73bb2a1a0cbdb16b2873f4b0",
+    "f10_runtime_latency.pdf": "04a40932f2981e80dc877f0b5bdf61dae1abf80256196c2be2f253187c80f5ee",
+    "f10_runtime_latency.png": "d91c4ab5fbb507bea8f72b945062cf21563b6f25819e7fbde1a8032361624ec7",
+    "figure_manifest.json": "bfbaa08e8b6fc86d8038df3fc3ebc630c3f9d55379c65c7864255af9a21dec45"
+  }
+}

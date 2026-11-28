@@ -1,0 +1,16 @@
+{
+  "status": "R6_COMPLETE",
+  "sequences": 30,
+  "arms": [
+    "bytetrack",
+    "ocsort",
+    "botsort_no_reid",
+    "native",
+    "BG_R_low10",
+    "BG_R_low075",
+    "BG_R_low05",
+    "Final"
+  ],
+  "score_sha256": "3a1aa4b9c91928990bc29d928b1f64fe1d19d2f907b50254877dfc9eded0cb31",
+  "strata_sha256": "f928750c81429fbc152ac97bd8bd92e3ee6018983b88f7ced5d0b34a84f1d976"
+}

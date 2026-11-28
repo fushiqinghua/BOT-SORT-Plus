@@ -1,0 +1,17 @@
+{
+  "schema": "r8_runtime_report_v1",
+  "source_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "measurements_sha256": "a850b9225dc6642791cd689198358e3a78420e07245953a639ccbb139815afea",
+  "generator_sha256": "34d5b69c984f9282c24ac8ff9c64b8049ee020836617bffa491584ae9ba5e748",
+  "parity_sha256": "716b545fa41779317a20d04e84c076e83655ce83f8fded7cc0fed2ec7a3f6110",
+  "figure": "F10",
+  "figure_data": "t5_runtime.csv",
+  "figure_data_sha256": "2100bd876fef4c595e55fdf2dad0c93b1b57a5ef8a988e7e9dc3ff82aff9ecfa",
+  "caption": "F10. Frame-latency distribution by measured stage, device, and method. Lines join p50 to p95, and open circles mark p99. Each panel uses its own millisecond scale. Per-stage scope and the source of the latency quantiles are recorded with the numerical evidence.",
+  "dpi": 300,
+  "plot_sha256": {
+    "f10_runtime_latency.svg": "e8a27f68a992917670cadb5987b144f4ec40971f73bb2a1a0cbdb16b2873f4b0",
+    "f10_runtime_latency.pdf": "04a40932f2981e80dc877f0b5bdf61dae1abf80256196c2be2f253187c80f5ee",
+    "f10_runtime_latency.png": "d91c4ab5fbb507bea8f72b945062cf21563b6f25819e7fbde1a8032361624ec7"
+  }
+}

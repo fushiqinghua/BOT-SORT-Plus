@@ -1,0 +1,61 @@
+{
+  "source_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "lengths": {
+    "DJI_0028_3": 570,
+    "DJI_0030_2": 590,
+    "DJI_0032_3": 290,
+    "DJI_0049_2": 90,
+    "DJI_0051_2": 580,
+    "DJI_0061_2": 240,
+    "DJI_0073_3": 360,
+    "DJI_0109_1": 90,
+    "DJI_0119_2": 180,
+    "DJI_0129_2": 590,
+    "DJI_0141_2": 410,
+    "DJI_0155_2": 410,
+    "DJI_0159_2": 250,
+    "DJI_0169_3": 290,
+    "DJI_0173_2": 450,
+    "DJI_0181_3": 320,
+    "DJI_0221_2": 590,
+    "DJI_0225_1": 329,
+    "DJI_0237_2": 410,
+    "DJI_0255_1": 600,
+    "DJI_0257_2": 590,
+    "DJI_0277_2": 366,
+    "DJI_0283_1": 450,
+    "DJI_0303_2": 577,
+    "DJI_0307_2": 180,
+    "DJI_0309_4": 603,
+    "DJI_0325_2": 595,
+    "DJI_0327_3": 390,
+    "DJI_0339_2": 600,
+    "DJI_0345_2": 600
+  },
+  "inference_bundle_sha256": "6a5656c607ac1956ae5943476e6771f7e270907a691ff2c7ce10b148c67b14f9",
+  "evaluation_inputs_sha256": "0169dd9f9536f548767a38cd32b9bc29da87715ff7155cc67e71d9917e1ce9b9",
+  "trackeval_commit": "12c8791b303e0a0b50f753af204249e622d0281a",
+  "smoke": [
+    "DJI_0030_2",
+    "DJI_0169_3",
+    "DJI_0109_1",
+    "DJI_0173_2",
+    "DJI_0221_2",
+    "DJI_0028_3",
+    "DJI_0339_2"
+  ],
+  "threshold": {
+    "BG_R_low10": 0.1,
+    "BG_R_low075": 0.075,
+    "BG_R_low05": 0.05,
+    "Final": 0.1
+  },
+  "fixed_camera": "adaptive_gmc",
+  "w0_enabled_only_for": "Final",
+  "ground_truth_in_prediction": false,
+  "historical_protocol_sha256": {
+    "BG_R_low10": "2001e66109404d3a90def2e69153e298f82fdac704d93ed0773868e5d7a21f98",
+    "BG_R_low05": "353b6c248809e7860d97308c3b6c5ef54e680a0e9bea15912bc3c62eede3b922",
+    "Final": "60e2161caf3ac28fd66f31c558e2d4db7554e529ed37b7006f1c6cb29ba1ccdb"
+  }
+}

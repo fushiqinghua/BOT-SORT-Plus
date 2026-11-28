@@ -2,7 +2,7 @@
 
 本分支 `research/vttiny-thesis-finalization` 从已完成 W R4.2 的冻结提交 `f90501853b07bcca5d10e99cd17f6dc9db42bfb4` 建立。保留既有实现与实验归档作为可追溯参考；R5–R8 的新增实现、实验结果与论文图表在本分支独立维护，不再写入 `research/vttiny-weak-evidence`。
 
-**当前任务：[R5 完整消融及论文图表任务书](docs/botsort_plus/thesis_r5/EXPERIMENT_PLAN.md)**。状态：DESIGN_ONLY；新增执行器和实测结果尚未完成。R6 横向与困难场景分析、R7 真实案例及泛化、R8 运行效率见同一任务书。历史运行命令仅供复现，不是本轮新执行器。
+**实验归档：[R5–R8 论文定型实验](results/vttiny/thesis-finalization/README.md)**。查看完整消融、困难场景分析、关键案例、运行时指标和复现方式。[原始任务书](docs/botsort_plus/thesis_r5/EXPERIMENT_PLAN.md)保留作预先规划记录。
 
 ---
 

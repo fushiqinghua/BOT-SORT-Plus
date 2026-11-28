@@ -1,0 +1,28 @@
+{
+  "status": "UNVERIFIED",
+  "mapping": {},
+  "scope": "Official 30-sequence VT-Tiny-MOT test split",
+  "evidence": [
+    {
+      "source": "Official VT-Tiny-MOT release and server copy of VT-Tiny-MOT.zip",
+      "url": "https://github.com/xuqingyu26/HGTMT#vt-tiny-mot-dataset",
+      "finding": "The six RGB/IR/combined train/test COCO annotation indexes identify released clips. Their video records contain id, name, fps, width and height. No field identifies a parent recording. Seqinfo and GT archives are clip-level."
+    },
+    {
+      "source": "Released combined test annotation index",
+      "path_in_archive": "VT-Tiny-MOT/annotations/instances_test2017.json",
+      "sha256": "cffa04c399bc9f96f7e74dcf0596c2ce569324c5a42eded83dcf065e118e9c64",
+      "finding": "IDs and RGB/IR paths resolve to cropped clip names, not original recordings."
+    },
+    {
+      "source": "HGT-Track paper, dataset acquisition and annotations",
+      "url": "https://arxiv.org/html/2412.10861v1#S5.SS1",
+      "finding": "The dataset section describes synchronized acquisition and annotation without a per-clip mapping to source recordings."
+    },
+    {
+      "source": "Existing TCO grouping and J1 manifests",
+      "finding": "Existing groups were inferred from names, with duplicate checks. They are proxy groups and do not verify recording membership."
+    }
+  ],
+  "decision": "Report leave-one-sequence only. A verified complete mapping is required for leave-one-parent-video."
+}

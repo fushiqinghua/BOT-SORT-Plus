@@ -1,0 +1,9 @@
+{
+  "github_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "archive_sha256": "55c550234999f45e4082f796070cabe2cac64443e703b05e27b3eb4fb7eb4c17",
+  "overlay_version": "9f2eb95e2542fec5",
+  "overlays_sha256": {
+    "runner.py": "7340a177a56de88bae8788762f53095a4592620d2647a9129eb7c4f0eabc3583",
+    "native_core.py": "16100414f383f473266d30e8d09e12d1afb1c348b91c538f8b2c3f7fbe9e3091"
+  }
+}

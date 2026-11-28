@@ -1,0 +1,22 @@
+{
+  "schema": "r6_report_v1",
+  "inputs_sha256": {
+    "metrics": "41b09dea72279d02ce70a70a636c62274d45fd1930bc4bbbc251429f409b027f",
+    "protocol": "d2d7a4cef3fd200f1c45b7ae48d1a086b2ff8be0032f04a706cc0f362ea5971f",
+    "strata": "f928750c81429fbc152ac97bd8bd92e3ee6018983b88f7ced5d0b34a84f1d976"
+  },
+  "generator_sha256": "d3dc9ef429e8fb822a21ed294c285152fa0b2c0e4a813ac3cd09fd15caeaeca7",
+  "source_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "trackeval_commit": "12c8791b303e0a0b50f753af204249e622d0281a",
+  "output_sha256": {
+    "t4_comparison.csv": "89b272e7e13f60612aed929fc7e01d9a8e226ee9a11dea89cfebe86793cfa0df",
+    "t4_per_sequence.csv": "1de78f035175efad12e9e38a5712825a4d999a8f98a2a2936328e5558411e631",
+    "REPORT.md": "63ab665e696b06ef726b232c6e7fb7d0340fdc76bea3323ebf0fc5217af5e85f",
+    "f8_difficulty_strata.csv": "0ce9a76fa2bc926828112a0284266c09fd4ded2ce7edbd6c65b72aa086fff6ad",
+    "f8_per_sequence.csv": "a0a041afdb72af315acc91de11900f7889ba79a606081cb69169bdbfd6eb50ee",
+    "figure_manifest.json": "7bd45229bb93597fefcf11db0ca446f6c0331ffb5b1eaa68aad8af36ec961665",
+    "f8_difficulty_strata.svg": "5f70df3da85a9ac0395963d65f56d11ae939e99ac9079eac54c1c93942fbbc3a",
+    "f8_difficulty_strata.pdf": "affb39bd71fae54315843d0802a456f7312bb20c6a5db54d03725a60d9977cf5",
+    "f8_difficulty_strata.png": "5fac077330e5d446876e6c3102309d4c0591307c33f72db1ce6522667d942605"
+  }
+}

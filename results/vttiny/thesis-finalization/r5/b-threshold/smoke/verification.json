@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "frames": 3180,
+  "protocol_sha256": "9f225d80b34b66dd1070a43342668bca73d572485964e89556cd6edbfd65956e",
+  "per_sequence": {
+    "DJI_0030_2": {
+      "frames": 590,
+      "mot_sha256": "8afc29875c44300024165cedc3b7cc572539047227a44089f69f067a4097f2e5",
+      "warp_sha256": "46490be5e66142a41b3cd0c2147228c8c940addb1ba6248b9ae6bfe26c5f5f34",
+      "w0_commits": 0,
+      "effective_low": 0.075,
+      "high": 0.5,
+      "boundary_pass": true,
+      "native_low_rows": 2507,
+      "newly_admitted_low_rows": 234
+    },
+    "DJI_0169_3": {
+      "frames": 290,
+      "mot_sha256": "6f6059bdee7de5b34143c85eb36bfccc575fc91cdd0e70d180505b8c2f5eeb7f",
+      "warp_sha256": "e89c0754d79517a7b8bc5b13d85889f126a6e22d69846138b22dd58686129ff7",
+      "w0_commits": 0,
+      "effective_low": 0.075,
+      "high": 0.5,
+      "boundary_pass": true,
+      "native_low_rows": 2801,
+      "newly_admitted_low_rows": 458
+    },
+    "DJI_0109_1": {
+      "frames": 90,
+      "mot_sha256": "eeabd9a5037e1689d93bd557ca5db7659f6ffc694fe99c04a67d7cbce258dc35",
+      "warp_sha256": "9d3c25887b1f298a2ba31542a5df8c9c0fdab33493eefc0ff21abaa0efe1a3d9",
+      "w0_commits": 0,
+      "effective_low": 0.075,
+      "high": 0.5,
+      "boundary_pass": true,
+      "native_low_rows": 312,
+      "newly_admitted_low_rows": 85
+    },
+    "DJI_0173_2": {
+      "frames": 450,
+      "mot_sha256": "8c3f6ef5ce390caaf5df4a83606a9092eae531a3932f0f2a16fb63a22b83dde5",
+      "warp_sha256": "01e89867cdf01eb9eea3af6807c05de75193784f4eb1ade39cd706b09f924a1d",
+      "w0_commits": 0,
+      "effective_low": 0.075,
+      "high": 0.5,
+      "boundary_pass": true,
+      "native_low_rows": 138,
+      "newly_admitted_low_rows": 36
+    },
+    "DJI_0221_2": {
+      "frames": 590,
+      "mot_sha256": "50f19f830c2279dfc28f889d512bb847d9ed92f8114042392f439b6214454a09",
+      "warp_sha256": "a0a73efa94a57bfd776ebf5b6f00db63179c67b2b0a5dbf7f1225b9982e67f51",
+      "w0_commits": 0,
+      "effective_low": 0.075,
+      "high": 0.5,
+      "boundary_pass": true,
+      "native_low_rows": 831,
+      "newly_admitted_low_rows": 144
+    },
+    "DJI_0028_3": {
+      "frames": 570,
+      "mot_sha256": "2eefc2e21bcf2bfab029a53e4a3b49ef21d61094797ac8eedaf46c55f796dd5d",
+      "warp_sha256": "708f3b094688657df9b8916b9594e56dc3e01cd4ab69ced65eb260f6dd55277f",
+      "w0_commits": 0,
+      "effective_low": 0.075,
+      "high": 0.5,
+      "boundary_pass": true,
+      "native_low_rows": 1350,
+      "newly_admitted_low_rows": 150
+    },
+    "DJI_0339_2": {
+      "frames": 600,
+      "mot_sha256": "223e34c2b474d0a185668c7c39fb81a8f39c3af6661ed59f0421f5a44c45ad44",
+      "warp_sha256": "1136357b4e12ac1b1034df176d49726f5489337c675bbba437847fd3e526e513",
+      "w0_commits": 0,
+      "effective_low": 0.075,
+      "high": 0.5,
+      "boundary_pass": true,
+      "native_low_rows": 1861,
+      "newly_admitted_low_rows": 303
+    }
+  }
+}
