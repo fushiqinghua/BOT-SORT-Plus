@@ -1,0 +1,65 @@
+{
+  "schema": "tcmo_r0_m0_risk_v1",
+  "status": "M0_RISK_CAPTURE_COMPLETE",
+  "sequences": {
+    "DJI_0030_2": 590,
+    "DJI_0061_2": 240,
+    "DJI_0327_3": 390,
+    "DJI_0339_2": 600
+  },
+  "total_frames": 1820,
+  "method": "evidence_both",
+  "W0": true,
+  "tracker_modification": false,
+  "ground_truth_read": false,
+  "auxiliary_cache_read": false,
+  "sampler_sha256": "9528fd9c6e3e6aa155ea9c1f70494d356d1de5e5e8f4c5d41ad692794bc8bb0b",
+  "prediction_bundle_sha256": "557ce26799793b80666d62533ae4ad4b7d37695a131dab9ecbb90612e7009ce0",
+  "prediction_protocol_sha256": "b824545ae7c2fbb95b2612460bfeb9354e60622ae6a68516ec68bd26a64fb670",
+  "risk": {
+    "DJI_0030_2": {
+      "frames": 590,
+      "sha256": "6763b9fc3c80dec31b0db90c663b7cab3c559eea3aebc37ca3831d6157dac6c6",
+      "counts": {
+        "frames": 590,
+        "confirmed_active": 2846,
+        "seen_after_native_B": 36,
+        "eligible": 10,
+        "W_commits": 10
+      }
+    },
+    "DJI_0061_2": {
+      "frames": 240,
+      "sha256": "624c8103180dad83f4490762cc27ae61853ea2dd25c2e3b95077d0e588d4b4c0",
+      "counts": {
+        "frames": 240,
+        "confirmed_active": 10740,
+        "seen_after_native_B": 823,
+        "eligible": 449,
+        "W_commits": 151
+      }
+    },
+    "DJI_0327_3": {
+      "frames": 390,
+      "sha256": "0d473ca2e3d3467d4786b5af1ca539c506888dceafa3dc004e098bad69bd0324",
+      "counts": {
+        "frames": 390,
+        "confirmed_active": 11395,
+        "seen_after_native_B": 376,
+        "eligible": 60,
+        "W_commits": 168
+      }
+    },
+    "DJI_0339_2": {
+      "frames": 600,
+      "sha256": "b500b8db674bf41379f82e63998758411837bd21cbef12c7b5d6994a6eada8b5",
+      "counts": {
+        "frames": 600,
+        "confirmed_active": 1580,
+        "seen_after_native_B": 46,
+        "eligible": 14,
+        "W_commits": 14
+      }
+    }
+  }
+}

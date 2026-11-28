@@ -1,0 +1,1010 @@
+{
+  "schema": "tcmo_r0_official_test_gt_identity_audit_v1",
+  "status": "COMPLETE_KEYS_ONLY",
+  "mapped_coordinates_used": false,
+  "used_for_mapping_selection_or_fit": false,
+  "frozen_mapping_sha256": "7cec1931c1fa5805f45de8bafbfb5aab201aba61c2021985a61cb14d14647da0",
+  "official_input_frames": 12590,
+  "key": "sequence, 1-based MOT frame, native tracking ID, category checked separately; flag-zero rows excluded",
+  "overall": {
+    "common_id_keys": 154102,
+    "same_category_keys": 154102,
+    "rgb_gt_id_zero_keys": 0,
+    "ir_gt_id_zero_keys": 0,
+    "common_gt_id_zero_keys": 0,
+    "rgb_only_keys": 25670,
+    "ir_only_keys": 34527,
+    "rgb_eligible": 179772,
+    "ir_eligible": 188629
+  },
+  "by_sequence": [
+    {
+      "sequence": "DJI_0028_3",
+      "frames": 570,
+      "common_id_keys": 4992,
+      "same_category_keys": 4992,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 69,
+      "ir_only_keys": 67,
+      "rgb_eligible": 5061,
+      "ir_eligible": 5059,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "5227e9fb66105ff161944d80143e1e0aec867077f8a8daa271eb2729b9a0ab1c",
+          "eligible_unique": 5061,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 5061
+          }
+        },
+        "ir": {
+          "gt_sha256": "6ce3f0b37217708ac1cbbc1286986d1b759ca20701275cd2f790fcce014518f2",
+          "eligible_unique": 5059,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 5059
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0030_2",
+      "frames": 590,
+      "common_id_keys": 4570,
+      "same_category_keys": 4570,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 26,
+      "ir_only_keys": 6,
+      "rgb_eligible": 4596,
+      "ir_eligible": 4576,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "ab2838acc1855700f93dcf0cf50457b8b6b7912444b654fa9def805cb4bd7fd9",
+          "eligible_unique": 4596,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 4596
+          }
+        },
+        "ir": {
+          "gt_sha256": "44ca5fb208c51c78392a10b7cadecf830acf33c776f68eb334aea0dca69a4446",
+          "eligible_unique": 4576,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 4576
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0032_3",
+      "frames": 290,
+      "common_id_keys": 2646,
+      "same_category_keys": 2646,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 2042,
+      "ir_only_keys": 2503,
+      "rgb_eligible": 4688,
+      "ir_eligible": 5149,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "3ae8afb25434ae76aba059e1c1e5247b9d989a04893810dc9bfde75c38a52b46",
+          "eligible_unique": 4688,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 4688
+          }
+        },
+        "ir": {
+          "gt_sha256": "d140a0a5cd946d69e1bb274a69199fa5bd3de463b37e543219275c6d8f11cfb7",
+          "eligible_unique": 5149,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 5149
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0049_2",
+      "frames": 90,
+      "common_id_keys": 572,
+      "same_category_keys": 572,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 0,
+      "ir_only_keys": 120,
+      "rgb_eligible": 572,
+      "ir_eligible": 692,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "544fa0931afba5ea350d879996eecbb7886a77929db404f80c65816682ae77dd",
+          "eligible_unique": 572,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 572
+          }
+        },
+        "ir": {
+          "gt_sha256": "08f8e8fff4388a7d8ceb3016d275fddafcc189fb930f14dbc35f76ea3a69bc79",
+          "eligible_unique": 692,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 692
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0051_2",
+      "frames": 580,
+      "common_id_keys": 1120,
+      "same_category_keys": 1120,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 0,
+      "ir_only_keys": 40,
+      "rgb_eligible": 1120,
+      "ir_eligible": 1160,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "abe863cad93f9c40a4bdccfb5e7da1c57d95ce7d072c4bfded0d0c537d5b05ab",
+          "eligible_unique": 1120,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 1120
+          }
+        },
+        "ir": {
+          "gt_sha256": "a3bf4da1034834860aba8ed186d2e23e07fa1f52bb31b720dcc971a640020727",
+          "eligible_unique": 1160,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 1160
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0061_2",
+      "frames": 240,
+      "common_id_keys": 20025,
+      "same_category_keys": 20025,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 5553,
+      "ir_only_keys": 5325,
+      "rgb_eligible": 25578,
+      "ir_eligible": 25350,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "0ce40ba303ff643b36c9164e3b0f5e7253172a41236883e834c7143b2953aee6",
+          "eligible_unique": 25578,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 25578
+          }
+        },
+        "ir": {
+          "gt_sha256": "d5d037b92a6916a7c2d5db9fbdb211068cbea895a5d7841e29a7e41961d5ac62",
+          "eligible_unique": 25350,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 25350
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0073_3",
+      "frames": 360,
+      "common_id_keys": 18259,
+      "same_category_keys": 18259,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 931,
+      "ir_only_keys": 1122,
+      "rgb_eligible": 19190,
+      "ir_eligible": 19381,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "b60b00d7e6ffb24a7deb7237608fe5d37f819d8b5e17addc321984cd359af5ff",
+          "eligible_unique": 19190,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 19190
+          }
+        },
+        "ir": {
+          "gt_sha256": "2eced67d7aa67fcf4d99661a85a9827b5178ba68a4eb5e0830c1ab268419584d",
+          "eligible_unique": 19381,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 19381
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0109_1",
+      "frames": 90,
+      "common_id_keys": 90,
+      "same_category_keys": 90,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 0,
+      "ir_only_keys": 0,
+      "rgb_eligible": 90,
+      "ir_eligible": 90,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "014a9d4b558e01900d829c02d796606fd0e56b7e34d1668f5f56747875765d95",
+          "eligible_unique": 90,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 90
+          }
+        },
+        "ir": {
+          "gt_sha256": "d4114a48fc2c254ca25926e4766c13af5cf2563eabd6038d4a53675f6515b2d6",
+          "eligible_unique": 90,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 90
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0119_2",
+      "frames": 180,
+      "common_id_keys": 360,
+      "same_category_keys": 360,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 0,
+      "ir_only_keys": 0,
+      "rgb_eligible": 360,
+      "ir_eligible": 360,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "bc5333e0e308986d374be6ee303bd3a1693c3c473d381469ef7a7f6469bc69ef",
+          "eligible_unique": 360,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 360
+          }
+        },
+        "ir": {
+          "gt_sha256": "dceedaa0c70f310b968c080e89dff1973df20d84b612edf517a338f93efd0fdb",
+          "eligible_unique": 360,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 360
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0129_2",
+      "frames": 590,
+      "common_id_keys": 590,
+      "same_category_keys": 590,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 0,
+      "ir_only_keys": 0,
+      "rgb_eligible": 590,
+      "ir_eligible": 590,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "9f8ba6228889bb9da854db6bd27ea504b3ef35d9d1d3ef4d99e39c0a93441800",
+          "eligible_unique": 590,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 590
+          }
+        },
+        "ir": {
+          "gt_sha256": "68daa0bd0d8017f2b3a588dca808a241af343f5df17f2e95ead2cf2375281d7c",
+          "eligible_unique": 590,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 590
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0141_2",
+      "frames": 410,
+      "common_id_keys": 15441,
+      "same_category_keys": 15441,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 1705,
+      "ir_only_keys": 2375,
+      "rgb_eligible": 17146,
+      "ir_eligible": 17816,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "40752ca09de1a71e460b7ce4bc0c1615839afb0c78131efc0b713bf2be064347",
+          "eligible_unique": 17146,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 17146
+          }
+        },
+        "ir": {
+          "gt_sha256": "35e2f8e4965e02775f53274a011de8588e2a2f7aeca35852048e5fa9edc4cb67",
+          "eligible_unique": 17816,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 17816
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0155_2",
+      "frames": 410,
+      "common_id_keys": 360,
+      "same_category_keys": 360,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 0,
+      "ir_only_keys": 50,
+      "rgb_eligible": 360,
+      "ir_eligible": 410,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "74c6d92dd099d75ac0b5c9a609fe9e59172746e8995d6a7c53e2700956141c7d",
+          "eligible_unique": 360,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 360
+          }
+        },
+        "ir": {
+          "gt_sha256": "73f40eda843040e28271cb139e4af476d37bff306ced824b671791306c5a2966",
+          "eligible_unique": 410,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 410
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0159_2",
+      "frames": 250,
+      "common_id_keys": 250,
+      "same_category_keys": 250,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 0,
+      "ir_only_keys": 0,
+      "rgb_eligible": 250,
+      "ir_eligible": 250,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "3ffd6d1a95f4027b36243efa0d92989df8c683a6905a516d2fd328eaa5c4e9eb",
+          "eligible_unique": 250,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 250
+          }
+        },
+        "ir": {
+          "gt_sha256": "174b0a0447327d28e14c96659701f64e47701a9339796039786792d510a8243f",
+          "eligible_unique": 250,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 250
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0169_3",
+      "frames": 290,
+      "common_id_keys": 4711,
+      "same_category_keys": 4711,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 731,
+      "ir_only_keys": 1432,
+      "rgb_eligible": 5442,
+      "ir_eligible": 6143,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "30bb31e54d93496dcba1227e18c16d6528be7f375897a85986dd5b68d586a338",
+          "eligible_unique": 5442,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 5442
+          }
+        },
+        "ir": {
+          "gt_sha256": "d9a2fb23c165ce59cfdfa5641bf8255b7434bbb59491e0f89bf0cddcc1c28052",
+          "eligible_unique": 6143,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 6143
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0173_2",
+      "frames": 450,
+      "common_id_keys": 450,
+      "same_category_keys": 450,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 0,
+      "ir_only_keys": 0,
+      "rgb_eligible": 450,
+      "ir_eligible": 450,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "f7b78b829cafa8cbe864186dca8daceb143665bfed3580e984167cdfcbf9967d",
+          "eligible_unique": 450,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 450
+          }
+        },
+        "ir": {
+          "gt_sha256": "a231f4a4ffc70e88beaea7b5f2876f08d1e357e44c444c2ecb6df0cf12c8f7fe",
+          "eligible_unique": 450,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 450
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0181_3",
+      "frames": 320,
+      "common_id_keys": 6457,
+      "same_category_keys": 6457,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 1413,
+      "ir_only_keys": 3177,
+      "rgb_eligible": 7870,
+      "ir_eligible": 9634,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "5d87e3184fbe23fb44ebd5478c92e07119fc9278d79f7a8a10eae97c918cc84d",
+          "eligible_unique": 7870,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 7870
+          }
+        },
+        "ir": {
+          "gt_sha256": "f32c856533a6adc81721149f44a02d954b948fce527251bd50338b230b7acd20",
+          "eligible_unique": 9634,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 9634
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0221_2",
+      "frames": 590,
+      "common_id_keys": 697,
+      "same_category_keys": 697,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 0,
+      "ir_only_keys": 0,
+      "rgb_eligible": 697,
+      "ir_eligible": 697,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "09b924a0aba9719a2105d178dc729c461590b39e56b93c64a7e1d644a6763966",
+          "eligible_unique": 697,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 697
+          }
+        },
+        "ir": {
+          "gt_sha256": "09b924a0aba9719a2105d178dc729c461590b39e56b93c64a7e1d644a6763966",
+          "eligible_unique": 697,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 697
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0225_1",
+      "frames": 329,
+      "common_id_keys": 3577,
+      "same_category_keys": 3577,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 105,
+      "ir_only_keys": 45,
+      "rgb_eligible": 3682,
+      "ir_eligible": 3622,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "cbf32a09a7dc7bb69494e03b5952749380b7ab78d30f09bd8eeccd4738d212a4",
+          "eligible_unique": 3682,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 3682
+          }
+        },
+        "ir": {
+          "gt_sha256": "e004de3bfcbcd0a02ad579ee78a0e5c60725c6f4a274e48ddcaa68b1e86d06f8",
+          "eligible_unique": 3622,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 3622
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0237_2",
+      "frames": 410,
+      "common_id_keys": 999,
+      "same_category_keys": 999,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 200,
+      "ir_only_keys": 2718,
+      "rgb_eligible": 1199,
+      "ir_eligible": 3717,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "c1880e8b509229ee739c3a25d32a5798b8f5234afef456ff0cd17e591cbea74e",
+          "eligible_unique": 1199,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 1199
+          }
+        },
+        "ir": {
+          "gt_sha256": "b560a83e725bba3649cf8b428d4fbcea55848770e6f4b9f46076b8977c9d0ee2",
+          "eligible_unique": 3717,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 3717
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0255_1",
+      "frames": 600,
+      "common_id_keys": 600,
+      "same_category_keys": 600,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 0,
+      "ir_only_keys": 0,
+      "rgb_eligible": 600,
+      "ir_eligible": 600,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "0fd683061f577c87c9620b6701db9d9ebf30a8cf0a18c88d84f55e4a3f8d4aa6",
+          "eligible_unique": 600,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 600
+          }
+        },
+        "ir": {
+          "gt_sha256": "64382268cc850eb01f111fc8fc5be5e5fba8cc663b3ab5ca77a2c137ee9790a5",
+          "eligible_unique": 600,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 600
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0257_2",
+      "frames": 590,
+      "common_id_keys": 1006,
+      "same_category_keys": 1006,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 11,
+      "ir_only_keys": 120,
+      "rgb_eligible": 1017,
+      "ir_eligible": 1126,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "cdf468bd038dd10e292d4a473460dca483c1b053407bfc93c8ac17333af85c3c",
+          "eligible_unique": 1017,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 1017
+          }
+        },
+        "ir": {
+          "gt_sha256": "126ffb977f598b3e79a31655173c8f5e89834101f1d1354625ba267c3f0c756b",
+          "eligible_unique": 1126,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 1126
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0277_2",
+      "frames": 366,
+      "common_id_keys": 979,
+      "same_category_keys": 979,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 5,
+      "ir_only_keys": 6,
+      "rgb_eligible": 984,
+      "ir_eligible": 985,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "e774bb7ffc1d7d1fcef240eccf3d348c59d5b8098d8a52d1cbefd9a606096de5",
+          "eligible_unique": 984,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 984
+          }
+        },
+        "ir": {
+          "gt_sha256": "b79934afd056dfaa4a6dec6fd14b7c147ba44a67d2fb41b6c4f44fadf61b8980",
+          "eligible_unique": 985,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 985
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0283_1",
+      "frames": 450,
+      "common_id_keys": 5712,
+      "same_category_keys": 5712,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 256,
+      "ir_only_keys": 264,
+      "rgb_eligible": 5968,
+      "ir_eligible": 5976,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "5ff9962377dc4bfae3caea9c80383621d10e5d2b59e59a99c9558539b057abc2",
+          "eligible_unique": 5968,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 5968
+          }
+        },
+        "ir": {
+          "gt_sha256": "b357a5216714f6c3b77eb1e5f229608d14b917d5a9898a1f1d42ea25493b31d1",
+          "eligible_unique": 5976,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 5976
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0303_2",
+      "frames": 577,
+      "common_id_keys": 703,
+      "same_category_keys": 703,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 1847,
+      "ir_only_keys": 784,
+      "rgb_eligible": 2550,
+      "ir_eligible": 1487,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "52d00ded4251e3eb58dbdaf3c96c88f6bab08fcba341ce9e50954725c4144c73",
+          "eligible_unique": 2550,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 2550
+          }
+        },
+        "ir": {
+          "gt_sha256": "ed9bb6a663020b5fed61557f12174c7f565c14316714774027f19e7902e615dd",
+          "eligible_unique": 1487,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 1487
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0307_2",
+      "frames": 180,
+      "common_id_keys": 77,
+      "same_category_keys": 77,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 0,
+      "ir_only_keys": 84,
+      "rgb_eligible": 77,
+      "ir_eligible": 161,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "bcf6fc6f3535d9503f1246aaaacea427551257e3e17b4e09816895f13dbf3eae",
+          "eligible_unique": 77,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 77
+          }
+        },
+        "ir": {
+          "gt_sha256": "287702eee5be8d40fc80c75b5c1f1c07c13c55881460058d7e6e026673623698",
+          "eligible_unique": 161,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 161
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0309_4",
+      "frames": 603,
+      "common_id_keys": 1044,
+      "same_category_keys": 1044,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 371,
+      "ir_only_keys": 6,
+      "rgb_eligible": 1415,
+      "ir_eligible": 1050,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "1ce1aa3f4920c6eeb8bcfe9088d007732cbf6d519c037c91890abc9c70d07e2e",
+          "eligible_unique": 1415,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 1415
+          }
+        },
+        "ir": {
+          "gt_sha256": "321959404a9ae565bfbaeac7b256b6a196550b99e496e7bc5b026edad0f4d9ea",
+          "eligible_unique": 1050,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 1050
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0325_2",
+      "frames": 595,
+      "common_id_keys": 0,
+      "same_category_keys": 0,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 0,
+      "ir_only_keys": 4316,
+      "rgb_eligible": 0,
+      "ir_eligible": 4316,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "eligible_unique": 0,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {}
+        },
+        "ir": {
+          "gt_sha256": "68bc3227de5a2ad02756e8e2d6dc73a73dcd206819831b13c6b1fce6a05d4ee4",
+          "eligible_unique": 4316,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 4316
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0327_3",
+      "frames": 390,
+      "common_id_keys": 53758,
+      "same_category_keys": 53758,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 10405,
+      "ir_only_keys": 7806,
+      "rgb_eligible": 64163,
+      "ir_eligible": 61564,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "d4ffb8bdb0b8065c2bea3595c4e65f2a095d42690740c75e6989e140c2b1dc23",
+          "eligible_unique": 64163,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 64163
+          }
+        },
+        "ir": {
+          "gt_sha256": "495b522186fee2194ca5e86266c615f1bf06808886a0a22f118cd8cb8fb6b2cd",
+          "eligible_unique": 61564,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 61564
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0339_2",
+      "frames": 600,
+      "common_id_keys": 1800,
+      "same_category_keys": 1800,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 0,
+      "ir_only_keys": 600,
+      "rgb_eligible": 1800,
+      "ir_eligible": 2400,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "0ff15c4204487ce4816e4f3c0753e6c6aae23a31e01a99fd58df7e151b00d186",
+          "eligible_unique": 1800,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 1800
+          }
+        },
+        "ir": {
+          "gt_sha256": "fd6da621a09e00667deadcd43711310c37afdffc00fecf2290855ad6bfe253f1",
+          "eligible_unique": 2400,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 2400
+          }
+        }
+      }
+    },
+    {
+      "sequence": "DJI_0345_2",
+      "frames": 600,
+      "common_id_keys": 2257,
+      "same_category_keys": 2257,
+      "rgb_gt_id_zero_keys": 0,
+      "ir_gt_id_zero_keys": 0,
+      "common_gt_id_zero_keys": 0,
+      "rgb_only_keys": 0,
+      "ir_only_keys": 1561,
+      "rgb_eligible": 2257,
+      "ir_eligible": 3818,
+      "per_modality": {
+        "rgb": {
+          "gt_sha256": "3dbde9653d16a051187f8b7ef7e464b0b0b2cd4ad162bc66756e9952cee29bad",
+          "eligible_unique": 2257,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 2257
+          }
+        },
+        "ir": {
+          "gt_sha256": "5bc39e8be4220b7698a3ac5e24a3216989d86182f8285e855c59bd42b1d87bb4",
+          "eligible_unique": 3818,
+          "ignore_flag_zero": 0,
+          "duplicate_same_class": 0,
+          "categories": {
+            "1": 3818
+          }
+        }
+      }
+    }
+  ]
+}

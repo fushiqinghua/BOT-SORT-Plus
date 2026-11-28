@@ -1,0 +1,29 @@
+{
+  "status": "TCMO_R0_REFERENCE_AND_WEIGHTS_FROZEN",
+  "source_split_sha256": "43329496f50105b87a9175d312f70b65b1dd3e050307697b20a0656709398c04",
+  "checkpoints": {
+    "V": {
+      "original_run": "formal_detection_s_mosaic_testval_v1/runs/rgb",
+      "sha256": "7229fd84d7888009afe35ca4cd5fb0d1873d06f7ee660da43040f32d125b2ff5",
+      "relative_weights": "assets/V/best.pt",
+      "metadata_sha256": {
+        "args.yaml": "32588ea406d37006bd2eb7ddcd9bb514a87a492e11f750031ddf5cfd7d6ac6c4",
+        "results.csv": "b89d42591d9dac989cd5b12ec1ad15421a70c2126180b7b882c703c008c914cd"
+      }
+    },
+    "T": {
+      "original_run": "formal_detection_ir_s_mosaic_testval_v1/runs/ir_yolo11s",
+      "sha256": "211617fa43b4f6aec964e9f8c2b334a0c1abd3084e945544400aa15782f4a39c",
+      "relative_weights": "assets/T/best.pt",
+      "metadata_sha256": {
+        "args.yaml": "96ecd27ec9487d1772c038dffda3cb4807c32989d5f269f99d6a80f740c7ccde",
+        "results.csv": "030292a4fdf8ec889f5a7911bacf90d4eefdf275bf274c45b0e54043a885daf7"
+      }
+    }
+  },
+  "m0_prediction_bundle_sha256": "6a5656c607ac1956ae5943476e6771f7e270907a691ff2c7ce10b148c67b14f9",
+  "m0_protocol_sha256": "60e2161caf3ac28fd66f31c558e2d4db7554e529ed37b7006f1c6cb29ba1ccdb",
+  "m0_trajectory_files_checked": 30,
+  "m0_frames": 12590,
+  "test_as_detector_validation": true
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "tcmo_mapping_receipt_v1",
+  "status": "COARSE_R0_ONLY",
+  "direction": "IR_TO_RGB",
+  "mapping_sha256": "7cec1931c1fa5805f45de8bafbfb5aab201aba61c2021985a61cb14d14647da0",
+  "training_alignment_audit_sha256": "3b3b9c7482d3c17c52903e43e08a2106cd1223d1002258312c628d376639b6c2",
+  "locked_train_split_sha256": "43329496f50105b87a9175d312f70b65b1dd3e050307697b20a0656709398c04",
+  "raw_training_annotation_sha256": {
+    "rgb": "5a6696f6cf038301d76d921f7566a1624f5c116f634848a92c2317468f657fad",
+    "ir": "39f19472ad2dddd5b4cbf1aebb35450ccf412841b9661d4904ffbe08eccce125"
+  },
+  "source_video_provenance_verified": false,
+  "development_gt_read": false,
+  "supports": {
+    "fit": {
+      "clips": 51,
+      "groups": 46
+    },
+    "calibration": {
+      "clips": 11,
+      "groups": 10
+    },
+    "holdout": {
+      "clips": 12,
+      "groups": 10
+    }
+  },
+  "selected_candidate": {
+    "chosen": "translation",
+    "metric": "macro proxy-group mean bbox IoU",
+    "simple_within": 0.002,
+    "scores": {
+      "identity": 0.4927664039811363,
+      "translation": 0.49811838149905246,
+      "affine": 0.481442839740292
+    },
+    "heldout_used_for_choice": false
+  },
+  "diagnostics_only": true
+}

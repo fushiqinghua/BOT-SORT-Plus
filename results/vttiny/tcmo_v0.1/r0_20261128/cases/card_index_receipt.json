@@ -1,0 +1,16 @@
+{
+  "schema": "tcmo_r0_card_index_v1",
+  "records": 18,
+  "review_status": {
+    "model_auxiliary": "COMPLETE",
+    "human": "PENDING"
+  },
+  "rendered_cards_storage": "experiment_environment",
+  "recorded_private_prior_index_sha256": "fa716a3078e43590e34111378fa663d62b74b5ebb72abf7dae38ffd5b49b269f",
+  "recorded_private_review_sha256": "c41c59250385c88b0d3585f86ac7cd47a3d3c8d95cbab5847cb9e6cf9929eb81",
+  "recorded_private_evidence_sha256": "029ffe65361460279403ad7539f1b1d9bfdc24ef6fe9efbc000b754d41bc364a",
+  "recorded_private_figure_manifest_sha256": "0b835ad6418554fb3cf49a1e12de784c0bb62b7b280b2947c1f89b931ee18e9b",
+  "private_pdf": {
+    "TCMO_R0_逐帧复核_18例.pdf": "6356dc3a2953133aa57e762d15f9736664cc4bb7dd0e2a8d1f59da9bcd987101"
+  }
+}

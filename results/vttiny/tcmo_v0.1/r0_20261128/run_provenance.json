@@ -1,0 +1,30 @@
+{
+  "schema": "tcmo_r0_public_provenance_v1",
+  "source_commit": "cb4ca8b92c73558e017f96ec1db8114b2c0eacab",
+  "status": "R0_COMPLETE",
+  "r1_status": "NOT_RUN",
+  "aux_inference_physical_gpu_index": {
+    "V": 0,
+    "T": 2
+  },
+  "reference": {
+    "M0": "BG_R + W0",
+    "candidate_inference_fixture": "R4.1 frozen bundle",
+    "byte_comparison": "R4.2 BG_W0",
+    "frames": 12590,
+    "sequences": 30,
+    "streams": 150
+  },
+  "report_support": "frozen M0 sampling and offline opportunity analysis on 30 official development sequences",
+  "publication_scope": {
+    "model_auxiliary_review_completed": 18,
+    "human_confirmed": 0,
+    "human_pending": 18,
+    "private_priority_index_sha256": "fa716a3078e43590e34111378fa663d62b74b5ebb72abf7dae38ffd5b49b269f",
+    "original_media_and_caches": "experiment_environment"
+  },
+  "recorded_technical_recoveries": [
+    "Initial R4.2-schema sampler invocation exited; parity run uses the R4.1 prediction bundle and R4.2 reference.",
+    "Initial offline collector exited before statistics; corrected context-manager syntax and reran all sequences with the same locked inputs."
+  ]
+}

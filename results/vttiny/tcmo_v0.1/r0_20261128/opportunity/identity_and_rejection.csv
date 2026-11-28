@@ -1,0 +1,13 @@
+unit,metric,count
+target_or_track_frame,eligible_unknown_identity,479
+target_or_track_frame,assigned_unknown_identity,146
+target_or_track_frame,assigned_identity_same,96
+target_or_track_frame,assigned_identity_other,30
+target_or_track_frame,assigned_identity_unknown,46
+target_or_track_frame,assigned_native_supported_posterior_iou50,85
+candidate_edge,ambiguous_group,27
+candidate_edge,near_owned_group,3327
+candidate_edge,geometry,81715
+candidate_edge,top5,0
+candidate_edge,q_floor,21803
+candidate_edge,dummy_cost,46

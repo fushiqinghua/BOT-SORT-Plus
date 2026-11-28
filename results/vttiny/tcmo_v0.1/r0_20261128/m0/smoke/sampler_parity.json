@@ -1,0 +1,85 @@
+{
+  "status": "R0_M0_SAMPLER_PARITY_PASS",
+  "scope": "fixed_four_smoke",
+  "sequences": {
+    "DJI_0030_2": 590,
+    "DJI_0061_2": 240,
+    "DJI_0327_3": 390,
+    "DJI_0339_2": 600
+  },
+  "total_frames": 1820,
+  "ground_truth_read": false,
+  "auxiliary_cache_read": false,
+  "old_protocol_sha256": "60e2161caf3ac28fd66f31c558e2d4db7554e529ed37b7006f1c6cb29ba1ccdb",
+  "risk_capture_sha256": "43de6ad0bd6bd42d7a2f8db0785830eac284c0185d10bd94870292d8922cf4fd",
+  "verified": {
+    "DJI_0030_2": {
+      "paired_streams_sha256": {
+        "mot": "381b8bf4ce6255b349d32d3fe8cda3880001a7a89d98f8ce791d8536a93854e1",
+        "native_events": "582e35bd22b05981f93c67d2d3c4276ef0455e6a891ac8ee7e7f0b7b3d30b34f",
+        "state_chain": "491a0a65ae7f4775ac8d85fb2b7cb9f4977936886abe945a006fb2999e74ab39",
+        "weak_events": "b3df03e36be27858fcc81eaf0ddf65f001f3c8ad208deea71f4744ef3b18d990",
+        "native_decisions": "8cef7b33ef368df26feb4ba8b50d51330a58206c3896de2ce76faa48a007e353"
+      },
+      "risk_sha256": "6763b9fc3c80dec31b0db90c663b7cab3c559eea3aebc37ca3831d6157dac6c6",
+      "counts": {
+        "frames": 590,
+        "confirmed_active": 2846,
+        "seen_after_native_B": 36,
+        "eligible": 10,
+        "W_commits": 10
+      }
+    },
+    "DJI_0061_2": {
+      "paired_streams_sha256": {
+        "mot": "24039b503805616b94ae38f137f49e1d87fc72a829c4ac5185b8060a0da1f98f",
+        "native_events": "bd4764d1e59386717d1ecbe5f5130754b490a2b93fcca2abe3a360a9e5c3dc0f",
+        "state_chain": "32f917834a4e7c3e77bd9969561c30675a18c8f1d06fcaee0fe1edcd35d12582",
+        "weak_events": "b80992619157a15f61985092b8f52c5394c58f6e9f536a48d984ed18332888d8",
+        "native_decisions": "e52a9eece5d8dbe563655fa83c28fa9f506ef3f89471931cf45306cf4fd3cb89"
+      },
+      "risk_sha256": "624c8103180dad83f4490762cc27ae61853ea2dd25c2e3b95077d0e588d4b4c0",
+      "counts": {
+        "frames": 240,
+        "confirmed_active": 10740,
+        "seen_after_native_B": 823,
+        "eligible": 449,
+        "W_commits": 151
+      }
+    },
+    "DJI_0327_3": {
+      "paired_streams_sha256": {
+        "mot": "a59feb5bfa7e772677e6b1f5344b527962bf51fecd41dba542c7dede33580e09",
+        "native_events": "c30186e94fb5f6d98b2633ac1c800d279a53f443c292a9c3ec515b6a610a7830",
+        "state_chain": "a6602226826bbd6d51923fa1c6d5924a63dcf0bef24268b647b1ad3b232994fc",
+        "weak_events": "de00f6cb13aa62ce01a21a87eed1f43af01e550b6eaf6507e829d656018548f9",
+        "native_decisions": "edbb4444db2f94fbafa5932b3bfeb6d0e5f88da72d1d92e60cefb29f3782fb83"
+      },
+      "risk_sha256": "0d473ca2e3d3467d4786b5af1ca539c506888dceafa3dc004e098bad69bd0324",
+      "counts": {
+        "frames": 390,
+        "confirmed_active": 11395,
+        "seen_after_native_B": 376,
+        "eligible": 60,
+        "W_commits": 168
+      }
+    },
+    "DJI_0339_2": {
+      "paired_streams_sha256": {
+        "mot": "52d4d7d06139fa1b64f3da8ec64ee2971fda9f9848e1dd4c484dd7c374f06307",
+        "native_events": "0fa0090d3fecf7eda7e0c5e219cb21805da3bd0e2e79afbdf927e8e1947ba687",
+        "state_chain": "90ab2467e9c1638d2004c279ca847aa218523c78efa19dc47b53960a7050d167",
+        "weak_events": "3fab20c0f76ec267811b49419deb3378e26dca31499d0553c42528e4768509d4",
+        "native_decisions": "2e2e7d3f6847386ff39888e10a58a5d0c66fc4388c9c527a7f62861d91b9d310"
+      },
+      "risk_sha256": "b500b8db674bf41379f82e63998758411837bd21cbef12c7b5d6994a6eada8b5",
+      "counts": {
+        "frames": 600,
+        "confirmed_active": 1580,
+        "seen_after_native_B": 46,
+        "eligible": 14,
+        "W_commits": 14
+      }
+    }
+  }
+}

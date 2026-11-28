@@ -1,0 +1,75 @@
+{
+  "schema": "tcmo_r0_asset_inventory_v1",
+  "status": "INPUTS_VERIFIED_FOR_R0",
+  "source_commit": "cb4ca8b92c73558e017f96ec1db8114b2c0eacab",
+  "detectors": {
+    "V": {
+      "modality": "RGB",
+      "checkpoint_sha256": "7229fd84d7888009afe35ca4cd5fb0d1873d06f7ee660da43040f32d125b2ff5",
+      "archive_relative_role": "formal_detection_s_mosaic_testval_v1/runs/rgb/weights/best.pt",
+      "input_channels": 3,
+      "plan_epochs": 150,
+      "snapshot_epoch": null,
+      "run_completed_epochs": 150,
+      "annotation_space": "own sensor native pixels",
+      "training_official_sequences": 85,
+      "checkpoint_selection_sequences": 30,
+      "checkpoint_selection_split": "official test (development evaluation)",
+      "training": {
+        "imgsz": 640,
+        "batch": 16,
+        "optimizer": "AdamW",
+        "mosaic": 1,
+        "close_mosaic": 0,
+        "amp": false,
+        "classes": 7
+      }
+    },
+    "T": {
+      "modality": "IR",
+      "checkpoint_sha256": "211617fa43b4f6aec964e9f8c2b334a0c1abd3084e945544400aa15782f4a39c",
+      "archive_relative_role": "formal_detection_ir_s_mosaic_testval_v1/runs/ir_yolo11s/weights/best.pt",
+      "input_channels": 1,
+      "plan_epochs": 150,
+      "snapshot_epoch": 86,
+      "run_completed_epochs": null,
+      "annotation_space": "own sensor native pixels",
+      "training_official_sequences": 85,
+      "checkpoint_selection_sequences": 30,
+      "checkpoint_selection_split": "official test (development evaluation)",
+      "training": {
+        "imgsz": 640,
+        "batch": 16,
+        "optimizer": "AdamW",
+        "mosaic": 1,
+        "close_mosaic": 0,
+        "amp": false,
+        "classes": 7
+      }
+    }
+  },
+  "calibration": {
+    "partition_sizes": {
+      "fit": 51,
+      "calibration": 11,
+      "holdout": 12
+    },
+    "source_group_status": "EXPLORATORY_PROXY_GROUPING",
+    "fit_scope": "fit"
+  },
+  "mapping": {
+    "status": "COARSE_R0_ONLY",
+    "source": "T",
+    "target": "V",
+    "nominal_model": "identity",
+    "official_residual_matrix_available": false,
+    "mother_video_provenance_verified": false
+  },
+  "frozen_m0": {
+    "arm": "BG_R + W0",
+    "sequences": 30,
+    "frames": 12590,
+    "receipt": "../m0/full/sampler_parity.json"
+  },
+  "r1_status": "NOT_RUN"
+}

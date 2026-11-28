@@ -1,0 +1,3243 @@
+{
+  "schema": "tcmo_r0_training_alignment_audit_v1",
+  "status": "COMPLETE_TRAIN_ONLY_DIAGNOSTIC",
+  "direction": "IR_TO_RGB",
+  "source": "T",
+  "target": "V",
+  "frame_wh": [
+    640,
+    512
+  ],
+  "frame_key": "sequence, zero-based frame_id, mot_frame_id, filename",
+  "raw_id_key": "track_id",
+  "pairing_policy": "strict synchronized frame + raw track ID + native same class; overlapping boxes are not used to select a pair",
+  "split_sha256": "43329496f50105b87a9175d312f70b65b1dd3e050307697b20a0656709398c04",
+  "unlocked_source_video_truth": false,
+  "split": {
+    "fit": {
+      "clips": {
+        "DJI_0022_1": 130,
+        "DJI_0024_2": 160,
+        "DJI_0026_2": 440,
+        "DJI_0043_2": 380,
+        "DJI_0047_3": 310,
+        "DJI_0069_1": 420,
+        "DJI_0075_3": 240,
+        "DJI_0077_2": 360,
+        "DJI_0081_2": 350,
+        "DJI_0085_2": 320,
+        "DJI_0095_3": 280,
+        "DJI_0101_2": 120,
+        "DJI_0107_1": 70,
+        "DJI_0111_2": 180,
+        "DJI_0115_2": 290,
+        "DJI_0117_2": 240,
+        "DJI_0121_2": 350,
+        "DJI_0123_6": 310,
+        "DJI_0125_1": 440,
+        "DJI_0131_2": 550,
+        "DJI_0133_2": 130,
+        "DJI_0135_1": 260,
+        "DJI_0137_3": 290,
+        "DJI_0139_2": 400,
+        "DJI_0143_1": 430,
+        "DJI_0167_1": 550,
+        "DJI_0171_2": 400,
+        "DJI_0175_2": 450,
+        "DJI_0177_2": 360,
+        "DJI_0227_1": 390,
+        "DJI_0229_2": 480,
+        "DJI_0241_2": 510,
+        "DJI_0253_1": 1090,
+        "DJI_0253_2": 580,
+        "DJI_0253_3": 520,
+        "DJI_0265_1": 80,
+        "DJI_0271_2": 70,
+        "DJI_0275_3": 449,
+        "DJI_0287_1": 273,
+        "DJI_0287_2": 490,
+        "DJI_0293_1": 363,
+        "DJI_0305_3": 333,
+        "DJI_0305_7": 340,
+        "DJI_0317_2": 600,
+        "DJI_0319_2": 598,
+        "DJI_0323_2": 593,
+        "DJI_0331_3": 360,
+        "DJI_0337_3": 598,
+        "DJI_0343_3": 591,
+        "DJI_0343_5": 281,
+        "DJI_0351_2": 200
+      },
+      "proxy_groups": 46
+    },
+    "calibration": {
+      "clips": {
+        "DJI_0067_2": 500,
+        "DJI_0113_3": 330,
+        "DJI_0127_1": 500,
+        "DJI_0145_1": 280,
+        "DJI_0157_2": 470,
+        "DJI_0163_1": 470,
+        "DJI_0179_2": 340,
+        "DJI_0217_2": 380,
+        "DJI_0285_3": 182,
+        "DJI_0341_2": 600,
+        "DJI_0341_5": 314
+      },
+      "proxy_groups": 10
+    },
+    "holdout": {
+      "clips": {
+        "DJI_0057_1": 560,
+        "DJI_0071_2": 590,
+        "DJI_0083_2": 560,
+        "DJI_0089_2": 300,
+        "DJI_0183_2": 350,
+        "DJI_0243_2": 340,
+        "DJI_0273_1": 1213,
+        "DJI_0273_3": 290,
+        "DJI_0279_2": 386,
+        "DJI_0279_4": 274,
+        "DJI_0291_2": 153,
+        "DJI_0295_3": 550
+      },
+      "proxy_groups": 10
+    }
+  },
+  "excluded_indexed_training_sequences": {
+    "DJI_0028_2": "source_video_also_in_development",
+    "DJI_0028_4": "source_video_also_in_development",
+    "DJI_0028_5": "source_video_also_in_development",
+    "DJI_0030_9": "source_video_also_in_development",
+    "DJI_0032_5": "source_video_also_in_development",
+    "DJI_0051_3": "source_video_also_in_development",
+    "DJI_0257_5": "source_video_also_in_development",
+    "DJI_0277_1": "source_video_also_in_development",
+    "DJI_0307_1": "source_video_also_in_development",
+    "DJI_0309_1": "source_video_also_in_development",
+    "DJI_0309_2": "source_video_also_in_development"
+  },
+  "excluded_unindexed_training_sequences": [
+    "DJI_0061_2"
+  ],
+  "development_gt_read": false,
+  "dataset_coarse_alignment_evidence": "https://arxiv.org/html/2412.10861#S5.SS1",
+  "modality_counts": {
+    "rgb": {
+      "rows": 401230,
+      "duplicate_annotations": 193,
+      "conflicting_duplicate_keys": 193,
+      "unstable_category_tracks": 1,
+      "retained_keys": 400355,
+      "image_frames": 28931,
+      "annotation_sha256": "5a6696f6cf038301d76d921f7566a1624f5c116f634848a92c2317468f657fad",
+      "source_images": 34111,
+      "source_annotations": 431201,
+      "source_sequences": 85
+    },
+    "ir": {
+      "rows": 427376,
+      "duplicate_annotations": 277,
+      "conflicting_duplicate_keys": 276,
+      "unstable_category_tracks": 1,
+      "retained_keys": 426676,
+      "image_frames": 28931,
+      "annotation_sha256": "39f19472ad2dddd5b4cbf1aebb35450ccf412841b9661d4904ffbe08eccce125",
+      "source_images": 34111,
+      "source_annotations": 456796,
+      "source_sequences": 85
+    }
+  },
+  "pairing": [
+    {
+      "sequence": "DJI_0022_1",
+      "partition": "fit",
+      "same_raw_track_keys": 2080,
+      "tracking_id_alias_agreement": 2080,
+      "eligible_shared_pairs": 2080
+    },
+    {
+      "sequence": "DJI_0024_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 2,
+      "ir_only_raw_keys": 2,
+      "same_raw_track_keys": 1918,
+      "tracking_id_alias_agreement": 1918,
+      "eligible_shared_pairs": 1918
+    },
+    {
+      "sequence": "DJI_0026_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 402,
+      "ir_only_raw_keys": 511,
+      "same_raw_track_keys": 4244,
+      "tracking_id_alias_agreement": 4244,
+      "eligible_shared_pairs": 4244
+    },
+    {
+      "sequence": "DJI_0043_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 5857,
+      "ir_only_raw_keys": 2847,
+      "same_raw_track_keys": 25996,
+      "tracking_id_alias_agreement": 25996,
+      "eligible_shared_pairs": 25996
+    },
+    {
+      "sequence": "DJI_0047_3",
+      "partition": "fit",
+      "rgb_only_raw_keys": 340,
+      "ir_only_raw_keys": 262,
+      "same_raw_track_keys": 875,
+      "tracking_id_alias_agreement": 875,
+      "eligible_shared_pairs": 875
+    },
+    {
+      "sequence": "DJI_0069_1",
+      "partition": "fit",
+      "same_raw_track_keys": 1260,
+      "tracking_id_alias_agreement": 1260,
+      "eligible_shared_pairs": 1260
+    },
+    {
+      "sequence": "DJI_0075_3",
+      "partition": "fit",
+      "rgb_only_raw_keys": 1065,
+      "ir_only_raw_keys": 1545,
+      "same_raw_track_keys": 36660,
+      "tracking_id_alias_agreement": 36660,
+      "eligible_shared_pairs": 36660
+    },
+    {
+      "sequence": "DJI_0077_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 78,
+      "ir_only_raw_keys": 32,
+      "same_raw_track_keys": 16799,
+      "tracking_id_alias_agreement": 16799,
+      "eligible_shared_pairs": 16799
+    },
+    {
+      "sequence": "DJI_0081_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 1815,
+      "ir_only_raw_keys": 1544,
+      "same_raw_track_keys": 3061,
+      "tracking_id_alias_agreement": 3061,
+      "eligible_shared_pairs": 3061
+    },
+    {
+      "sequence": "DJI_0085_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 861,
+      "ir_only_raw_keys": 1144,
+      "same_raw_track_keys": 12099,
+      "tracking_id_alias_agreement": 12099,
+      "eligible_shared_pairs": 12099
+    },
+    {
+      "sequence": "DJI_0095_3",
+      "partition": "fit",
+      "rgb_only_raw_keys": 32,
+      "ir_only_raw_keys": 115,
+      "same_raw_track_keys": 1798,
+      "tracking_id_alias_agreement": 1798,
+      "eligible_shared_pairs": 1798
+    },
+    {
+      "sequence": "DJI_0101_2",
+      "partition": "fit",
+      "same_raw_track_keys": 120,
+      "tracking_id_alias_agreement": 120,
+      "eligible_shared_pairs": 120
+    },
+    {
+      "sequence": "DJI_0107_1",
+      "partition": "fit",
+      "same_raw_track_keys": 70,
+      "tracking_id_alias_agreement": 70,
+      "eligible_shared_pairs": 70
+    },
+    {
+      "sequence": "DJI_0111_2",
+      "partition": "fit",
+      "same_raw_track_keys": 180,
+      "tracking_id_alias_agreement": 180,
+      "eligible_shared_pairs": 180
+    },
+    {
+      "sequence": "DJI_0115_2",
+      "partition": "fit",
+      "ir_only_raw_keys": 1,
+      "same_raw_track_keys": 1148,
+      "tracking_id_alias_agreement": 1148,
+      "eligible_shared_pairs": 1148
+    },
+    {
+      "sequence": "DJI_0117_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 2,
+      "ir_only_raw_keys": 8,
+      "same_raw_track_keys": 821,
+      "tracking_id_alias_agreement": 821,
+      "eligible_shared_pairs": 821
+    },
+    {
+      "sequence": "DJI_0121_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 2129,
+      "ir_only_raw_keys": 1963,
+      "same_raw_track_keys": 137,
+      "tracking_id_alias_agreement": 137,
+      "eligible_shared_pairs": 137
+    },
+    {
+      "sequence": "DJI_0123_6",
+      "partition": "fit",
+      "rgb_only_raw_keys": 167,
+      "ir_only_raw_keys": 99,
+      "same_raw_track_keys": 143,
+      "tracking_id_alias_agreement": 143,
+      "eligible_shared_pairs": 143
+    },
+    {
+      "sequence": "DJI_0125_1",
+      "partition": "fit",
+      "ir_only_raw_keys": 1,
+      "same_raw_track_keys": 316,
+      "tracking_id_alias_agreement": 316,
+      "eligible_shared_pairs": 316
+    },
+    {
+      "sequence": "DJI_0131_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 10,
+      "same_raw_track_keys": 540,
+      "tracking_id_alias_agreement": 540,
+      "eligible_shared_pairs": 540
+    },
+    {
+      "sequence": "DJI_0133_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 272,
+      "ir_only_raw_keys": 649,
+      "same_raw_track_keys": 5162,
+      "tracking_id_alias_agreement": 5162,
+      "eligible_shared_pairs": 5162
+    },
+    {
+      "sequence": "DJI_0135_1",
+      "partition": "fit",
+      "rgb_only_raw_keys": 423,
+      "ir_only_raw_keys": 452,
+      "same_raw_track_keys": 19582,
+      "tracking_id_alias_agreement": 19582,
+      "eligible_shared_pairs": 19582
+    },
+    {
+      "sequence": "DJI_0137_3",
+      "partition": "fit",
+      "rgb_only_raw_keys": 295,
+      "ir_only_raw_keys": 187,
+      "same_raw_track_keys": 10515,
+      "tracking_id_alias_agreement": 10515,
+      "eligible_shared_pairs": 10515
+    },
+    {
+      "sequence": "DJI_0139_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 6635,
+      "ir_only_raw_keys": 7458,
+      "same_raw_track_keys": 20118,
+      "tracking_id_alias_agreement": 20118,
+      "eligible_shared_pairs": 20118
+    },
+    {
+      "sequence": "DJI_0143_1",
+      "partition": "fit",
+      "same_raw_track_keys": 430,
+      "tracking_id_alias_agreement": 430,
+      "eligible_shared_pairs": 430
+    },
+    {
+      "sequence": "DJI_0167_1",
+      "partition": "fit",
+      "rgb_only_raw_keys": 1928,
+      "ir_only_raw_keys": 1198,
+      "same_raw_track_keys": 9487,
+      "tracking_id_alias_agreement": 9487,
+      "eligible_shared_pairs": 9487
+    },
+    {
+      "sequence": "DJI_0171_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 2941,
+      "ir_only_raw_keys": 2534,
+      "same_raw_track_keys": 7905,
+      "tracking_id_alias_agreement": 7905,
+      "eligible_shared_pairs": 7905
+    },
+    {
+      "sequence": "DJI_0175_2",
+      "partition": "fit",
+      "same_raw_track_keys": 450,
+      "tracking_id_alias_agreement": 450,
+      "eligible_shared_pairs": 450
+    },
+    {
+      "sequence": "DJI_0177_2",
+      "partition": "fit",
+      "same_raw_track_keys": 360,
+      "tracking_id_alias_agreement": 360,
+      "eligible_shared_pairs": 360
+    },
+    {
+      "sequence": "DJI_0227_1",
+      "partition": "fit",
+      "rgb_only_raw_keys": 955,
+      "ir_only_raw_keys": 1388,
+      "same_raw_track_keys": 5200,
+      "tracking_id_alias_agreement": 5200,
+      "eligible_shared_pairs": 5200
+    },
+    {
+      "sequence": "DJI_0229_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 513,
+      "ir_only_raw_keys": 5736,
+      "same_raw_track_keys": 657,
+      "tracking_id_alias_agreement": 657,
+      "eligible_shared_pairs": 657
+    },
+    {
+      "sequence": "DJI_0241_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 178,
+      "ir_only_raw_keys": 1788,
+      "same_raw_track_keys": 169,
+      "tracking_id_alias_agreement": 169,
+      "eligible_shared_pairs": 169
+    },
+    {
+      "sequence": "DJI_0253_1",
+      "partition": "fit",
+      "rgb_only_raw_keys": 237,
+      "ir_only_raw_keys": 237,
+      "same_raw_track_keys": 1943,
+      "tracking_id_alias_agreement": 1943,
+      "eligible_shared_pairs": 1943
+    },
+    {
+      "sequence": "DJI_0253_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 100,
+      "ir_only_raw_keys": 112,
+      "same_raw_track_keys": 939,
+      "tracking_id_alias_agreement": 939,
+      "eligible_shared_pairs": 939
+    },
+    {
+      "sequence": "DJI_0253_3",
+      "partition": "fit",
+      "rgb_only_raw_keys": 78,
+      "ir_only_raw_keys": 85,
+      "same_raw_track_keys": 712,
+      "tracking_id_alias_agreement": 712,
+      "eligible_shared_pairs": 712
+    },
+    {
+      "sequence": "DJI_0265_1",
+      "partition": "fit",
+      "rgb_only_raw_keys": 2,
+      "ir_only_raw_keys": 1,
+      "same_raw_track_keys": 492,
+      "tracking_id_alias_agreement": 492,
+      "eligible_shared_pairs": 492
+    },
+    {
+      "sequence": "DJI_0271_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 19,
+      "ir_only_raw_keys": 17,
+      "same_raw_track_keys": 318,
+      "tracking_id_alias_agreement": 318,
+      "eligible_shared_pairs": 318
+    },
+    {
+      "sequence": "DJI_0275_3",
+      "partition": "fit",
+      "rgb_only_raw_keys": 714,
+      "ir_only_raw_keys": 898,
+      "same_raw_track_keys": 3867,
+      "tracking_id_alias_agreement": 3867,
+      "eligible_shared_pairs": 3867
+    },
+    {
+      "sequence": "DJI_0287_1",
+      "partition": "fit",
+      "rgb_only_raw_keys": 152,
+      "ir_only_raw_keys": 141,
+      "same_raw_track_keys": 247,
+      "tracking_id_alias_agreement": 247,
+      "eligible_shared_pairs": 247
+    },
+    {
+      "sequence": "DJI_0287_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 129,
+      "ir_only_raw_keys": 50,
+      "same_raw_track_keys": 361,
+      "tracking_id_alias_agreement": 361,
+      "eligible_shared_pairs": 361
+    },
+    {
+      "sequence": "DJI_0293_1",
+      "partition": "fit",
+      "rgb_only_raw_keys": 70,
+      "ir_only_raw_keys": 38,
+      "same_raw_track_keys": 235,
+      "tracking_id_alias_agreement": 235,
+      "eligible_shared_pairs": 235
+    },
+    {
+      "sequence": "DJI_0305_3",
+      "partition": "fit",
+      "rgb_only_raw_keys": 489,
+      "ir_only_raw_keys": 411,
+      "same_raw_track_keys": 594,
+      "tracking_id_alias_agreement": 594,
+      "eligible_shared_pairs": 594
+    },
+    {
+      "sequence": "DJI_0305_7",
+      "partition": "fit",
+      "rgb_only_raw_keys": 441,
+      "ir_only_raw_keys": 453,
+      "same_raw_track_keys": 500,
+      "tracking_id_alias_agreement": 500,
+      "eligible_shared_pairs": 500
+    },
+    {
+      "sequence": "DJI_0317_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 84,
+      "ir_only_raw_keys": 5945,
+      "same_raw_track_keys": 1316,
+      "tracking_id_alias_agreement": 1316,
+      "eligible_shared_pairs": 1316
+    },
+    {
+      "sequence": "DJI_0319_2",
+      "partition": "fit",
+      "ir_only_raw_keys": 2660,
+      "same_raw_track_keys": 238,
+      "tracking_id_alias_agreement": 238,
+      "eligible_shared_pairs": 238
+    },
+    {
+      "sequence": "DJI_0323_2",
+      "partition": "fit",
+      "ir_only_raw_keys": 3056
+    },
+    {
+      "sequence": "DJI_0331_3",
+      "partition": "fit",
+      "rgb_only_raw_keys": 1529,
+      "ir_only_raw_keys": 618,
+      "same_raw_track_keys": 49077,
+      "tracking_id_alias_agreement": 49077,
+      "eligible_shared_pairs": 49077
+    },
+    {
+      "sequence": "DJI_0337_3",
+      "partition": "fit",
+      "rgb_only_raw_keys": 36,
+      "ir_only_raw_keys": 615,
+      "same_raw_track_keys": 3410,
+      "tracking_id_alias_agreement": 3410,
+      "eligible_shared_pairs": 3410
+    },
+    {
+      "sequence": "DJI_0343_3",
+      "partition": "fit",
+      "rgb_only_raw_keys": 42,
+      "ir_only_raw_keys": 2003,
+      "same_raw_track_keys": 628,
+      "tracking_id_alias_agreement": 628,
+      "eligible_shared_pairs": 628
+    },
+    {
+      "sequence": "DJI_0343_5",
+      "partition": "fit",
+      "ir_only_raw_keys": 282,
+      "same_raw_track_keys": 838,
+      "tracking_id_alias_agreement": 838,
+      "eligible_shared_pairs": 838
+    },
+    {
+      "sequence": "DJI_0351_2",
+      "partition": "fit",
+      "rgb_only_raw_keys": 98,
+      "ir_only_raw_keys": 106,
+      "same_raw_track_keys": 194,
+      "tracking_id_alias_agreement": 194,
+      "eligible_shared_pairs": 194
+    },
+    {
+      "sequence": "DJI_0067_2",
+      "partition": "calibration",
+      "rgb_only_raw_keys": 2144,
+      "ir_only_raw_keys": 1779,
+      "same_raw_track_keys": 40309,
+      "tracking_id_alias_agreement": 40309,
+      "eligible_shared_pairs": 40309
+    },
+    {
+      "sequence": "DJI_0113_3",
+      "partition": "calibration",
+      "same_raw_track_keys": 330,
+      "tracking_id_alias_agreement": 330,
+      "eligible_shared_pairs": 330
+    },
+    {
+      "sequence": "DJI_0127_1",
+      "partition": "calibration",
+      "same_raw_track_keys": 500,
+      "tracking_id_alias_agreement": 500,
+      "eligible_shared_pairs": 500
+    },
+    {
+      "sequence": "DJI_0145_1",
+      "partition": "calibration",
+      "rgb_only_raw_keys": 136,
+      "ir_only_raw_keys": 87,
+      "same_raw_track_keys": 193,
+      "tracking_id_alias_agreement": 193,
+      "eligible_shared_pairs": 193
+    },
+    {
+      "sequence": "DJI_0157_2",
+      "partition": "calibration",
+      "rgb_only_raw_keys": 13,
+      "ir_only_raw_keys": 19,
+      "same_raw_track_keys": 427,
+      "tracking_id_alias_agreement": 427,
+      "eligible_shared_pairs": 427
+    },
+    {
+      "sequence": "DJI_0163_1",
+      "partition": "calibration",
+      "rgb_only_raw_keys": 1,
+      "same_raw_track_keys": 466,
+      "tracking_id_alias_agreement": 466,
+      "eligible_shared_pairs": 466
+    },
+    {
+      "sequence": "DJI_0179_2",
+      "partition": "calibration",
+      "rgb_only_raw_keys": 413,
+      "ir_only_raw_keys": 7236,
+      "same_raw_track_keys": 8247,
+      "tracking_id_alias_agreement": 8247,
+      "eligible_shared_pairs": 8247
+    },
+    {
+      "sequence": "DJI_0217_2",
+      "partition": "calibration",
+      "rgb_only_raw_keys": 51,
+      "ir_only_raw_keys": 435,
+      "same_raw_track_keys": 668,
+      "tracking_id_alias_agreement": 668,
+      "eligible_shared_pairs": 668
+    },
+    {
+      "sequence": "DJI_0285_3",
+      "partition": "calibration",
+      "rgb_only_raw_keys": 29,
+      "ir_only_raw_keys": 29,
+      "same_raw_track_keys": 153,
+      "tracking_id_alias_agreement": 153,
+      "eligible_shared_pairs": 153
+    },
+    {
+      "sequence": "DJI_0341_2",
+      "partition": "calibration",
+      "rgb_only_raw_keys": 61,
+      "ir_only_raw_keys": 127,
+      "same_raw_track_keys": 1781,
+      "tracking_id_alias_agreement": 1781,
+      "eligible_shared_pairs": 1781
+    },
+    {
+      "sequence": "DJI_0341_5",
+      "partition": "calibration",
+      "ir_only_raw_keys": 314,
+      "same_raw_track_keys": 942,
+      "tracking_id_alias_agreement": 942,
+      "eligible_shared_pairs": 942
+    },
+    {
+      "sequence": "DJI_0057_1",
+      "partition": "holdout",
+      "rgb_only_raw_keys": 45,
+      "ir_only_raw_keys": 1614,
+      "same_raw_track_keys": 515,
+      "tracking_id_alias_agreement": 515,
+      "eligible_shared_pairs": 515
+    },
+    {
+      "sequence": "DJI_0071_2",
+      "partition": "holdout",
+      "rgb_only_raw_keys": 199,
+      "ir_only_raw_keys": 209,
+      "same_raw_track_keys": 14512,
+      "tracking_id_alias_agreement": 14512,
+      "eligible_shared_pairs": 14512
+    },
+    {
+      "sequence": "DJI_0083_2",
+      "partition": "holdout",
+      "rgb_only_raw_keys": 2318,
+      "ir_only_raw_keys": 1281,
+      "same_raw_track_keys": 14064,
+      "tracking_id_alias_agreement": 14064,
+      "eligible_shared_pairs": 14064
+    },
+    {
+      "sequence": "DJI_0089_2",
+      "partition": "holdout",
+      "rgb_only_raw_keys": 711,
+      "ir_only_raw_keys": 753,
+      "same_raw_track_keys": 2952,
+      "tracking_id_alias_agreement": 2952,
+      "eligible_shared_pairs": 2952
+    },
+    {
+      "sequence": "DJI_0183_2",
+      "partition": "holdout",
+      "rgb_only_raw_keys": 1158,
+      "ir_only_raw_keys": 1675,
+      "same_raw_track_keys": 6154,
+      "tracking_id_alias_agreement": 6154,
+      "eligible_shared_pairs": 6154
+    },
+    {
+      "sequence": "DJI_0243_2",
+      "partition": "holdout",
+      "rgb_only_raw_keys": 69,
+      "ir_only_raw_keys": 80,
+      "same_raw_track_keys": 588,
+      "tracking_id_alias_agreement": 588,
+      "eligible_shared_pairs": 588
+    },
+    {
+      "sequence": "DJI_0273_1",
+      "partition": "holdout",
+      "rgb_only_raw_keys": 234,
+      "ir_only_raw_keys": 232,
+      "same_raw_track_keys": 3405,
+      "tracking_id_alias_agreement": 3405,
+      "eligible_shared_pairs": 3405
+    },
+    {
+      "sequence": "DJI_0273_3",
+      "partition": "holdout",
+      "rgb_only_raw_keys": 38,
+      "ir_only_raw_keys": 38,
+      "same_raw_track_keys": 832,
+      "tracking_id_alias_agreement": 832,
+      "eligible_shared_pairs": 832
+    },
+    {
+      "sequence": "DJI_0279_2",
+      "partition": "holdout",
+      "rgb_only_raw_keys": 148,
+      "ir_only_raw_keys": 150,
+      "same_raw_track_keys": 2394,
+      "tracking_id_alias_agreement": 2394,
+      "eligible_shared_pairs": 2394
+    },
+    {
+      "sequence": "DJI_0279_4",
+      "partition": "holdout",
+      "rgb_only_raw_keys": 65,
+      "ir_only_raw_keys": 96,
+      "same_raw_track_keys": 1461,
+      "tracking_id_alias_agreement": 1461,
+      "eligible_shared_pairs": 1461
+    },
+    {
+      "sequence": "DJI_0291_2",
+      "partition": "holdout",
+      "rgb_only_raw_keys": 5,
+      "ir_only_raw_keys": 4,
+      "same_raw_track_keys": 1251,
+      "tracking_id_alias_agreement": 1251,
+      "eligible_shared_pairs": 1251
+    },
+    {
+      "sequence": "DJI_0295_3",
+      "partition": "holdout",
+      "rgb_only_raw_keys": 71,
+      "same_raw_track_keys": 2973,
+      "tracking_id_alias_agreement": 2973,
+      "eligible_shared_pairs": 2973
+    }
+  ],
+  "fit_n_after_cap": 24094,
+  "per_sequence_fit_cap": 600,
+  "candidate_models": {
+    "identity": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "translation": [
+      [
+        1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "affine": [
+      [
+        1.0033786648680647,
+        0.000719087008298239,
+        -2.3496541820270136
+      ],
+      [
+        -0.0005301819005148327,
+        1.0009236153441692,
+        -0.39366060493282656
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "selection": {
+    "chosen": "translation",
+    "metric": "macro proxy-group mean bbox IoU",
+    "simple_within": 0.002,
+    "scores": {
+      "identity": 0.4927664039811363,
+      "translation": 0.49811838149905246,
+      "affine": 0.481442839740292
+    },
+    "heldout_used_for_choice": false
+  },
+  "fit": {
+    "pooled": {
+      "pairs": 256209,
+      "mean_iou": 0.512479446319214,
+      "iou50": 0.5632003559593926,
+      "median_center_px": 2.5,
+      "p90_center_px": 7.211102550927978,
+      "p95_center_px": 9.300537618869138,
+      "iou50_up": 14490,
+      "iou50_down": 16552
+    },
+    "sequences": 50,
+    "groups": 45,
+    "macro_group_mean_iou": 0.429307099207229,
+    "size": {
+      "lt8": {
+        "pairs": 76619,
+        "mean_iou": 0.3519582633870305,
+        "iou50": 0.33143215129406545,
+        "median_center_px": 2.23606797749979,
+        "p90_center_px": 8.06225774829855,
+        "p95_center_px": 10.547511554864494,
+        "iou50_up": 4228,
+        "iou50_down": 10608
+      },
+      "8_to_lt16": {
+        "pairs": 127858,
+        "mean_iou": 0.5338235926444318,
+        "iou50": 0.5848363027733893,
+        "median_center_px": 2.5495097567963922,
+        "p90_center_px": 6.708203932499369,
+        "p95_center_px": 8.514693182963201,
+        "iou50_up": 8542,
+        "iou50_down": 5417
+      },
+      "16_to_lt32": {
+        "pairs": 42350,
+        "mean_iou": 0.6833944549284651,
+        "iou50": 0.8383471074380165,
+        "median_center_px": 2.8284271247461903,
+        "p90_center_px": 7.211102550927978,
+        "p95_center_px": 8.902246907382429,
+        "iou50_up": 1648,
+        "iou50_down": 420
+      },
+      "ge32": {
+        "pairs": 9382,
+        "mean_iou": 0.761008761990662,
+        "iou50": 0.9191004050309103,
+        "median_center_px": 3.1622776601683795,
+        "p90_center_px": 9.656603957913983,
+        "p95_center_px": 10.606601717798213,
+        "iou50_up": 72,
+        "iou50_down": 107
+      }
+    },
+    "by_sequence": {
+      "DJI_0022_1": {
+        "pairs": 2080,
+        "mean_iou": 0.13696265854133047,
+        "iou50": 0.13942307692307693,
+        "median_center_px": 18.867962264113206,
+        "p90_center_px": 95.13148795220224,
+        "p95_center_px": 224.5200436486685,
+        "iou50_up": 90,
+        "iou50_down": 130
+      },
+      "DJI_0024_2": {
+        "pairs": 1918,
+        "mean_iou": 0.5593683772934012,
+        "iou50": 0.6553701772679875,
+        "median_center_px": 2.23606797749979,
+        "p90_center_px": 3.5,
+        "p95_center_px": 3.640054944640259,
+        "iou50_up": 78,
+        "iou50_down": 260
+      },
+      "DJI_0026_2": {
+        "pairs": 4244,
+        "mean_iou": 0.5393191992534366,
+        "iou50": 0.6295947219604147,
+        "median_center_px": 2.5495097567963922,
+        "p90_center_px": 4.5,
+        "p95_center_px": 5.220153254455275,
+        "iou50_up": 284,
+        "iou50_down": 95
+      },
+      "DJI_0043_2": {
+        "pairs": 25996,
+        "mean_iou": 0.37268154939915077,
+        "iou50": 0.37755808585936296,
+        "median_center_px": 2.23606797749979,
+        "p90_center_px": 8.73212459828649,
+        "p95_center_px": 10.700467279516348,
+        "iou50_up": 1377,
+        "iou50_down": 3760
+      },
+      "DJI_0047_3": {
+        "pairs": 875,
+        "mean_iou": 0.3467479275763604,
+        "iou50": 0.192,
+        "median_center_px": 4.6097722286464435,
+        "p90_center_px": 6.670832032063167,
+        "p95_center_px": 7.620691802475798,
+        "iou50_up": 67,
+        "iou50_down": 19
+      },
+      "DJI_0069_1": {
+        "pairs": 1260,
+        "mean_iou": 0.5811459057329327,
+        "iou50": 0.7555555555555555,
+        "median_center_px": 4.242640687119285,
+        "p90_center_px": 8.06225774829855,
+        "p95_center_px": 8.558621384311845,
+        "iou50_up": 353,
+        "iou50_down": 0
+      },
+      "DJI_0075_3": {
+        "pairs": 36660,
+        "mean_iou": 0.5689848633820035,
+        "iou50": 0.6659028914348063,
+        "median_center_px": 2.692582403567252,
+        "p90_center_px": 6.4031242374328485,
+        "p95_center_px": 7.762087348130012,
+        "iou50_up": 2557,
+        "iou50_down": 1550
+      },
+      "DJI_0077_2": {
+        "pairs": 16799,
+        "mean_iou": 0.6599528717339302,
+        "iou50": 0.7964759807131376,
+        "median_center_px": 2.5,
+        "p90_center_px": 5.385164807134504,
+        "p95_center_px": 6.324555320336759,
+        "iou50_up": 1052,
+        "iou50_down": 177
+      },
+      "DJI_0081_2": {
+        "pairs": 3061,
+        "mean_iou": 0.32227197367587124,
+        "iou50": 0.2819340084939562,
+        "median_center_px": 5.385164807134504,
+        "p90_center_px": 10.688779163215974,
+        "p95_center_px": 12.619429464123963,
+        "iou50_up": 260,
+        "iou50_down": 57
+      },
+      "DJI_0085_2": {
+        "pairs": 12099,
+        "mean_iou": 0.5338898497949126,
+        "iou50": 0.5547565914538392,
+        "median_center_px": 2.9154759474226504,
+        "p90_center_px": 7.433034373659253,
+        "p95_center_px": 8.94427190999916,
+        "iou50_up": 533,
+        "iou50_down": 341
+      },
+      "DJI_0095_3": {
+        "pairs": 1798,
+        "mean_iou": 0.7965347854931869,
+        "iou50": 0.8509454949944383,
+        "median_center_px": 1.0,
+        "p90_center_px": 5.024937810560445,
+        "p95_center_px": 6.800735254367722,
+        "iou50_up": 26,
+        "iou50_down": 28
+      },
+      "DJI_0101_2": {
+        "pairs": 120,
+        "mean_iou": 0.44367460256226204,
+        "iou50": 0.24166666666666667,
+        "median_center_px": 2.8284271247461903,
+        "p90_center_px": 3.605551275463989,
+        "p95_center_px": 3.6484465250548435,
+        "iou50_up": 0,
+        "iou50_down": 39
+      },
+      "DJI_0107_1": {
+        "pairs": 70,
+        "mean_iou": 0.06545784212086966,
+        "iou50": 0.0,
+        "median_center_px": 8.100834023174201,
+        "p90_center_px": 8.845903006477066,
+        "p95_center_px": 9.219544457292887,
+        "iou50_up": 0,
+        "iou50_down": 0
+      },
+      "DJI_0111_2": {
+        "pairs": 180,
+        "mean_iou": 0.6758607261334642,
+        "iou50": 0.9777777777777777,
+        "median_center_px": 1.0,
+        "p90_center_px": 2.0,
+        "p95_center_px": 2.0615528128088303,
+        "iou50_up": 0,
+        "iou50_down": 0
+      },
+      "DJI_0115_2": {
+        "pairs": 1148,
+        "mean_iou": 0.5650566515424589,
+        "iou50": 0.6742160278745645,
+        "median_center_px": 1.8027756377319946,
+        "p90_center_px": 6.18465843842649,
+        "p95_center_px": 6.800735254367722,
+        "iou50_up": 122,
+        "iou50_down": 37
+      },
+      "DJI_0117_2": {
+        "pairs": 821,
+        "mean_iou": 0.5719173952783474,
+        "iou50": 0.6321559074299634,
+        "median_center_px": 2.692582403567252,
+        "p90_center_px": 5.5,
+        "p95_center_px": 6.5,
+        "iou50_up": 31,
+        "iou50_down": 96
+      },
+      "DJI_0121_2": {
+        "pairs": 137,
+        "mean_iou": 0.0,
+        "iou50": 0.0,
+        "median_center_px": 11.715374513859981,
+        "p90_center_px": 12.419742348374221,
+        "p95_center_px": 12.5,
+        "iou50_up": 0,
+        "iou50_down": 0
+      },
+      "DJI_0123_6": {
+        "pairs": 143,
+        "mean_iou": 0.0,
+        "iou50": 0.0,
+        "median_center_px": 10.735455276791944,
+        "p90_center_px": 12.101652074017728,
+        "p95_center_px": 12.419742348374221,
+        "iou50_up": 0,
+        "iou50_down": 0
+      },
+      "DJI_0125_1": {
+        "pairs": 316,
+        "mean_iou": 0.28211193745907825,
+        "iou50": 0.03164556962025317,
+        "median_center_px": 3.640054944640259,
+        "p90_center_px": 4.743416490252569,
+        "p95_center_px": 4.924428900898052,
+        "iou50_up": 2,
+        "iou50_down": 18
+      },
+      "DJI_0131_2": {
+        "pairs": 540,
+        "mean_iou": 0.21655100949678152,
+        "iou50": 0.001851851851851852,
+        "median_center_px": 4.5,
+        "p90_center_px": 5.5,
+        "p95_center_px": 5.716873133690698,
+        "iou50_up": 1,
+        "iou50_down": 0
+      },
+      "DJI_0133_2": {
+        "pairs": 5162,
+        "mean_iou": 0.4149356851846388,
+        "iou50": 0.37698566447113524,
+        "median_center_px": 1.8027756377319946,
+        "p90_center_px": 4.6097722286464435,
+        "p95_center_px": 5.70087712549569,
+        "iou50_up": 728,
+        "iou50_down": 383
+      },
+      "DJI_0135_1": {
+        "pairs": 19582,
+        "mean_iou": 0.4397677079426529,
+        "iou50": 0.437034010826269,
+        "median_center_px": 2.23606797749979,
+        "p90_center_px": 5.0,
+        "p95_center_px": 6.519202405202649,
+        "iou50_up": 1450,
+        "iou50_down": 2825
+      },
+      "DJI_0137_3": {
+        "pairs": 10515,
+        "mean_iou": 0.6775930737199425,
+        "iou50": 0.790679980979553,
+        "median_center_px": 1.4142135623730951,
+        "p90_center_px": 5.220153254455275,
+        "p95_center_px": 6.708203932499369,
+        "iou50_up": 383,
+        "iou50_down": 241
+      },
+      "DJI_0139_2": {
+        "pairs": 20118,
+        "mean_iou": 0.37642257301883214,
+        "iou50": 0.3797097126950989,
+        "median_center_px": 5.0,
+        "p90_center_px": 10.04987562112089,
+        "p95_center_px": 13.0862523283024,
+        "iou50_up": 728,
+        "iou50_down": 456
+      },
+      "DJI_0143_1": {
+        "pairs": 430,
+        "mean_iou": 0.47537067708179004,
+        "iou50": 0.5255813953488372,
+        "median_center_px": 2.0,
+        "p90_center_px": 4.546622368764672,
+        "p95_center_px": 5.852349955359813,
+        "iou50_up": 109,
+        "iou50_down": 16
+      },
+      "DJI_0167_1": {
+        "pairs": 9487,
+        "mean_iou": 0.4473121695020534,
+        "iou50": 0.3945398967007484,
+        "median_center_px": 4.031128874149275,
+        "p90_center_px": 9.013878188659973,
+        "p95_center_px": 10.400543775450487,
+        "iou50_up": 560,
+        "iou50_down": 616
+      },
+      "DJI_0171_2": {
+        "pairs": 7905,
+        "mean_iou": 0.4347740600762062,
+        "iou50": 0.359392789373814,
+        "median_center_px": 2.8284271247461903,
+        "p90_center_px": 8.009365862564426,
+        "p95_center_px": 10.124228365658293,
+        "iou50_up": 529,
+        "iou50_down": 1283
+      },
+      "DJI_0175_2": {
+        "pairs": 450,
+        "mean_iou": 0.5552600187102145,
+        "iou50": 0.5977777777777777,
+        "median_center_px": 2.0615528128088303,
+        "p90_center_px": 4.123105625617661,
+        "p95_center_px": 4.683276572529807,
+        "iou50_up": 32,
+        "iou50_down": 71
+      },
+      "DJI_0177_2": {
+        "pairs": 360,
+        "mean_iou": 0.5519047421184671,
+        "iou50": 0.6055555555555555,
+        "median_center_px": 1.6919572339080922,
+        "p90_center_px": 3.905124837953327,
+        "p95_center_px": 4.5,
+        "iou50_up": 38,
+        "iou50_down": 12
+      },
+      "DJI_0227_1": {
+        "pairs": 5200,
+        "mean_iou": 0.441133624482148,
+        "iou50": 0.3828846153846154,
+        "median_center_px": 3.905124837953327,
+        "p90_center_px": 10.70396607924392,
+        "p95_center_px": 28.342433846250664,
+        "iou50_up": 133,
+        "iou50_down": 414
+      },
+      "DJI_0229_2": {
+        "pairs": 657,
+        "mean_iou": 0.43948068257200634,
+        "iou50": 0.3622526636225266,
+        "median_center_px": 3.1622776601683795,
+        "p90_center_px": 6.020797289396148,
+        "p95_center_px": 8.089928145324503,
+        "iou50_up": 77,
+        "iou50_down": 34
+      },
+      "DJI_0241_2": {
+        "pairs": 169,
+        "mean_iou": 0.43215837862198414,
+        "iou50": 0.28994082840236685,
+        "median_center_px": 3.1622776601683795,
+        "p90_center_px": 7.3824115301167,
+        "p95_center_px": 8.190786706493473,
+        "iou50_up": 0,
+        "iou50_down": 40
+      },
+      "DJI_0253_1": {
+        "pairs": 1943,
+        "mean_iou": 0.4981746296587641,
+        "iou50": 0.6083376222336593,
+        "median_center_px": 1.8027756377319946,
+        "p90_center_px": 7.5397052549004675,
+        "p95_center_px": 10.700467279516348,
+        "iou50_up": 66,
+        "iou50_down": 24
+      },
+      "DJI_0253_2": {
+        "pairs": 939,
+        "mean_iou": 0.41762098846318235,
+        "iou50": 0.4142705005324814,
+        "median_center_px": 2.8284271247461903,
+        "p90_center_px": 7.527566329011614,
+        "p95_center_px": 9.962429422585638,
+        "iou50_up": 82,
+        "iou50_down": 1
+      },
+      "DJI_0253_3": {
+        "pairs": 712,
+        "mean_iou": 0.19068464367282664,
+        "iou50": 0.05898876404494382,
+        "median_center_px": 5.623512096620928,
+        "p90_center_px": 9.21682882710611,
+        "p95_center_px": 9.924716620639604,
+        "iou50_up": 8,
+        "iou50_down": 10
+      },
+      "DJI_0265_1": {
+        "pairs": 492,
+        "mean_iou": 0.5247085155927079,
+        "iou50": 0.5203252032520326,
+        "median_center_px": 2.0615528128088303,
+        "p90_center_px": 4.301162633521313,
+        "p95_center_px": 4.924428900898052,
+        "iou50_up": 15,
+        "iou50_down": 30
+      },
+      "DJI_0271_2": {
+        "pairs": 318,
+        "mean_iou": 0.4257409917694591,
+        "iou50": 0.34276729559748426,
+        "median_center_px": 2.9154759474226504,
+        "p90_center_px": 4.272001872658765,
+        "p95_center_px": 4.527692569068709,
+        "iou50_up": 16,
+        "iou50_down": 34
+      },
+      "DJI_0275_3": {
+        "pairs": 3867,
+        "mean_iou": 0.2781084711669777,
+        "iou50": 0.16369278510473234,
+        "median_center_px": 6.708203932499369,
+        "p90_center_px": 9.7082439194738,
+        "p95_center_px": 10.547511554864494,
+        "iou50_up": 146,
+        "iou50_down": 83
+      },
+      "DJI_0287_1": {
+        "pairs": 247,
+        "mean_iou": 0.2765424617153187,
+        "iou50": 0.1700404858299595,
+        "median_center_px": 6.0,
+        "p90_center_px": 9.013878188659973,
+        "p95_center_px": 9.894052147325972,
+        "iou50_up": 7,
+        "iou50_down": 6
+      },
+      "DJI_0287_2": {
+        "pairs": 361,
+        "mean_iou": 0.46163597164962383,
+        "iou50": 0.48753462603878117,
+        "median_center_px": 1.8027756377319946,
+        "p90_center_px": 7.433034373659253,
+        "p95_center_px": 8.48528137423857,
+        "iou50_up": 32,
+        "iou50_down": 26
+      },
+      "DJI_0293_1": {
+        "pairs": 235,
+        "mean_iou": 0.16056316577058022,
+        "iou50": 0.01276595744680851,
+        "median_center_px": 5.0990195135927845,
+        "p90_center_px": 8.800391643200834,
+        "p95_center_px": 9.340770846134703,
+        "iou50_up": 2,
+        "iou50_down": 0
+      },
+      "DJI_0305_3": {
+        "pairs": 594,
+        "mean_iou": 0.13715807319034393,
+        "iou50": 0.0723905723905724,
+        "median_center_px": 6.800735254367722,
+        "p90_center_px": 11.65974327583403,
+        "p95_center_px": 12.539936203984453,
+        "iou50_up": 12,
+        "iou50_down": 15
+      },
+      "DJI_0305_7": {
+        "pairs": 500,
+        "mean_iou": 0.10306898004122533,
+        "iou50": 0.002,
+        "median_center_px": 5.70087712549569,
+        "p90_center_px": 17.889940816995303,
+        "p95_center_px": 20.308547381753158,
+        "iou50_up": 0,
+        "iou50_down": 10
+      },
+      "DJI_0317_2": {
+        "pairs": 1316,
+        "mean_iou": 0.292160110220065,
+        "iou50": 0.13069908814589665,
+        "median_center_px": 4.301162633521313,
+        "p90_center_px": 9.82344135219425,
+        "p95_center_px": 10.307764064044152,
+        "iou50_up": 141,
+        "iou50_down": 38
+      },
+      "DJI_0319_2": {
+        "pairs": 238,
+        "mean_iou": 0.5891719075920103,
+        "iou50": 0.6764705882352942,
+        "median_center_px": 1.4142135623730951,
+        "p90_center_px": 2.5495097567963922,
+        "p95_center_px": 3.1622776601683795,
+        "iou50_up": 0,
+        "iou50_down": 12
+      },
+      "DJI_0331_3": {
+        "pairs": 49077,
+        "mean_iou": 0.6363232072277892,
+        "iou50": 0.7645536605741997,
+        "median_center_px": 2.0615528128088303,
+        "p90_center_px": 4.716990566028302,
+        "p95_center_px": 5.852349955359813,
+        "iou50_up": 2240,
+        "iou50_down": 3207
+      },
+      "DJI_0337_3": {
+        "pairs": 3410,
+        "mean_iou": 0.6712400480742803,
+        "iou50": 0.9548387096774194,
+        "median_center_px": 1.8027756377319946,
+        "p90_center_px": 4.6097722286464435,
+        "p95_center_px": 6.456405906844755,
+        "iou50_up": 74,
+        "iou50_down": 51
+      },
+      "DJI_0343_3": {
+        "pairs": 628,
+        "mean_iou": 0.7431739796409239,
+        "iou50": 0.9745222929936306,
+        "median_center_px": 4.123105625617661,
+        "p90_center_px": 11.01135777277262,
+        "p95_center_px": 11.661903789690601,
+        "iou50_up": 19,
+        "iou50_down": 3
+      },
+      "DJI_0343_5": {
+        "pairs": 838,
+        "mean_iou": 0.23720499983325868,
+        "iou50": 0.03579952267303103,
+        "median_center_px": 6.082762530298219,
+        "p90_center_px": 9.055385138137417,
+        "p95_center_px": 9.5,
+        "iou50_up": 30,
+        "iou50_down": 0
+      },
+      "DJI_0351_2": {
+        "pairs": 194,
+        "mean_iou": 0.4380172423039645,
+        "iou50": 0.3917525773195876,
+        "median_center_px": 7.818243798577959,
+        "p90_center_px": 10.038660593959742,
+        "p95_center_px": 10.564066028234912,
+        "iou50_up": 0,
+        "iou50_down": 4
+      }
+    },
+    "by_proxy_group": {
+      "proxy:DJI_0022": {
+        "pairs": 2080,
+        "mean_iou": 0.13696265854133047,
+        "iou50": 0.13942307692307693,
+        "median_center_px": 18.867962264113206,
+        "p90_center_px": 95.13148795220224,
+        "p95_center_px": 224.5200436486685,
+        "iou50_up": 90,
+        "iou50_down": 130
+      },
+      "proxy:DJI_0024": {
+        "pairs": 1918,
+        "mean_iou": 0.5593683772934012,
+        "iou50": 0.6553701772679875,
+        "median_center_px": 2.23606797749979,
+        "p90_center_px": 3.5,
+        "p95_center_px": 3.640054944640259,
+        "iou50_up": 78,
+        "iou50_down": 260
+      },
+      "proxy:DJI_0026": {
+        "pairs": 4244,
+        "mean_iou": 0.5393191992534366,
+        "iou50": 0.6295947219604147,
+        "median_center_px": 2.5495097567963922,
+        "p90_center_px": 4.5,
+        "p95_center_px": 5.220153254455275,
+        "iou50_up": 284,
+        "iou50_down": 95
+      },
+      "proxy:DJI_0043": {
+        "pairs": 25996,
+        "mean_iou": 0.37268154939915077,
+        "iou50": 0.37755808585936296,
+        "median_center_px": 2.23606797749979,
+        "p90_center_px": 8.73212459828649,
+        "p95_center_px": 10.700467279516348,
+        "iou50_up": 1377,
+        "iou50_down": 3760
+      },
+      "proxy:DJI_0047": {
+        "pairs": 875,
+        "mean_iou": 0.3467479275763604,
+        "iou50": 0.192,
+        "median_center_px": 4.6097722286464435,
+        "p90_center_px": 6.670832032063167,
+        "p95_center_px": 7.620691802475798,
+        "iou50_up": 67,
+        "iou50_down": 19
+      },
+      "proxy:DJI_0069": {
+        "pairs": 1260,
+        "mean_iou": 0.5811459057329327,
+        "iou50": 0.7555555555555555,
+        "median_center_px": 4.242640687119285,
+        "p90_center_px": 8.06225774829855,
+        "p95_center_px": 8.558621384311845,
+        "iou50_up": 353,
+        "iou50_down": 0
+      },
+      "proxy:DJI_0075": {
+        "pairs": 36660,
+        "mean_iou": 0.5689848633820035,
+        "iou50": 0.6659028914348063,
+        "median_center_px": 2.692582403567252,
+        "p90_center_px": 6.4031242374328485,
+        "p95_center_px": 7.762087348130012,
+        "iou50_up": 2557,
+        "iou50_down": 1550
+      },
+      "proxy:DJI_0077": {
+        "pairs": 16799,
+        "mean_iou": 0.6599528717339302,
+        "iou50": 0.7964759807131376,
+        "median_center_px": 2.5,
+        "p90_center_px": 5.385164807134504,
+        "p95_center_px": 6.324555320336759,
+        "iou50_up": 1052,
+        "iou50_down": 177
+      },
+      "proxy:DJI_0081": {
+        "pairs": 3061,
+        "mean_iou": 0.32227197367587124,
+        "iou50": 0.2819340084939562,
+        "median_center_px": 5.385164807134504,
+        "p90_center_px": 10.688779163215974,
+        "p95_center_px": 12.619429464123963,
+        "iou50_up": 260,
+        "iou50_down": 57
+      },
+      "proxy:DJI_0085": {
+        "pairs": 12099,
+        "mean_iou": 0.5338898497949126,
+        "iou50": 0.5547565914538392,
+        "median_center_px": 2.9154759474226504,
+        "p90_center_px": 7.433034373659253,
+        "p95_center_px": 8.94427190999916,
+        "iou50_up": 533,
+        "iou50_down": 341
+      },
+      "proxy:DJI_0095": {
+        "pairs": 1798,
+        "mean_iou": 0.7965347854931869,
+        "iou50": 0.8509454949944383,
+        "median_center_px": 1.0,
+        "p90_center_px": 5.024937810560445,
+        "p95_center_px": 6.800735254367722,
+        "iou50_up": 26,
+        "iou50_down": 28
+      },
+      "proxy:DJI_0101": {
+        "pairs": 120,
+        "mean_iou": 0.44367460256226204,
+        "iou50": 0.24166666666666667,
+        "median_center_px": 2.8284271247461903,
+        "p90_center_px": 3.605551275463989,
+        "p95_center_px": 3.6484465250548435,
+        "iou50_up": 0,
+        "iou50_down": 39
+      },
+      "proxy:DJI_0107": {
+        "pairs": 70,
+        "mean_iou": 0.06545784212086966,
+        "iou50": 0.0,
+        "median_center_px": 8.100834023174201,
+        "p90_center_px": 8.845903006477066,
+        "p95_center_px": 9.219544457292887,
+        "iou50_up": 0,
+        "iou50_down": 0
+      },
+      "proxy:DJI_0111": {
+        "pairs": 180,
+        "mean_iou": 0.6758607261334642,
+        "iou50": 0.9777777777777777,
+        "median_center_px": 1.0,
+        "p90_center_px": 2.0,
+        "p95_center_px": 2.0615528128088303,
+        "iou50_up": 0,
+        "iou50_down": 0
+      },
+      "proxy:DJI_0115": {
+        "pairs": 1148,
+        "mean_iou": 0.5650566515424589,
+        "iou50": 0.6742160278745645,
+        "median_center_px": 1.8027756377319946,
+        "p90_center_px": 6.18465843842649,
+        "p95_center_px": 6.800735254367722,
+        "iou50_up": 122,
+        "iou50_down": 37
+      },
+      "proxy:DJI_0117": {
+        "pairs": 821,
+        "mean_iou": 0.5719173952783474,
+        "iou50": 0.6321559074299634,
+        "median_center_px": 2.692582403567252,
+        "p90_center_px": 5.5,
+        "p95_center_px": 6.5,
+        "iou50_up": 31,
+        "iou50_down": 96
+      },
+      "proxy:DJI_0121": {
+        "pairs": 137,
+        "mean_iou": 0.0,
+        "iou50": 0.0,
+        "median_center_px": 11.715374513859981,
+        "p90_center_px": 12.419742348374221,
+        "p95_center_px": 12.5,
+        "iou50_up": 0,
+        "iou50_down": 0
+      },
+      "proxy:DJI_0123": {
+        "pairs": 143,
+        "mean_iou": 0.0,
+        "iou50": 0.0,
+        "median_center_px": 10.735455276791944,
+        "p90_center_px": 12.101652074017728,
+        "p95_center_px": 12.419742348374221,
+        "iou50_up": 0,
+        "iou50_down": 0
+      },
+      "proxy:DJI_0125": {
+        "pairs": 316,
+        "mean_iou": 0.28211193745907825,
+        "iou50": 0.03164556962025317,
+        "median_center_px": 3.640054944640259,
+        "p90_center_px": 4.743416490252569,
+        "p95_center_px": 4.924428900898052,
+        "iou50_up": 2,
+        "iou50_down": 18
+      },
+      "proxy:DJI_0131": {
+        "pairs": 540,
+        "mean_iou": 0.21655100949678152,
+        "iou50": 0.001851851851851852,
+        "median_center_px": 4.5,
+        "p90_center_px": 5.5,
+        "p95_center_px": 5.716873133690698,
+        "iou50_up": 1,
+        "iou50_down": 0
+      },
+      "proxy:DJI_0133": {
+        "pairs": 5162,
+        "mean_iou": 0.4149356851846388,
+        "iou50": 0.37698566447113524,
+        "median_center_px": 1.8027756377319946,
+        "p90_center_px": 4.6097722286464435,
+        "p95_center_px": 5.70087712549569,
+        "iou50_up": 728,
+        "iou50_down": 383
+      },
+      "proxy:DJI_0135": {
+        "pairs": 19582,
+        "mean_iou": 0.4397677079426529,
+        "iou50": 0.437034010826269,
+        "median_center_px": 2.23606797749979,
+        "p90_center_px": 5.0,
+        "p95_center_px": 6.519202405202649,
+        "iou50_up": 1450,
+        "iou50_down": 2825
+      },
+      "proxy:DJI_0137": {
+        "pairs": 10515,
+        "mean_iou": 0.6775930737199425,
+        "iou50": 0.790679980979553,
+        "median_center_px": 1.4142135623730951,
+        "p90_center_px": 5.220153254455275,
+        "p95_center_px": 6.708203932499369,
+        "iou50_up": 383,
+        "iou50_down": 241
+      },
+      "proxy:DJI_0139": {
+        "pairs": 20118,
+        "mean_iou": 0.37642257301883214,
+        "iou50": 0.3797097126950989,
+        "median_center_px": 5.0,
+        "p90_center_px": 10.04987562112089,
+        "p95_center_px": 13.0862523283024,
+        "iou50_up": 728,
+        "iou50_down": 456
+      },
+      "proxy:DJI_0143": {
+        "pairs": 430,
+        "mean_iou": 0.47537067708179004,
+        "iou50": 0.5255813953488372,
+        "median_center_px": 2.0,
+        "p90_center_px": 4.546622368764672,
+        "p95_center_px": 5.852349955359813,
+        "iou50_up": 109,
+        "iou50_down": 16
+      },
+      "proxy:DJI_0167": {
+        "pairs": 9487,
+        "mean_iou": 0.4473121695020534,
+        "iou50": 0.3945398967007484,
+        "median_center_px": 4.031128874149275,
+        "p90_center_px": 9.013878188659973,
+        "p95_center_px": 10.400543775450487,
+        "iou50_up": 560,
+        "iou50_down": 616
+      },
+      "proxy:DJI_0171": {
+        "pairs": 7905,
+        "mean_iou": 0.4347740600762062,
+        "iou50": 0.359392789373814,
+        "median_center_px": 2.8284271247461903,
+        "p90_center_px": 8.009365862564426,
+        "p95_center_px": 10.124228365658293,
+        "iou50_up": 529,
+        "iou50_down": 1283
+      },
+      "proxy:DJI_0175": {
+        "pairs": 450,
+        "mean_iou": 0.5552600187102145,
+        "iou50": 0.5977777777777777,
+        "median_center_px": 2.0615528128088303,
+        "p90_center_px": 4.123105625617661,
+        "p95_center_px": 4.683276572529807,
+        "iou50_up": 32,
+        "iou50_down": 71
+      },
+      "proxy:DJI_0177": {
+        "pairs": 360,
+        "mean_iou": 0.5519047421184671,
+        "iou50": 0.6055555555555555,
+        "median_center_px": 1.6919572339080922,
+        "p90_center_px": 3.905124837953327,
+        "p95_center_px": 4.5,
+        "iou50_up": 38,
+        "iou50_down": 12
+      },
+      "proxy:DJI_0227": {
+        "pairs": 5200,
+        "mean_iou": 0.441133624482148,
+        "iou50": 0.3828846153846154,
+        "median_center_px": 3.905124837953327,
+        "p90_center_px": 10.70396607924392,
+        "p95_center_px": 28.342433846250664,
+        "iou50_up": 133,
+        "iou50_down": 414
+      },
+      "proxy:DJI_0229": {
+        "pairs": 657,
+        "mean_iou": 0.43948068257200634,
+        "iou50": 0.3622526636225266,
+        "median_center_px": 3.1622776601683795,
+        "p90_center_px": 6.020797289396148,
+        "p95_center_px": 8.089928145324503,
+        "iou50_up": 77,
+        "iou50_down": 34
+      },
+      "proxy:DJI_0241": {
+        "pairs": 169,
+        "mean_iou": 0.43215837862198414,
+        "iou50": 0.28994082840236685,
+        "median_center_px": 3.1622776601683795,
+        "p90_center_px": 7.3824115301167,
+        "p95_center_px": 8.190786706493473,
+        "iou50_up": 0,
+        "iou50_down": 40
+      },
+      "proxy:DJI_0253": {
+        "pairs": 3594,
+        "mean_iou": 0.4162122648550249,
+        "iou50": 0.4488035614913745,
+        "median_center_px": 2.8284271247461903,
+        "p90_center_px": 8.845903006477066,
+        "p95_center_px": 10.51189802081432,
+        "iou50_up": 156,
+        "iou50_down": 35
+      },
+      "proxy:DJI_0265": {
+        "pairs": 492,
+        "mean_iou": 0.5247085155927079,
+        "iou50": 0.5203252032520326,
+        "median_center_px": 2.0615528128088303,
+        "p90_center_px": 4.301162633521313,
+        "p95_center_px": 4.924428900898052,
+        "iou50_up": 15,
+        "iou50_down": 30
+      },
+      "proxy:DJI_0271": {
+        "pairs": 318,
+        "mean_iou": 0.4257409917694591,
+        "iou50": 0.34276729559748426,
+        "median_center_px": 2.9154759474226504,
+        "p90_center_px": 4.272001872658765,
+        "p95_center_px": 4.527692569068709,
+        "iou50_up": 16,
+        "iou50_down": 34
+      },
+      "proxy:DJI_0275": {
+        "pairs": 3867,
+        "mean_iou": 0.2781084711669777,
+        "iou50": 0.16369278510473234,
+        "median_center_px": 6.708203932499369,
+        "p90_center_px": 9.7082439194738,
+        "p95_center_px": 10.547511554864494,
+        "iou50_up": 146,
+        "iou50_down": 83
+      },
+      "proxy:DJI_0287": {
+        "pairs": 608,
+        "mean_iou": 0.3864417332388123,
+        "iou50": 0.35855263157894735,
+        "median_center_px": 3.2015621187164243,
+        "p90_center_px": 8.5,
+        "p95_center_px": 9.040857705820311,
+        "iou50_up": 39,
+        "iou50_down": 32
+      },
+      "proxy:DJI_0293": {
+        "pairs": 235,
+        "mean_iou": 0.16056316577058022,
+        "iou50": 0.01276595744680851,
+        "median_center_px": 5.0990195135927845,
+        "p90_center_px": 8.800391643200834,
+        "p95_center_px": 9.340770846134703,
+        "iou50_up": 2,
+        "iou50_down": 0
+      },
+      "proxy:DJI_0305": {
+        "pairs": 1094,
+        "mean_iou": 0.12157804889915623,
+        "iou50": 0.04021937842778794,
+        "median_center_px": 6.324555320336759,
+        "p90_center_px": 12.589678312014172,
+        "p95_center_px": 17.09581251305504,
+        "iou50_up": 12,
+        "iou50_down": 25
+      },
+      "proxy:DJI_0317": {
+        "pairs": 1316,
+        "mean_iou": 0.292160110220065,
+        "iou50": 0.13069908814589665,
+        "median_center_px": 4.301162633521313,
+        "p90_center_px": 9.82344135219425,
+        "p95_center_px": 10.307764064044152,
+        "iou50_up": 141,
+        "iou50_down": 38
+      },
+      "proxy:DJI_0319": {
+        "pairs": 238,
+        "mean_iou": 0.5891719075920103,
+        "iou50": 0.6764705882352942,
+        "median_center_px": 1.4142135623730951,
+        "p90_center_px": 2.5495097567963922,
+        "p95_center_px": 3.1622776601683795,
+        "iou50_up": 0,
+        "iou50_down": 12
+      },
+      "proxy:DJI_0331": {
+        "pairs": 49077,
+        "mean_iou": 0.6363232072277892,
+        "iou50": 0.7645536605741997,
+        "median_center_px": 2.0615528128088303,
+        "p90_center_px": 4.716990566028302,
+        "p95_center_px": 5.852349955359813,
+        "iou50_up": 2240,
+        "iou50_down": 3207
+      },
+      "proxy:DJI_0337": {
+        "pairs": 3410,
+        "mean_iou": 0.6712400480742803,
+        "iou50": 0.9548387096774194,
+        "median_center_px": 1.8027756377319946,
+        "p90_center_px": 4.6097722286464435,
+        "p95_center_px": 6.456405906844755,
+        "iou50_up": 74,
+        "iou50_down": 51
+      },
+      "proxy:DJI_0343": {
+        "pairs": 1466,
+        "mean_iou": 0.4539502381137593,
+        "iou50": 0.4379263301500682,
+        "median_center_px": 5.852349955359813,
+        "p90_center_px": 9.5524865872714,
+        "p95_center_px": 10.735455276791944,
+        "iou50_up": 49,
+        "iou50_down": 3
+      },
+      "proxy:DJI_0351": {
+        "pairs": 194,
+        "mean_iou": 0.4380172423039645,
+        "iou50": 0.3917525773195876,
+        "median_center_px": 7.818243798577959,
+        "p90_center_px": 10.038660593959742,
+        "p95_center_px": 10.564066028234912,
+        "iou50_up": 0,
+        "iou50_down": 4
+      }
+    }
+  },
+  "calibration": {
+    "identity": {
+      "pooled": {
+        "pairs": 54016,
+        "mean_iou": 0.5855702385709263,
+        "iou50": 0.6266291469194313,
+        "median_center_px": 2.23606797749979,
+        "p90_center_px": 7.158910531638177,
+        "p95_center_px": 9.192388155425117,
+        "iou50_up": 0,
+        "iou50_down": 0
+      },
+      "sequences": 11,
+      "groups": 10,
+      "macro_group_mean_iou": 0.4927664039811363,
+      "size": {
+        "lt8": {
+          "pairs": 22722,
+          "mean_iou": 0.5832785813000675,
+          "iou50": 0.6048763313088636,
+          "median_center_px": 1.118033988749895,
+          "p90_center_px": 4.716990566028302,
+          "p95_center_px": 6.103277807866851,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "8_to_lt16": {
+          "pairs": 19760,
+          "mean_iou": 0.5281652350914176,
+          "iou50": 0.5754048582995951,
+          "median_center_px": 3.0,
+          "p90_center_px": 6.946221994724902,
+          "p95_center_px": 9.013878188659973,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "16_to_lt32": {
+          "pairs": 10343,
+          "mean_iou": 0.6818028387149146,
+          "iou50": 0.7331528570047375,
+          "median_center_px": 3.8078865529319543,
+          "p90_center_px": 9.617692030835672,
+          "p95_center_px": 10.594810050208546,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "ge32": {
+          "pairs": 1191,
+          "mean_iou": 0.7459901562655276,
+          "iou50": 0.966414777497901,
+          "median_center_px": 5.70087712549569,
+          "p90_center_px": 10.547511554864494,
+          "p95_center_px": 11.045361017187261,
+          "iou50_up": 0,
+          "iou50_down": 0
+        }
+      },
+      "by_sequence": {
+        "DJI_0067_2": {
+          "pairs": 40309,
+          "mean_iou": 0.5666638906971063,
+          "iou50": 0.6215733459029001,
+          "median_center_px": 2.23606797749979,
+          "p90_center_px": 6.324555320336759,
+          "p95_center_px": 8.73212459828649,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0113_3": {
+          "pairs": 330,
+          "mean_iou": 0.5615617910406905,
+          "iou50": 0.7333333333333333,
+          "median_center_px": 1.5811388300841898,
+          "p90_center_px": 2.5495097567963922,
+          "p95_center_px": 2.8284271247461903,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0127_1": {
+          "pairs": 500,
+          "mean_iou": 0.19404961456776698,
+          "iou50": 0.0,
+          "median_center_px": 4.47213595499958,
+          "p90_center_px": 5.408326913195984,
+          "p95_center_px": 5.656854249492381,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0145_1": {
+          "pairs": 193,
+          "mean_iou": 0.6171474842713977,
+          "iou50": 0.844559585492228,
+          "median_center_px": 1.5811388300841898,
+          "p90_center_px": 2.5,
+          "p95_center_px": 2.5495097567963922,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0157_2": {
+          "pairs": 427,
+          "mean_iou": 0.2703282914182325,
+          "iou50": 0.2810304449648712,
+          "median_center_px": 5.70087712549569,
+          "p90_center_px": 8.966563145999498,
+          "p95_center_px": 9.848857801796104,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0163_1": {
+          "pairs": 466,
+          "mean_iou": 0.5580621710328488,
+          "iou50": 0.6673819742489271,
+          "median_center_px": 1.5811388300841898,
+          "p90_center_px": 4.527692569068709,
+          "p95_center_px": 5.5,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0179_2": {
+          "pairs": 8247,
+          "mean_iou": 0.7505375619935234,
+          "iou50": 0.7555474718079301,
+          "median_center_px": 0.5,
+          "p90_center_px": 9.0,
+          "p95_center_px": 10.124228365658293,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0217_2": {
+          "pairs": 668,
+          "mean_iou": 0.4226264581760307,
+          "iou50": 0.2904191616766467,
+          "median_center_px": 2.23606797749979,
+          "p90_center_px": 5.0,
+          "p95_center_px": 7.772544057329318,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0285_3": {
+          "pairs": 153,
+          "mean_iou": 0.4463717583395168,
+          "iou50": 0.3660130718954248,
+          "median_center_px": 2.5,
+          "p90_center_px": 3.640054944640259,
+          "p95_center_px": 4.4071100150538385,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0341_2": {
+          "pairs": 1781,
+          "mean_iou": 0.5861165657588426,
+          "iou50": 0.6501965188096575,
+          "median_center_px": 5.024937810560445,
+          "p90_center_px": 10.012492197250394,
+          "p95_center_px": 10.793516572461451,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0341_5": {
+          "pairs": 942,
+          "mean_iou": 0.45371994813618105,
+          "iou50": 0.3375796178343949,
+          "median_center_px": 4.031128874149275,
+          "p90_center_px": 6.082762530298219,
+          "p95_center_px": 6.946221994724902,
+          "iou50_up": 0,
+          "iou50_down": 0
+        }
+      },
+      "by_proxy_group": {
+        "proxy:DJI_0067": {
+          "pairs": 40309,
+          "mean_iou": 0.5666638906971063,
+          "iou50": 0.6215733459029001,
+          "median_center_px": 2.23606797749979,
+          "p90_center_px": 6.324555320336759,
+          "p95_center_px": 8.73212459828649,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0113": {
+          "pairs": 330,
+          "mean_iou": 0.5615617910406905,
+          "iou50": 0.7333333333333333,
+          "median_center_px": 1.5811388300841898,
+          "p90_center_px": 2.5495097567963922,
+          "p95_center_px": 2.8284271247461903,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0127": {
+          "pairs": 500,
+          "mean_iou": 0.19404961456776698,
+          "iou50": 0.0,
+          "median_center_px": 4.47213595499958,
+          "p90_center_px": 5.408326913195984,
+          "p95_center_px": 5.656854249492381,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0145": {
+          "pairs": 193,
+          "mean_iou": 0.6171474842713977,
+          "iou50": 0.844559585492228,
+          "median_center_px": 1.5811388300841898,
+          "p90_center_px": 2.5,
+          "p95_center_px": 2.5495097567963922,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0157": {
+          "pairs": 427,
+          "mean_iou": 0.2703282914182325,
+          "iou50": 0.2810304449648712,
+          "median_center_px": 5.70087712549569,
+          "p90_center_px": 8.966563145999498,
+          "p95_center_px": 9.848857801796104,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0163": {
+          "pairs": 466,
+          "mean_iou": 0.5580621710328488,
+          "iou50": 0.6673819742489271,
+          "median_center_px": 1.5811388300841898,
+          "p90_center_px": 4.527692569068709,
+          "p95_center_px": 5.5,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0179": {
+          "pairs": 8247,
+          "mean_iou": 0.7505375619935234,
+          "iou50": 0.7555474718079301,
+          "median_center_px": 0.5,
+          "p90_center_px": 9.0,
+          "p95_center_px": 10.124228365658293,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0217": {
+          "pairs": 668,
+          "mean_iou": 0.4226264581760307,
+          "iou50": 0.2904191616766467,
+          "median_center_px": 2.23606797749979,
+          "p90_center_px": 5.0,
+          "p95_center_px": 7.772544057329318,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0285": {
+          "pairs": 153,
+          "mean_iou": 0.4463717583395168,
+          "iou50": 0.3660130718954248,
+          "median_center_px": 2.5,
+          "p90_center_px": 3.640054944640259,
+          "p95_center_px": 4.4071100150538385,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0341": {
+          "pairs": 2723,
+          "mean_iou": 0.5403150182742494,
+          "iou50": 0.5420492104296731,
+          "median_center_px": 4.743416490252569,
+          "p90_center_px": 8.514693182963201,
+          "p95_center_px": 10.5,
+          "iou50_up": 0,
+          "iou50_down": 0
+        }
+      }
+    },
+    "translation": {
+      "pooled": {
+        "pairs": 54016,
+        "mean_iou": 0.5339458909855848,
+        "iou50": 0.6141883886255924,
+        "median_center_px": 2.0615528128088303,
+        "p90_center_px": 6.519202405202649,
+        "p95_center_px": 8.54400374531753,
+        "iou50_up": 3549,
+        "iou50_down": 4221
+      },
+      "sequences": 11,
+      "groups": 10,
+      "macro_group_mean_iou": 0.49811838149905246,
+      "size": {
+        "lt8": {
+          "pairs": 22722,
+          "mean_iou": 0.46631841399177115,
+          "iou50": 0.5353842091365196,
+          "median_center_px": 1.5,
+          "p90_center_px": 4.031128874149275,
+          "p95_center_px": 5.385164807134504,
+          "iou50_up": 1784,
+          "iou50_down": 3363
+        },
+        "8_to_lt16": {
+          "pairs": 19760,
+          "mean_iou": 0.5325510100357101,
+          "iou50": 0.6071862348178138,
+          "median_center_px": 2.5495097567963922,
+          "p90_center_px": 6.324555320336759,
+          "p95_center_px": 8.514693182963201,
+          "iou50_up": 1310,
+          "iou50_down": 682
+        },
+        "16_to_lt32": {
+          "pairs": 10343,
+          "mean_iou": 0.660334241779788,
+          "iou50": 0.760224306294112,
+          "median_center_px": 4.0,
+          "p90_center_px": 9.013878188659973,
+          "p95_center_px": 10.062305898749054,
+          "iou50_up": 450,
+          "iou50_down": 170
+        },
+        "ge32": {
+          "pairs": 1191,
+          "mean_iou": 0.7496970812110416,
+          "iou50": 0.9655751469353484,
+          "median_center_px": 5.5,
+          "p90_center_px": 10.012492197250394,
+          "p95_center_px": 10.5,
+          "iou50_up": 5,
+          "iou50_down": 6
+        }
+      },
+      "by_sequence": {
+        "DJI_0067_2": {
+          "pairs": 40309,
+          "mean_iou": 0.5052344980820896,
+          "iou50": 0.5961943982733384,
+          "median_center_px": 2.0615528128088303,
+          "p90_center_px": 6.0,
+          "p95_center_px": 8.06225774829855,
+          "iou50_up": 2917,
+          "iou50_down": 3940
+        },
+        "DJI_0113_3": {
+          "pairs": 330,
+          "mean_iou": 0.6243331449109961,
+          "iou50": 0.9303030303030303,
+          "median_center_px": 1.118033988749895,
+          "p90_center_px": 2.0615528128088303,
+          "p95_center_px": 2.23606797749979,
+          "iou50_up": 65,
+          "iou50_down": 0
+        },
+        "DJI_0127_1": {
+          "pairs": 500,
+          "mean_iou": 0.2241694647860546,
+          "iou50": 0.0,
+          "median_center_px": 4.031128874149275,
+          "p90_center_px": 5.220153254455275,
+          "p95_center_px": 5.5901699437494745,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0145_1": {
+          "pairs": 193,
+          "mean_iou": 0.7278195568211239,
+          "iou50": 0.9844559585492227,
+          "median_center_px": 1.0,
+          "p90_center_px": 1.5811388300841898,
+          "p95_center_px": 1.5811388300841898,
+          "iou50_up": 27,
+          "iou50_down": 0
+        },
+        "DJI_0157_2": {
+          "pairs": 427,
+          "mean_iou": 0.2884658955629126,
+          "iou50": 0.3044496487119438,
+          "median_center_px": 5.220153254455275,
+          "p90_center_px": 8.0156097709407,
+          "p95_center_px": 8.94427190999916,
+          "iou50_up": 20,
+          "iou50_down": 10
+        },
+        "DJI_0163_1": {
+          "pairs": 466,
+          "mean_iou": 0.5697009254899116,
+          "iou50": 0.7103004291845494,
+          "median_center_px": 1.5811388300841898,
+          "p90_center_px": 3.587794425286498,
+          "p95_center_px": 4.527692569068709,
+          "iou50_up": 27,
+          "iou50_down": 7
+        },
+        "DJI_0179_2": {
+          "pairs": 8247,
+          "mean_iou": 0.7003500622103392,
+          "iou50": 0.7911967988359403,
+          "median_center_px": 1.0,
+          "p90_center_px": 8.5,
+          "p95_center_px": 9.7082439194738,
+          "iou50_up": 445,
+          "iou50_down": 151
+        },
+        "DJI_0217_2": {
+          "pairs": 668,
+          "mean_iou": 0.43041088478751655,
+          "iou50": 0.32335329341317365,
+          "median_center_px": 2.0,
+          "p90_center_px": 4.797720213446226,
+          "p95_center_px": 7.140509166186395,
+          "iou50_up": 39,
+          "iou50_down": 17
+        },
+        "DJI_0285_3": {
+          "pairs": 153,
+          "mean_iou": 0.3557398448540076,
+          "iou50": 0.09803921568627451,
+          "median_center_px": 3.1622776601683795,
+          "p90_center_px": 4.527692569068709,
+          "p95_center_px": 5.220153254455275,
+          "iou50_up": 1,
+          "iou50_down": 42
+        },
+        "DJI_0341_2": {
+          "pairs": 1781,
+          "mean_iou": 0.6079085674658806,
+          "iou50": 0.626614261650758,
+          "median_center_px": 4.924428900898052,
+          "p90_center_px": 9.340770846134703,
+          "p95_center_px": 10.04987562112089,
+          "iou50_up": 6,
+          "iou50_down": 48
+        },
+        "DJI_0341_5": {
+          "pairs": 942,
+          "mean_iou": 0.45485102114276116,
+          "iou50": 0.3333333333333333,
+          "median_center_px": 4.286582253090039,
+          "p90_center_px": 6.103277807866851,
+          "p95_center_px": 6.5,
+          "iou50_up": 2,
+          "iou50_down": 6
+        }
+      },
+      "by_proxy_group": {
+        "proxy:DJI_0067": {
+          "pairs": 40309,
+          "mean_iou": 0.5052344980820896,
+          "iou50": 0.5961943982733384,
+          "median_center_px": 2.0615528128088303,
+          "p90_center_px": 6.0,
+          "p95_center_px": 8.06225774829855,
+          "iou50_up": 2917,
+          "iou50_down": 3940
+        },
+        "proxy:DJI_0113": {
+          "pairs": 330,
+          "mean_iou": 0.6243331449109961,
+          "iou50": 0.9303030303030303,
+          "median_center_px": 1.118033988749895,
+          "p90_center_px": 2.0615528128088303,
+          "p95_center_px": 2.23606797749979,
+          "iou50_up": 65,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0127": {
+          "pairs": 500,
+          "mean_iou": 0.2241694647860546,
+          "iou50": 0.0,
+          "median_center_px": 4.031128874149275,
+          "p90_center_px": 5.220153254455275,
+          "p95_center_px": 5.5901699437494745,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0145": {
+          "pairs": 193,
+          "mean_iou": 0.7278195568211239,
+          "iou50": 0.9844559585492227,
+          "median_center_px": 1.0,
+          "p90_center_px": 1.5811388300841898,
+          "p95_center_px": 1.5811388300841898,
+          "iou50_up": 27,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0157": {
+          "pairs": 427,
+          "mean_iou": 0.2884658955629126,
+          "iou50": 0.3044496487119438,
+          "median_center_px": 5.220153254455275,
+          "p90_center_px": 8.0156097709407,
+          "p95_center_px": 8.94427190999916,
+          "iou50_up": 20,
+          "iou50_down": 10
+        },
+        "proxy:DJI_0163": {
+          "pairs": 466,
+          "mean_iou": 0.5697009254899116,
+          "iou50": 0.7103004291845494,
+          "median_center_px": 1.5811388300841898,
+          "p90_center_px": 3.587794425286498,
+          "p95_center_px": 4.527692569068709,
+          "iou50_up": 27,
+          "iou50_down": 7
+        },
+        "proxy:DJI_0179": {
+          "pairs": 8247,
+          "mean_iou": 0.7003500622103392,
+          "iou50": 0.7911967988359403,
+          "median_center_px": 1.0,
+          "p90_center_px": 8.5,
+          "p95_center_px": 9.7082439194738,
+          "iou50_up": 445,
+          "iou50_down": 151
+        },
+        "proxy:DJI_0217": {
+          "pairs": 668,
+          "mean_iou": 0.43041088478751655,
+          "iou50": 0.32335329341317365,
+          "median_center_px": 2.0,
+          "p90_center_px": 4.797720213446226,
+          "p95_center_px": 7.140509166186395,
+          "iou50_up": 39,
+          "iou50_down": 17
+        },
+        "proxy:DJI_0285": {
+          "pairs": 153,
+          "mean_iou": 0.3557398448540076,
+          "iou50": 0.09803921568627451,
+          "median_center_px": 3.1622776601683795,
+          "p90_center_px": 4.527692569068709,
+          "p95_center_px": 5.220153254455275,
+          "iou50_up": 1,
+          "iou50_down": 42
+        },
+        "proxy:DJI_0341": {
+          "pairs": 2723,
+          "mean_iou": 0.5549595374855728,
+          "iou50": 0.5251560778553066,
+          "median_center_px": 4.6097722286464435,
+          "p90_center_px": 7.516648189186454,
+          "p95_center_px": 9.548552808066285,
+          "iou50_up": 8,
+          "iou50_down": 54
+        }
+      }
+    },
+    "affine": {
+      "pooled": {
+        "pairs": 54016,
+        "mean_iou": 0.5123657367843482,
+        "iou50": 0.539895586492891,
+        "median_center_px": 2.348471563388961,
+        "p90_center_px": 6.49426725520307,
+        "p95_center_px": 8.224861106947452,
+        "iou50_up": 3145,
+        "iou50_down": 7830
+      },
+      "sequences": 11,
+      "groups": 10,
+      "macro_group_mean_iou": 0.481442839740292,
+      "size": {
+        "lt8": {
+          "pairs": 22722,
+          "mean_iou": 0.44815657930668745,
+          "iou50": 0.42461050963823604,
+          "median_center_px": 1.7243769298466116,
+          "p90_center_px": 3.9669319337021642,
+          "p95_center_px": 5.0441320487973895,
+          "iou50_up": 1657,
+          "iou50_down": 5753
+        },
+        "8_to_lt16": {
+          "pairs": 19760,
+          "mean_iou": 0.5017641979887699,
+          "iou50": 0.5325404858299595,
+          "median_center_px": 2.7726856170615806,
+          "p90_center_px": 6.284540281824441,
+          "p95_center_px": 7.896093047803362,
+          "iou50_up": 995,
+          "iou50_down": 1842
+        },
+        "16_to_lt32": {
+          "pairs": 10343,
+          "mean_iou": 0.6467085208622787,
+          "iou50": 0.758483998839795,
+          "median_center_px": 3.9041009162512217,
+          "p90_center_px": 8.907943322348183,
+          "p95_center_px": 9.830951835176956,
+          "iou50_up": 493,
+          "iou50_down": 231
+        },
+        "ge32": {
+          "pairs": 1191,
+          "mean_iou": 0.7465718384552104,
+          "iou50": 0.963056255247691,
+          "median_center_px": 5.402213696483582,
+          "p90_center_px": 10.507389760124273,
+          "p95_center_px": 10.95118954733223,
+          "iou50_up": 0,
+          "iou50_down": 4
+        }
+      },
+      "by_sequence": {
+        "DJI_0067_2": {
+          "pairs": 40309,
+          "mean_iou": 0.4789579091607385,
+          "iou50": 0.4992929618695577,
+          "median_center_px": 2.3071779708134486,
+          "p90_center_px": 5.839242047259188,
+          "p95_center_px": 7.511883708706797,
+          "iou50_up": 2474,
+          "iou50_down": 7403
+        },
+        "DJI_0113_3": {
+          "pairs": 330,
+          "mean_iou": 0.5378170329971197,
+          "iou50": 0.7121212121212122,
+          "median_center_px": 1.710034204171825,
+          "p90_center_px": 2.680673284686794,
+          "p95_center_px": 2.848055402608071,
+          "iou50_up": 8,
+          "iou50_down": 15
+        },
+        "DJI_0127_1": {
+          "pairs": 500,
+          "mean_iou": 0.2262365503970835,
+          "iou50": 0.0,
+          "median_center_px": 4.033652464887705,
+          "p90_center_px": 5.170920116007799,
+          "p95_center_px": 5.541252888511369,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0145_1": {
+          "pairs": 193,
+          "mean_iou": 0.6948426575121596,
+          "iou50": 1.0,
+          "median_center_px": 0.8412539182576072,
+          "p90_center_px": 1.3938034422635532,
+          "p95_center_px": 1.6438123623328715,
+          "iou50_up": 30,
+          "iou50_down": 0
+        },
+        "DJI_0157_2": {
+          "pairs": 427,
+          "mean_iou": 0.30185827051281344,
+          "iou50": 0.2388758782201405,
+          "median_center_px": 4.673300977268519,
+          "p90_center_px": 7.133182766507354,
+          "p95_center_px": 8.010856172979262,
+          "iou50_up": 25,
+          "iou50_down": 43
+        },
+        "DJI_0163_1": {
+          "pairs": 466,
+          "mean_iou": 0.5604798131942881,
+          "iou50": 0.6931330472103004,
+          "median_center_px": 1.7137282317459483,
+          "p90_center_px": 3.116227608873739,
+          "p95_center_px": 4.011785188183616,
+          "iou50_up": 45,
+          "iou50_down": 33
+        },
+        "DJI_0179_2": {
+          "pairs": 8247,
+          "mean_iou": 0.6864419700109882,
+          "iou50": 0.7762822844670789,
+          "median_center_px": 1.141117748757336,
+          "p90_center_px": 8.877185872406,
+          "p95_center_px": 10.120916606038106,
+          "iou50_up": 423,
+          "iou50_down": 252
+        },
+        "DJI_0217_2": {
+          "pairs": 668,
+          "mean_iou": 0.4381573876809121,
+          "iou50": 0.33083832335329344,
+          "median_center_px": 1.6784231893774322,
+          "p90_center_px": 4.470748798843458,
+          "p95_center_px": 7.001082903941059,
+          "iou50_up": 46,
+          "iou50_down": 19
+        },
+        "DJI_0285_3": {
+          "pairs": 153,
+          "mean_iou": 0.3196122217428889,
+          "iou50": 0.058823529411764705,
+          "median_center_px": 3.5311553588445914,
+          "p90_center_px": 4.709794374918129,
+          "p95_center_px": 5.473450657028915,
+          "iou50_up": 2,
+          "iou50_down": 49
+        },
+        "DJI_0341_2": {
+          "pairs": 1781,
+          "mean_iou": 0.6257417697074282,
+          "iou50": 0.6939921392476137,
+          "median_center_px": 4.547529877642974,
+          "p90_center_px": 9.910071482761525,
+          "p95_center_px": 10.782189859616803,
+          "iou50_up": 90,
+          "iou50_down": 12
+        },
+        "DJI_0341_5": {
+          "pairs": 942,
+          "mean_iou": 0.4646824319651129,
+          "iou50": 0.3354564755838641,
+          "median_center_px": 4.2306900196259605,
+          "p90_center_px": 5.914558810613057,
+          "p95_center_px": 6.0925554036202705,
+          "iou50_up": 2,
+          "iou50_down": 4
+        }
+      },
+      "by_proxy_group": {
+        "proxy:DJI_0067": {
+          "pairs": 40309,
+          "mean_iou": 0.4789579091607385,
+          "iou50": 0.4992929618695577,
+          "median_center_px": 2.3071779708134486,
+          "p90_center_px": 5.839242047259188,
+          "p95_center_px": 7.511883708706797,
+          "iou50_up": 2474,
+          "iou50_down": 7403
+        },
+        "proxy:DJI_0113": {
+          "pairs": 330,
+          "mean_iou": 0.5378170329971197,
+          "iou50": 0.7121212121212122,
+          "median_center_px": 1.710034204171825,
+          "p90_center_px": 2.680673284686794,
+          "p95_center_px": 2.848055402608071,
+          "iou50_up": 8,
+          "iou50_down": 15
+        },
+        "proxy:DJI_0127": {
+          "pairs": 500,
+          "mean_iou": 0.2262365503970835,
+          "iou50": 0.0,
+          "median_center_px": 4.033652464887705,
+          "p90_center_px": 5.170920116007799,
+          "p95_center_px": 5.541252888511369,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0145": {
+          "pairs": 193,
+          "mean_iou": 0.6948426575121596,
+          "iou50": 1.0,
+          "median_center_px": 0.8412539182576072,
+          "p90_center_px": 1.3938034422635532,
+          "p95_center_px": 1.6438123623328715,
+          "iou50_up": 30,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0157": {
+          "pairs": 427,
+          "mean_iou": 0.30185827051281344,
+          "iou50": 0.2388758782201405,
+          "median_center_px": 4.673300977268519,
+          "p90_center_px": 7.133182766507354,
+          "p95_center_px": 8.010856172979262,
+          "iou50_up": 25,
+          "iou50_down": 43
+        },
+        "proxy:DJI_0163": {
+          "pairs": 466,
+          "mean_iou": 0.5604798131942881,
+          "iou50": 0.6931330472103004,
+          "median_center_px": 1.7137282317459483,
+          "p90_center_px": 3.116227608873739,
+          "p95_center_px": 4.011785188183616,
+          "iou50_up": 45,
+          "iou50_down": 33
+        },
+        "proxy:DJI_0179": {
+          "pairs": 8247,
+          "mean_iou": 0.6864419700109882,
+          "iou50": 0.7762822844670789,
+          "median_center_px": 1.141117748757336,
+          "p90_center_px": 8.877185872406,
+          "p95_center_px": 10.120916606038106,
+          "iou50_up": 423,
+          "iou50_down": 252
+        },
+        "proxy:DJI_0217": {
+          "pairs": 668,
+          "mean_iou": 0.4381573876809121,
+          "iou50": 0.33083832335329344,
+          "median_center_px": 1.6784231893774322,
+          "p90_center_px": 4.470748798843458,
+          "p95_center_px": 7.001082903941059,
+          "iou50_up": 46,
+          "iou50_down": 19
+        },
+        "proxy:DJI_0285": {
+          "pairs": 153,
+          "mean_iou": 0.3196122217428889,
+          "iou50": 0.058823529411764705,
+          "median_center_px": 3.5311553588445914,
+          "p90_center_px": 4.709794374918129,
+          "p95_center_px": 5.473450657028915,
+          "iou50_up": 2,
+          "iou50_down": 49
+        },
+        "proxy:DJI_0341": {
+          "pairs": 2723,
+          "mean_iou": 0.5700245841939281,
+          "iou50": 0.5699596033786265,
+          "median_center_px": 4.384406639458901,
+          "p90_center_px": 8.205746971066185,
+          "p95_center_px": 10.256951401095947,
+          "iou50_up": 92,
+          "iou50_down": 16
+        }
+      }
+    }
+  },
+  "holdout": {
+    "identity": {
+      "pooled": {
+        "pairs": 51101,
+        "mean_iou": 0.4464948849801779,
+        "iou50": 0.42547112580967106,
+        "median_center_px": 3.1622776601683795,
+        "p90_center_px": 7.905694150420948,
+        "p95_center_px": 9.513148795220223,
+        "iou50_up": 0,
+        "iou50_down": 0
+      },
+      "sequences": 12,
+      "groups": 10,
+      "macro_group_mean_iou": 0.44703423771288964,
+      "size": {
+        "lt8": {
+          "pairs": 15518,
+          "mean_iou": 0.3407594995089074,
+          "iou50": 0.2511277226446707,
+          "median_center_px": 2.692582403567252,
+          "p90_center_px": 6.713786359810635,
+          "p95_center_px": 8.246211251235321,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "8_to_lt16": {
+          "pairs": 26573,
+          "mean_iou": 0.45862764812171114,
+          "iou50": 0.4548978286230384,
+          "median_center_px": 3.605551275463989,
+          "p90_center_px": 8.06225774829855,
+          "p95_center_px": 9.486832980505138,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "16_to_lt32": {
+          "pairs": 8791,
+          "mean_iou": 0.5899900138874006,
+          "iou50": 0.6307587305198499,
+          "median_center_px": 3.3541019662496847,
+          "p90_center_px": 8.94427190999916,
+          "p95_center_px": 10.700467279516348,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "ge32": {
+          "pairs": 219,
+          "mean_iou": 0.7064588966688558,
+          "iou50": 0.9680365296803652,
+          "median_center_px": 5.220153254455275,
+          "p90_center_px": 8.94427190999916,
+          "p95_center_px": 9.966186480327075,
+          "iou50_up": 0,
+          "iou50_down": 0
+        }
+      },
+      "by_sequence": {
+        "DJI_0057_1": {
+          "pairs": 515,
+          "mean_iou": 0.33003317027609996,
+          "iou50": 0.24660194174757283,
+          "median_center_px": 3.605551275463989,
+          "p90_center_px": 7.3824115301167,
+          "p95_center_px": 8.514693182963201,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0071_2": {
+          "pairs": 14512,
+          "mean_iou": 0.5814190830017933,
+          "iou50": 0.6703417861080485,
+          "median_center_px": 2.9154759474226504,
+          "p90_center_px": 6.082762530298219,
+          "p95_center_px": 7.516648189186454,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0083_2": {
+          "pairs": 14064,
+          "mean_iou": 0.27754725731572705,
+          "iou50": 0.1397184300341297,
+          "median_center_px": 4.272001872658765,
+          "p90_center_px": 8.077747210701755,
+          "p95_center_px": 9.604686356149273,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0089_2": {
+          "pairs": 2952,
+          "mean_iou": 0.25915589132563593,
+          "iou50": 0.11077235772357724,
+          "median_center_px": 7.0710678118654755,
+          "p90_center_px": 10.44030650891055,
+          "p95_center_px": 11.256087767622471,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0183_2": {
+          "pairs": 6154,
+          "mean_iou": 0.5788803200093775,
+          "iou50": 0.6210594735131622,
+          "median_center_px": 2.8284271247461903,
+          "p90_center_px": 9.055385138137417,
+          "p95_center_px": 12.557345941794829,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0243_2": {
+          "pairs": 588,
+          "mean_iou": 0.65512344637763,
+          "iou50": 0.564625850340136,
+          "median_center_px": 0.0,
+          "p90_center_px": 10.594810050208546,
+          "p95_center_px": 11.236102527122116,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0273_1": {
+          "pairs": 3405,
+          "mean_iou": 0.4312945853766332,
+          "iou50": 0.33303964757709253,
+          "median_center_px": 2.5495097567963922,
+          "p90_center_px": 4.527692569068709,
+          "p95_center_px": 6.074514621598022,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0273_3": {
+          "pairs": 832,
+          "mean_iou": 0.6525030626825774,
+          "iou50": 0.9194711538461539,
+          "median_center_px": 1.8027756377319946,
+          "p90_center_px": 2.692582403567252,
+          "p95_center_px": 3.095784642907773,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0279_2": {
+          "pairs": 2394,
+          "mean_iou": 0.5406527607651311,
+          "iou50": 0.6198830409356725,
+          "median_center_px": 3.0,
+          "p90_center_px": 7.479910312097794,
+          "p95_center_px": 8.781244149741132,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0279_4": {
+          "pairs": 1461,
+          "mean_iou": 0.5251362307313969,
+          "iou50": 0.5687885010266941,
+          "median_center_px": 2.0615528128088303,
+          "p90_center_px": 8.381527307120106,
+          "p95_center_px": 9.219544457292887,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0291_2": {
+          "pairs": 1251,
+          "mean_iou": 0.4618350267142836,
+          "iou50": 0.4644284572342126,
+          "median_center_px": 2.1213203435596424,
+          "p90_center_px": 8.902246907382429,
+          "p95_center_px": 9.7082439194738,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "DJI_0295_3": {
+          "pairs": 2973,
+          "mean_iou": 0.3168437390242968,
+          "iou50": 0.21728893373696603,
+          "median_center_px": 2.0615528128088303,
+          "p90_center_px": 4.218733674818981,
+          "p95_center_px": 6.4031242374328485,
+          "iou50_up": 0,
+          "iou50_down": 0
+        }
+      },
+      "by_proxy_group": {
+        "proxy:DJI_0057": {
+          "pairs": 515,
+          "mean_iou": 0.33003317027609996,
+          "iou50": 0.24660194174757283,
+          "median_center_px": 3.605551275463989,
+          "p90_center_px": 7.3824115301167,
+          "p95_center_px": 8.514693182963201,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0071": {
+          "pairs": 14512,
+          "mean_iou": 0.5814190830017933,
+          "iou50": 0.6703417861080485,
+          "median_center_px": 2.9154759474226504,
+          "p90_center_px": 6.082762530298219,
+          "p95_center_px": 7.516648189186454,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0083": {
+          "pairs": 14064,
+          "mean_iou": 0.27754725731572705,
+          "iou50": 0.1397184300341297,
+          "median_center_px": 4.272001872658765,
+          "p90_center_px": 8.077747210701755,
+          "p95_center_px": 9.604686356149273,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0089": {
+          "pairs": 2952,
+          "mean_iou": 0.25915589132563593,
+          "iou50": 0.11077235772357724,
+          "median_center_px": 7.0710678118654755,
+          "p90_center_px": 10.44030650891055,
+          "p95_center_px": 11.256087767622471,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0183": {
+          "pairs": 6154,
+          "mean_iou": 0.5788803200093775,
+          "iou50": 0.6210594735131622,
+          "median_center_px": 2.8284271247461903,
+          "p90_center_px": 9.055385138137417,
+          "p95_center_px": 12.557345941794829,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0243": {
+          "pairs": 588,
+          "mean_iou": 0.65512344637763,
+          "iou50": 0.564625850340136,
+          "median_center_px": 0.0,
+          "p90_center_px": 10.594810050208546,
+          "p95_center_px": 11.236102527122116,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0273": {
+          "pairs": 4237,
+          "mean_iou": 0.47473226607489744,
+          "iou50": 0.44819447722445127,
+          "median_center_px": 2.5,
+          "p90_center_px": 4.123105625617661,
+          "p95_center_px": 5.162282707285843,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0279": {
+          "pairs": 3855,
+          "mean_iou": 0.5347721770091556,
+          "iou50": 0.6005188067444877,
+          "median_center_px": 2.692582403567252,
+          "p90_center_px": 8.06225774829855,
+          "p95_center_px": 9.12414379544733,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0291": {
+          "pairs": 1251,
+          "mean_iou": 0.4618350267142836,
+          "iou50": 0.4644284572342126,
+          "median_center_px": 2.1213203435596424,
+          "p90_center_px": 8.902246907382429,
+          "p95_center_px": 9.7082439194738,
+          "iou50_up": 0,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0295": {
+          "pairs": 2973,
+          "mean_iou": 0.3168437390242968,
+          "iou50": 0.21728893373696603,
+          "median_center_px": 2.0615528128088303,
+          "p90_center_px": 4.218733674818981,
+          "p95_center_px": 6.4031242374328485,
+          "iou50_up": 0,
+          "iou50_down": 0
+        }
+      }
+    },
+    "translation": {
+      "pooled": {
+        "pairs": 51101,
+        "mean_iou": 0.42980453402899466,
+        "iou50": 0.40997240758497877,
+        "median_center_px": 3.5355339059327378,
+        "p90_center_px": 7.5,
+        "p95_center_px": 9.0,
+        "iou50_up": 2799,
+        "iou50_down": 3591
+      },
+      "sequences": 12,
+      "groups": 10,
+      "macro_group_mean_iou": 0.4429166942433344,
+      "size": {
+        "lt8": {
+          "pairs": 15518,
+          "mean_iou": 0.3277240100904952,
+          "iou50": 0.2722000257765176,
+          "median_center_px": 3.0413812651491097,
+          "p90_center_px": 6.576473218982953,
+          "p95_center_px": 8.0156097709407,
+          "iou50_up": 1453,
+          "iou50_down": 1126
+        },
+        "8_to_lt16": {
+          "pairs": 26573,
+          "mean_iou": 0.4317650436271629,
+          "iou50": 0.3996914160990479,
+          "median_center_px": 3.905124837953327,
+          "p90_center_px": 7.566372975210778,
+          "p95_center_px": 8.902246907382429,
+          "iou50_up": 900,
+          "iou50_down": 2367
+        },
+        "16_to_lt32": {
+          "pairs": 8791,
+          "mean_iou": 0.597805557348219,
+          "iou50": 0.6711409395973155,
+          "median_center_px": 3.1622776601683795,
+          "p90_center_px": 8.5,
+          "p95_center_px": 10.062305898749054,
+          "iou50_up": 446,
+          "iou50_down": 91
+        },
+        "ge32": {
+          "pairs": 219,
+          "mean_iou": 0.6813659629157953,
+          "iou50": 0.9360730593607306,
+          "median_center_px": 5.408326913195984,
+          "p90_center_px": 9.402113917633695,
+          "p95_center_px": 10.328177459721168,
+          "iou50_up": 0,
+          "iou50_down": 7
+        }
+      },
+      "by_sequence": {
+        "DJI_0057_1": {
+          "pairs": 515,
+          "mean_iou": 0.34903188883237946,
+          "iou50": 0.23883495145631067,
+          "median_center_px": 3.1622776601683795,
+          "p90_center_px": 7.231630146223584,
+          "p95_center_px": 8.610672348504231,
+          "iou50_up": 28,
+          "iou50_down": 32
+        },
+        "DJI_0071_2": {
+          "pairs": 14512,
+          "mean_iou": 0.5488187590609985,
+          "iou50": 0.6092888643880926,
+          "median_center_px": 3.1622776601683795,
+          "p90_center_px": 6.0,
+          "p95_center_px": 7.0178344238090995,
+          "iou50_up": 702,
+          "iou50_down": 1588
+        },
+        "DJI_0083_2": {
+          "pairs": 14064,
+          "mean_iou": 0.267298482962759,
+          "iou50": 0.14128270762229805,
+          "median_center_px": 4.6097722286464435,
+          "p90_center_px": 7.810249675906654,
+          "p95_center_px": 9.17877987534291,
+          "iou50_up": 493,
+          "iou50_down": 471
+        },
+        "DJI_0089_2": {
+          "pairs": 2952,
+          "mean_iou": 0.26878348199150104,
+          "iou50": 0.10196476964769648,
+          "median_center_px": 6.18465843842649,
+          "p90_center_px": 9.511833915698203,
+          "p95_center_px": 10.44030650891055,
+          "iou50_up": 64,
+          "iou50_down": 90
+        },
+        "DJI_0183_2": {
+          "pairs": 6154,
+          "mean_iou": 0.5200086374452825,
+          "iou50": 0.5935976600584986,
+          "median_center_px": 2.692582403567252,
+          "p90_center_px": 8.902246907382429,
+          "p95_center_px": 11.853269591129697,
+          "iou50_up": 244,
+          "iou50_down": 413
+        },
+        "DJI_0243_2": {
+          "pairs": 588,
+          "mean_iou": 0.5730089537409928,
+          "iou50": 0.6190476190476191,
+          "median_center_px": 1.0,
+          "p90_center_px": 9.848857801796104,
+          "p95_center_px": 10.307764064044152,
+          "iou50_up": 32,
+          "iou50_down": 0
+        },
+        "DJI_0273_1": {
+          "pairs": 3405,
+          "mean_iou": 0.3450286663960159,
+          "iou50": 0.14919236417033774,
+          "median_center_px": 3.5355339059327378,
+          "p90_center_px": 5.220153254455275,
+          "p95_center_px": 6.020797289396148,
+          "iou50_up": 22,
+          "iou50_down": 648
+        },
+        "DJI_0273_3": {
+          "pairs": 832,
+          "mean_iou": 0.5839707759901921,
+          "iou50": 0.7307692307692307,
+          "median_center_px": 2.23606797749979,
+          "p90_center_px": 3.605551275463989,
+          "p95_center_px": 4.014007993367171,
+          "iou50_up": 4,
+          "iou50_down": 161
+        },
+        "DJI_0279_2": {
+          "pairs": 2394,
+          "mean_iou": 0.5216066677214597,
+          "iou50": 0.5939849624060151,
+          "median_center_px": 3.2015621187164243,
+          "p90_center_px": 7.280109889280518,
+          "p95_center_px": 8.74642784226795,
+          "iou50_up": 81,
+          "iou50_down": 143
+        },
+        "DJI_0279_4": {
+          "pairs": 1461,
+          "mean_iou": 0.49498325215116723,
+          "iou50": 0.5592060232717317,
+          "median_center_px": 2.5,
+          "p90_center_px": 8.139410298049853,
+          "p95_center_px": 9.055385138137417,
+          "iou50_up": 1,
+          "iou50_down": 15
+        },
+        "DJI_0291_2": {
+          "pairs": 1251,
+          "mean_iou": 0.5066411342060998,
+          "iou50": 0.5699440447641887,
+          "median_center_px": 2.0,
+          "p90_center_px": 8.32165848854662,
+          "p95_center_px": 9.17877987534291,
+          "iou50_up": 152,
+          "iou50_down": 20
+        },
+        "DJI_0295_3": {
+          "pairs": 2973,
+          "mean_iou": 0.4921102821380782,
+          "iou50": 0.5422132526067945,
+          "median_center_px": 1.4142135623730951,
+          "p90_center_px": 3.605551275463989,
+          "p95_center_px": 6.041522986797286,
+          "iou50_up": 976,
+          "iou50_down": 10
+        }
+      },
+      "by_proxy_group": {
+        "proxy:DJI_0057": {
+          "pairs": 515,
+          "mean_iou": 0.34903188883237946,
+          "iou50": 0.23883495145631067,
+          "median_center_px": 3.1622776601683795,
+          "p90_center_px": 7.231630146223584,
+          "p95_center_px": 8.610672348504231,
+          "iou50_up": 28,
+          "iou50_down": 32
+        },
+        "proxy:DJI_0071": {
+          "pairs": 14512,
+          "mean_iou": 0.5488187590609985,
+          "iou50": 0.6092888643880926,
+          "median_center_px": 3.1622776601683795,
+          "p90_center_px": 6.0,
+          "p95_center_px": 7.0178344238090995,
+          "iou50_up": 702,
+          "iou50_down": 1588
+        },
+        "proxy:DJI_0083": {
+          "pairs": 14064,
+          "mean_iou": 0.267298482962759,
+          "iou50": 0.14128270762229805,
+          "median_center_px": 4.6097722286464435,
+          "p90_center_px": 7.810249675906654,
+          "p95_center_px": 9.17877987534291,
+          "iou50_up": 493,
+          "iou50_down": 471
+        },
+        "proxy:DJI_0089": {
+          "pairs": 2952,
+          "mean_iou": 0.26878348199150104,
+          "iou50": 0.10196476964769648,
+          "median_center_px": 6.18465843842649,
+          "p90_center_px": 9.511833915698203,
+          "p95_center_px": 10.44030650891055,
+          "iou50_up": 64,
+          "iou50_down": 90
+        },
+        "proxy:DJI_0183": {
+          "pairs": 6154,
+          "mean_iou": 0.5200086374452825,
+          "iou50": 0.5935976600584986,
+          "median_center_px": 2.692582403567252,
+          "p90_center_px": 8.902246907382429,
+          "p95_center_px": 11.853269591129697,
+          "iou50_up": 244,
+          "iou50_down": 413
+        },
+        "proxy:DJI_0243": {
+          "pairs": 588,
+          "mean_iou": 0.5730089537409928,
+          "iou50": 0.6190476190476191,
+          "median_center_px": 1.0,
+          "p90_center_px": 9.848857801796104,
+          "p95_center_px": 10.307764064044152,
+          "iou50_up": 32,
+          "iou50_down": 0
+        },
+        "proxy:DJI_0273": {
+          "pairs": 4237,
+          "mean_iou": 0.3919486180557645,
+          "iou50": 0.26339391078593344,
+          "median_center_px": 3.2015621187164243,
+          "p90_center_px": 5.024937810560445,
+          "p95_center_px": 5.70087712549569,
+          "iou50_up": 26,
+          "iou50_down": 809
+        },
+        "proxy:DJI_0279": {
+          "pairs": 3855,
+          "mean_iou": 0.5115167039994889,
+          "iou50": 0.580804150453956,
+          "median_center_px": 3.1622776601683795,
+          "p90_center_px": 7.826237921249264,
+          "p95_center_px": 9.013878188659973,
+          "iou50_up": 82,
+          "iou50_down": 158
+        },
+        "proxy:DJI_0291": {
+          "pairs": 1251,
+          "mean_iou": 0.5066411342060998,
+          "iou50": 0.5699440447641887,
+          "median_center_px": 2.0,
+          "p90_center_px": 8.32165848854662,
+          "p95_center_px": 9.17877987534291,
+          "iou50_up": 152,
+          "iou50_down": 20
+        },
+        "proxy:DJI_0295": {
+          "pairs": 2973,
+          "mean_iou": 0.4921102821380782,
+          "iou50": 0.5422132526067945,
+          "median_center_px": 1.4142135623730951,
+          "p90_center_px": 3.605551275463989,
+          "p95_center_px": 6.041522986797286,
+          "iou50_up": 976,
+          "iou50_down": 10
+        }
+      }
+    }
+  }
+}

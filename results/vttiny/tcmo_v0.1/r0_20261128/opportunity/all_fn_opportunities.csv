@@ -1,0 +1,2 @@
+scope,all_m0_fn,F_any,F_regular,F_S0,V_mapped,T_mapped,V_only,T_only,both,any_aux,neither,aux_when_F_absent,IR_same_id_native,IR_native_no_RGB_mapped,IR_native_no_same_row_mapped,IR_mapped_without_paired_gt,IR_label_without_RGB_gt,IR_detected_without_RGB_gt
+all_30,116724,14537,11086,3664,28705,6760,25336,3391,3369,32096,84628,20888,25861,21800,22956,1030,34527,15521

@@ -1,0 +1,95 @@
+{
+  "schema": "tcmo_mapping_v1",
+  "status": "COARSE_R0_ONLY",
+  "source": "T",
+  "target": "V",
+  "direction": "IR_TO_RGB",
+  "model": "identity",
+  "matrix": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "frame_wh": [
+    640,
+    512
+  ],
+  "native_shapes": {
+    "T": [
+      512,
+      640
+    ],
+    "V": [
+      512,
+      640
+    ]
+  },
+  "coordinate_convention": "zero-origin native pixel xy; apply homogeneous 3x3 to each corner and the center; no rescaling, letterbox, or extra crop",
+  "valid_input_domain": {
+    "x": [
+      0,
+      640
+    ],
+    "y": [
+      0,
+      512
+    ],
+    "clipping": "clip mapped envelope to RGB frame; report clipped visible fraction"
+  },
+  "coarse_pre_registered": true,
+  "coarse_registration_evidence": {
+    "paper": "https://arxiv.org/html/2412.10861#S5.SS1",
+    "dataset_release": "https://github.com/xuqingyu26/HGTMT",
+    "description": "Authors applied per-video homographies before releasing paired video frames and documented residual disparity."
+  },
+  "validity": {
+    "status": "COARSE_R0_ONLY",
+    "individual_box_alignment_certified": false,
+    "official_residual_matrix_available": false,
+    "allowed_use": "offline R0 mapping opportunity diagnostic",
+    "online_state_update_authorized": false,
+    "split_status": "EXPLORATORY_PROXY_GROUPING",
+    "development_gt_used_for_selection": false
+  },
+  "validation": {
+    "train_audit_sha256": "3b3b9c7482d3c17c52903e43e08a2106cd1223d1002258312c628d376639b6c2",
+    "split_sha256": "43329496f50105b87a9175d312f70b65b1dd3e050307697b20a0656709398c04",
+    "holdout_eligible_pairs": 51101,
+    "holdout_identity_iou50": 0.42547112580967106,
+    "holdout_identity_median_center_px": 3.1622776601683795,
+    "holdout_identity_p90_center_px": 7.905694150420948,
+    "prototype_selected_on_calibration": "translation",
+    "prototype_matrix": [
+      [
+        1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "prototype_holdout_iou50": 0.40997240758497877,
+    "prototype_holdout_iou50_up": 2799,
+    "prototype_holdout_iou50_down": 3591
+  }
+}

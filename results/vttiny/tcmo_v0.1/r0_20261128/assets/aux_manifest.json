@@ -1,0 +1,59 @@
+{
+  "schema": "tcmo_r0_aux_receipts_v1",
+  "modalities": {
+    "V": {
+      "manifest": "aux_V_manifest.json",
+      "sha256": "0afe61a936416c3a738dae7a8d62bd67efb58f5553d876706f3cc593c59ec820",
+      "counts_by_scope": {
+        "fit": {
+          "sequences": 51,
+          "frames": 18999,
+          "detections": 323587
+        },
+        "calibration": {
+          "sequences": 11,
+          "frames": 4366,
+          "detections": 60288
+        },
+        "holdout": {
+          "sequences": 12,
+          "frames": 5566,
+          "detections": 61491
+        },
+        "test": {
+          "sequences": 30,
+          "frames": 12590,
+          "detections": 160402
+        }
+      },
+      "decoded_channels": 3
+    },
+    "T": {
+      "manifest": "aux_T_manifest.json",
+      "sha256": "3fe5c7d0742e5eb2d9b3ecd84937e909617c6cf2a3f2a91103e37dcabb2de21f",
+      "counts_by_scope": {
+        "fit": {
+          "sequences": 51,
+          "frames": 18999,
+          "detections": 326338
+        },
+        "calibration": {
+          "sequences": 11,
+          "frames": 4366,
+          "detections": 68064
+        },
+        "holdout": {
+          "sequences": 12,
+          "frames": 5566,
+          "detections": 61507
+        },
+        "test": {
+          "sequences": 30,
+          "frames": 12590,
+          "detections": 124156
+        }
+      },
+      "decoded_channels": 1
+    }
+  }
+}
