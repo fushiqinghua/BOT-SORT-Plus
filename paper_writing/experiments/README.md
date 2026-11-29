@@ -2,6 +2,10 @@
 
 证据版本 fb3f6967d010633af95fd3bf6ac14b86bc30e0fb，写作分支继承 c739cc84a37d9073219d6bebd0e2f8b0afb023d2。[此前已复核数值底稿](../../docs/botsort_plus/thesis_writing/EVIDENCE_TABLES.md) 集中保留完整 T1–T5、F5–F8 数值、归因及说明；本目录额外提供原表阅读副本及下列索引，来源 [manifest.json](manifest.json)。所有全量跟踪质量表使用相同 VT-Tiny-MOT 30 段、12590 输入帧、179772 有效 RGB GT 实例、CLEAR 计11995帧，全类别 pooled TrackEval COMBINED_SEQ。固定 YOLO11-M RGB-T 检测导出、按方法声明的 ReID/GMC。官方 test 已反复参与开发，不是独立盲测或 SOTA 结果。
 
+## 已归档的03详细实验分析
+
+[03_experiments_analysis.md](../materials/03_experiments_analysis.md) 是当前实验写作的完整入口，2026-11-29按用户确认归档。R6-Extended已核验10份发布文件SHA256，372条指标、2,976项全精度核对、360份轨迹，新增推理0次。新九组主表替代旧R6八组范围作为后续横向比较依据，阈值组单独保留。新增派生数据：[Final−N逐序列全精度](analysis/final_vs_native_per_sequence.csv) · [方向](analysis/final_vs_native_directions.csv) · [九组排名](analysis/final_sequence_rank_summary.csv) · [来源及Git blob](analysis/manifest.json) · [26张实验SVG](../figures/experiments_analysis/)。仅派生已有结果，不是重新试验；W相对BG_R的R5-D留一不等同Final相对N。04正式图表与真实图卡待整理。
+
 ## T1 三因子全组合（R 关）
 | 组 | B | G | W | HOTA | DetA | AssA | IDF1 | MOTA | FP | FN | IDSW |
 |---|:---:|:---:|:---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -34,7 +38,7 @@
 | B | [B 源码及消融](../modules/B/README.md) | B_ref、early_moderate、其他历史变体及 D1/D3问题定位 |
 | T2 | [R5-B 原始表](../../results/vttiny/thesis-finalization/r5/b-threshold/report/REPORT.md) | 不删两个降阈值强对照；W0非最高HOTA |
 | R5-D | [敏感性](grouped_sensitivity.csv) · [报告](../../results/vttiny/thesis-finalization/r5/d-sensitivity/report/REPORT.md) | 留一不是独立测试；母视频映射未核验 |
-| T4 | [横向对比](t4_comparison.csv) · [R6 报告](../../results/vttiny/thesis-finalization/r6/report/REPORT.md) | 同检测、实际方法参数/是否 ReID/GMC；ByteTrack、OC-SORT、BoT-SORT no ReID、native、BG_R三阈值、Final |
+| T4 | [R6-Extended九组主表](../../results/vttiny/thesis-finalization/r6-extended/report/t4_extended_main9.csv) · [统一12组报告](../../results/vttiny/thesis-finalization/r6-extended/report/REPORT.md)；[历史R6八组](t4_comparison.csv) | 当前主表八基线+Final、三档低阈值另列；四种历史外观方法已统一重评，原R6范围和原表保持不变 |
 | F8 | [分层数值](f8_difficulty_strata.csv) | 四种难度维度分别按统一 CLEAR 口径，非分层HOTA |
 | F9 | [案例事件](case_events.csv) · [图卡索引](case_index.csv) · [R7](../../results/vttiny/thesis-finalization/r7/README.md) | 三段四窗口31对图，真实图卡仅本地，公开时间线 |
 | T5 | [运行效率](t5_runtime.csv) · [方法差值](t5_method_deltas.csv) · [R8报告](../../results/vttiny/thesis-finalization/r8/report/REPORT.md) | 5方法×2阶段×3次固定片段；在线15.064 FPS、缓存93.998 FPS；在线历史MOT等价性未验证，NX未实测 |

@@ -1,0 +1,343 @@
+{
+  "schema": "experiments_analysis_materials_v1",
+  "status": "ARCHIVED_WRITING_MATERIALS",
+  "source_commit": "071da512186ef42ac9db990c9c74b95c4e820c3e",
+  "original_evidence_commit": "fb3f6967d010633af95fd3bf6ac14b86bc30e0fb",
+  "scope": "official_test_development_not_held_out",
+  "source_blobs": {
+    "results/vttiny/yolo11m_rgb_rgbt/comparison.json": "c55c4744da8ecf36334ae3f4efa007a3448f9249",
+    "results/vttiny/botsort_error_analysis/BoT-SORT基线错因分析.md": "34f6fbcc8775d47873ee2026010e353c6990fc9d",
+    "paper_writing/experiments/factorial.csv": "64e1f26cb2aadf133d5b2e26d57dc3d01aeaf58a",
+    "paper_writing/experiments/conditional_effects.csv": "32c790d66babfc145beac5c21e9b446822ba1e47",
+    "paper_writing/experiments/interactions.csv": "15c23a13b3b5d5fe5d56ee090431b14acf2498d4",
+    "paper_writing/experiments/f8_difficulty_strata.csv": "36b14034809f6d851389ab478c421244f0d63d8b",
+    "results/vttiny/thesis-finalization/r6-extended/metrics/summary.json": "34b81f11dc2d3a259fd4bc40491854992b586919",
+    "results/vttiny/thesis-finalization/r6-extended/report/REPORT.md": "bfaada0bc0848edf51279d503cfdc0d99d779e80",
+    "results/vttiny/thesis-finalization/r6-extended/complete.json": "6a65de65b52b958c31bb5c689ff933d108a8d7f0",
+    "results/vttiny/thesis-finalization/r6-extended/metric_audit.json": "80d46d79dfc82ae3041624fef70bcd99a89b4c40",
+    "results/vttiny/thesis-finalization/r6-extended/preflight.json": "fbafe4b8e4c08525d16d920579e928b87b725fbe",
+    "results/vttiny/thesis-finalization/r6-extended/protocol.json": "b8954f4e4f89f588b790cb8751a26d9ea4f882c2",
+    "results/vttiny/thesis-finalization/r6-extended/report/t4_extended_main9.csv": "8378ad9d1ab505908b82dba1f23b9c2f8a459cf1",
+    "results/vttiny/thesis-finalization/r6-extended/report/t4_extended_all12.csv": "aafbb4430ea5a0923a0697be40b1e54357ff6b8a",
+    "results/vttiny/thesis-finalization/r6-extended/report/final_pairwise.csv": "7d63d61fcbbd0d5ebf82624a137817c22b53bae7",
+    "results/vttiny/thesis-finalization/r6-extended/report/threshold_controls4.csv": "8d4daf3733bf0bdb218b36a68c547b59d89677f8",
+    "paper_writing/modules/B/experiments/historical_all_methods.csv": "d8240f4145efdebfb80c4a1d0e6fede7cbc5d26e",
+    "paper_writing/materials/02_method_B.md": "5018ba3ae72c7171a24b790a9cf5c644ebb8977a",
+    "paper_writing/materials/02_method_G.md": "416c0132a33589dc5a3318ee0236d90d1a8e98e9",
+    "paper_writing/materials/02_method_W.md": "ed1cb8ee68ce6f125d15e243cf7af0c4cefd448c",
+    "paper_writing/figures/method_B/B17_early_counts.svg": "0c9acf8c9a9646280f450c120c1037983f8c9547",
+    "paper_writing/figures/method_G/G18_selection_distribution.svg": "d1347eab8578beeb1d71728f6192079580499478",
+    "paper_writing/figures/method_W/W21_threshold_pareto.svg": "050233c0f389e8cd536e7ac571957a3de3fde926",
+    "paper_writing/figures/method_W/W24_coverage_attribution.svg": "f6969977ab73d4159510b46ce1e235aa2cff03f9",
+    "paper_writing/figures/method_W/W25_size_strata.svg": "408174399121513c22d3384775566507f3fc1509",
+    "results/vttiny/iterations/v0.4-motion-blur/gmc/02-factorial/实验报告.md": "4e818d1bf7ead64cd0609ca66aa963eaa56b8d82",
+    "results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/实验报告.md": "f7d784d16fa7aad822cf30bb5ea4b38fdbe69d9a",
+    "results/vttiny/iterations/v0.4-motion-blur/README.md": "bc68d95fc6d462b247a4e0826b8f6f9bdc3ea79a",
+    "results/vttiny/wem_r4_1/full_20261128/README.md": "4aedbf34c61351c70cf33c6f5d9f2600db23173f",
+    "results/vttiny/wem_r4_2/full_20261128/README.md": "25a4455f933d336acc904db264c76c711c53af80",
+    "results/vttiny/thesis-finalization/r5/a-factorial/report/REPORT.md": "d91f8c809282cc9f9a4ad5af0c08aebe802fcb6d",
+    "results/vttiny/thesis-finalization/r5/b-threshold/report/REPORT.md": "337d6988beeaaeffe71ec5003f67e5cf3de04acb",
+    "results/vttiny/thesis-finalization/r5/c-attribution/REPORT.md": "a3ba2ebffa7b0b5da21e9fbc45b3b40a43260390",
+    "results/vttiny/thesis-finalization/r5/d-sensitivity/report/REPORT.md": "ba3f3e1d80aa2adfc4fef7a7cbcf8d2928d6f6ec",
+    "results/vttiny/thesis-finalization/r6/protocol.json": "f6cfb29e4b8f95a95a0894a2bc03caf66433e82a",
+    "results/vttiny/thesis-finalization/r6/report/REPORT.md": "44b86a67a17624bf8a957807ff6eacbc0fc6a033",
+    "results/vttiny/thesis-finalization/r7/README.md": "a7879f9b4ae4cc1f8b1d0ec45369ca5e3eb539c6",
+    "results/vttiny/thesis-finalization/r8/report/REPORT.md": "b1cc0c6c9220148aa071039779793a5215431487",
+    "paper_writing/experiments/t5_runtime.csv": "9ee3d0cbfdb2a0734a77a144b81360e225c9bcd5",
+    "results/vttiny/thesis-finalization/r5/t3-f5/README.md": "ee7ab23e9dc1860f29a1a2c087337386145907c1",
+    "docs/botsort_plus/thesis_writing/EVIDENCE_TABLES.md": "7e09e7ff461f041b2462d2dc9a1a434a16c5bb3b",
+    "results/vttiny/rgb_reid_calibration/selection.json": "d94074060eea4203abd84dab621ab93319218438"
+  },
+  "document": {
+    "path": "paper_writing/materials/03_experiments_analysis.md",
+    "git_blob": "97b1efe8d81f8a4d8907c0ec254f0def9fd7f20a"
+  },
+  "figures": [
+    {
+      "number": "E-01",
+      "path": "paper_writing/figures/experiments_analysis/E01_experiment_logic.svg",
+      "git_blob": "b78e92e3b3b077f4e196be5afd391473b90aac32",
+      "kind": "protocol_or_structure_schematic",
+      "sources": [
+        "paper_writing/experiments/factorial.csv",
+        "results/vttiny/thesis-finalization/r6-extended/metrics/summary.json",
+        "results/vttiny/thesis-finalization/r5/c-attribution/REPORT.md",
+        "paper_writing/experiments/t5_runtime.csv"
+      ]
+    },
+    {
+      "number": "E-02",
+      "path": "paper_writing/figures/experiments_analysis/E02_dataset_scale.svg",
+      "git_blob": "34efb2bf13fd7ec680f87ab0a6a3529322565315",
+      "kind": "archived_data_redrawing",
+      "sources": [
+        "paper_writing/experiments/f8_difficulty_strata.csv",
+        "results/vttiny/botsort_error_analysis/BoT-SORT基线错因分析.md"
+      ]
+    },
+    {
+      "number": "E-03",
+      "path": "paper_writing/figures/experiments_analysis/E03_frozen_protocol.svg",
+      "git_blob": "f6e425536ec72e03b2499e36a2c1711b88cf82a8",
+      "kind": "protocol_or_structure_schematic",
+      "sources": [
+        "results/vttiny/thesis-finalization/r6-extended/protocol.json",
+        "results/vttiny/thesis-finalization/r6-extended/report/REPORT.md"
+      ]
+    },
+    {
+      "number": "E-04",
+      "path": "paper_writing/figures/experiments_analysis/E04_rgb_rgbt_hota.svg",
+      "git_blob": "4cb488178a6a5d8906a6e9f4fa9788b072773abb",
+      "kind": "archived_data_redrawing",
+      "sources": [
+        "results/vttiny/yolo11m_rgb_rgbt/comparison.json"
+      ]
+    },
+    {
+      "number": "E-05",
+      "path": "paper_writing/figures/experiments_analysis/E05_horizontal_hota_idf1.svg",
+      "git_blob": "b4752f9cb540313d8b9817a5232bc0e46e34e324",
+      "kind": "archived_data_redrawing",
+      "sources": [
+        "results/vttiny/thesis-finalization/r6-extended/metrics/summary.json",
+        "results/vttiny/thesis-finalization/r6-extended/report/t4_extended_main9.csv"
+      ]
+    },
+    {
+      "number": "E-06",
+      "path": "paper_writing/figures/experiments_analysis/E06_horizontal_idsw.svg",
+      "git_blob": "e76eb4e7087140c92ca2394c0551d5973b808a18",
+      "kind": "archived_data_redrawing",
+      "sources": [
+        "results/vttiny/thesis-finalization/r6-extended/metrics/summary.json",
+        "results/vttiny/thesis-finalization/r6-extended/report/t4_extended_main9.csv"
+      ]
+    },
+    {
+      "number": "E-07",
+      "path": "paper_writing/figures/experiments_analysis/E07_factorial_cube.svg",
+      "git_blob": "7ea4c07229a2ebfa99ab90c040fcb2ffd3b837a8",
+      "kind": "archived_data_redrawing",
+      "sources": [
+        "paper_writing/experiments/factorial.csv"
+      ]
+    },
+    {
+      "number": "E-08",
+      "path": "paper_writing/figures/experiments_analysis/E08_conditional_hota.svg",
+      "git_blob": "cfd6a29c5b3fa2bf1986fdcb4a7fcd598e1780c4",
+      "kind": "archived_data_redrawing",
+      "sources": [
+        "paper_writing/experiments/conditional_effects.csv"
+      ]
+    },
+    {
+      "number": "E-09",
+      "path": "paper_writing/figures/experiments_analysis/E09_conditional_ranges.svg",
+      "git_blob": "482b576ac48046752d62f4838a0621427a687081",
+      "kind": "archived_data_redrawing",
+      "sources": [
+        "paper_writing/experiments/conditional_effects.csv"
+      ]
+    },
+    {
+      "number": "E-10",
+      "path": "paper_writing/figures/experiments_analysis/E10_B_evidence_counts.svg",
+      "git_blob": "0c9acf8c9a9646280f450c120c1037983f8c9547",
+      "kind": "existing_svg_same_blob",
+      "sources": [
+        "paper_writing/figures/method_B/B17_early_counts.svg",
+        "paper_writing/modules/B/experiments/historical_all_methods.csv"
+      ],
+      "reused_from": "paper_writing/figures/method_B/B17_early_counts.svg"
+    },
+    {
+      "number": "E-11",
+      "path": "paper_writing/figures/experiments_analysis/E11_G_selection_distribution.svg",
+      "git_blob": "d1347eab8578beeb1d71728f6192079580499478",
+      "kind": "existing_svg_same_blob",
+      "sources": [
+        "paper_writing/figures/method_G/G18_selection_distribution.svg",
+        "results/vttiny/iterations/v0.4-motion-blur/gmc/02-factorial/实验报告.md"
+      ],
+      "reused_from": "paper_writing/figures/method_G/G18_selection_distribution.svg"
+    },
+    {
+      "number": "E-12",
+      "path": "paper_writing/figures/experiments_analysis/E12_threshold_pareto.svg",
+      "git_blob": "050233c0f389e8cd536e7ac571957a3de3fde926",
+      "kind": "existing_svg_same_blob",
+      "sources": [
+        "paper_writing/figures/method_W/W21_threshold_pareto.svg",
+        "results/vttiny/thesis-finalization/r6-extended/report/threshold_controls4.csv",
+        "results/vttiny/thesis-finalization/r5/b-threshold/report/REPORT.md"
+      ],
+      "reused_from": "paper_writing/figures/method_W/W21_threshold_pareto.svg"
+    },
+    {
+      "number": "E-13",
+      "path": "paper_writing/figures/experiments_analysis/E13_baseline_fn_causes.svg",
+      "git_blob": "16c3b9dba96d66bcc35dfa2cba080cd04b27279f",
+      "kind": "archived_data_redrawing",
+      "sources": [
+        "results/vttiny/botsort_error_analysis/BoT-SORT基线错因分析.md"
+      ]
+    },
+    {
+      "number": "E-14",
+      "path": "paper_writing/figures/experiments_analysis/E14_baseline_fn_rate.svg",
+      "git_blob": "b9afc2d840e11b0bfa7278f93c968137d5e3cb16",
+      "kind": "archived_data_redrawing",
+      "sources": [
+        "results/vttiny/botsort_error_analysis/BoT-SORT基线错因分析.md"
+      ]
+    },
+    {
+      "number": "E-15",
+      "path": "paper_writing/figures/experiments_analysis/E15_gap_idsw.svg",
+      "git_blob": "cf05390f64a2ff17a4c3549ce80cb27de46c86fc",
+      "kind": "archived_data_redrawing",
+      "sources": [
+        "results/vttiny/botsort_error_analysis/BoT-SORT基线错因分析.md"
+      ]
+    },
+    {
+      "number": "E-16",
+      "path": "paper_writing/figures/experiments_analysis/E16_mota_error_waterfall.svg",
+      "git_blob": "540a609d505c40e97ac50e27fa2c3e4a39bd79cf",
+      "kind": "derived_statistics",
+      "sources": [
+        "results/vttiny/thesis-finalization/r6-extended/metrics/summary.json",
+        "results/vttiny/thesis-finalization/r6-extended/report/t4_extended_main9.csv"
+      ]
+    },
+    {
+      "number": "E-17",
+      "path": "paper_writing/figures/experiments_analysis/E17_W_coverage_attribution.svg",
+      "git_blob": "f6969977ab73d4159510b46ce1e235aa2cff03f9",
+      "kind": "existing_svg_same_blob",
+      "sources": [
+        "paper_writing/figures/method_W/W24_coverage_attribution.svg",
+        "results/vttiny/thesis-finalization/r5/c-attribution/REPORT.md"
+      ],
+      "reused_from": "paper_writing/figures/method_W/W24_coverage_attribution.svg"
+    },
+    {
+      "number": "E-18",
+      "path": "paper_writing/figures/experiments_analysis/E18_W_size_strata.svg",
+      "git_blob": "408174399121513c22d3384775566507f3fc1509",
+      "kind": "existing_svg_same_blob",
+      "sources": [
+        "paper_writing/figures/method_W/W25_size_strata.svg",
+        "paper_writing/experiments/f8_difficulty_strata.csv"
+      ],
+      "reused_from": "paper_writing/figures/method_W/W25_size_strata.svg"
+    },
+    {
+      "number": "E-19",
+      "path": "paper_writing/figures/experiments_analysis/E19_W_sequence_fn_directions.svg",
+      "git_blob": "f141d22b99b01ba8ba5bb8b5110312659af4f750",
+      "kind": "archived_data_redrawing",
+      "sources": [
+        "results/vttiny/thesis-finalization/r5/d-sensitivity/report/REPORT.md"
+      ]
+    },
+    {
+      "number": "E-20",
+      "path": "paper_writing/figures/experiments_analysis/E20_W_subset_sensitivity.svg",
+      "git_blob": "8e841cd3007481c2ea73622e63cacc945741594b",
+      "kind": "archived_data_redrawing",
+      "sources": [
+        "results/vttiny/thesis-finalization/r5/d-sensitivity/report/REPORT.md"
+      ]
+    },
+    {
+      "number": "E-21",
+      "path": "paper_writing/figures/experiments_analysis/E21_representative_cases.svg",
+      "git_blob": "cffab455c49779aec24cd4775cd96c07731163ba",
+      "kind": "real_event_summary_not_video",
+      "sources": [
+        "paper_writing/materials/02_method_B.md",
+        "results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/实验报告.md",
+        "paper_writing/materials/02_method_G.md",
+        "paper_writing/materials/02_method_W.md",
+        "results/vttiny/thesis-finalization/r5/c-attribution/REPORT.md",
+        "results/vttiny/thesis-finalization/r7/README.md"
+      ]
+    },
+    {
+      "number": "E-22",
+      "path": "paper_writing/figures/experiments_analysis/E22_runtime_scope.svg",
+      "git_blob": "b721627d4cfbf594c18eec25ff86dd0a65a116f7",
+      "kind": "protocol_or_structure_schematic",
+      "sources": [
+        "results/vttiny/thesis-finalization/r8/report/REPORT.md",
+        "paper_writing/experiments/t5_runtime.csv"
+      ]
+    },
+    {
+      "number": "E-23",
+      "path": "paper_writing/figures/experiments_analysis/E23_online_fps.svg",
+      "git_blob": "2883ed37c951d0fc4c9e728e2cc6826e96e202fd",
+      "kind": "archived_data_redrawing",
+      "sources": [
+        "paper_writing/experiments/t5_runtime.csv",
+        "results/vttiny/thesis-finalization/r8/report/REPORT.md"
+      ]
+    },
+    {
+      "number": "E-24",
+      "path": "paper_writing/figures/experiments_analysis/E24_runtime_breakdown.svg",
+      "git_blob": "644362a10f3b5d5f3212a60acaee7cc8b26cf655",
+      "kind": "archived_data_redrawing",
+      "sources": [
+        "results/vttiny/thesis-finalization/r8/report/REPORT.md",
+        "paper_writing/experiments/t5_runtime.csv"
+      ]
+    },
+    {
+      "number": "E-25",
+      "path": "paper_writing/figures/experiments_analysis/E25_final_sequence_directions.svg",
+      "git_blob": "9f2dfb2436eb3d65fa75239cd3a172e274043ac8",
+      "kind": "derived_statistics",
+      "sources": [
+        "results/vttiny/thesis-finalization/r6-extended/metrics/summary.json"
+      ]
+    },
+    {
+      "number": "E-26",
+      "path": "paper_writing/figures/experiments_analysis/E26_final_sequence_heatmap.svg",
+      "git_blob": "b2278d9d0af16d3d7731557f53fe56fdaf7d410a",
+      "kind": "derived_statistics",
+      "sources": [
+        "results/vttiny/thesis-finalization/r6-extended/metrics/summary.json"
+      ]
+    }
+  ],
+  "derived_csv": [
+    {
+      "path": "paper_writing/experiments/analysis/final_vs_native_per_sequence.csv",
+      "git_blob": "a09a918d3385a0d5d2c9de5161f8c68e96ee6a2a",
+      "source": "results/vttiny/thesis-finalization/r6-extended/metrics/summary.json",
+      "definition": "30 matched sequence pairs, all eight metrics full precision, difference Final-native, HOTA and IDF1 rank/tie count among nine main arms"
+    },
+    {
+      "path": "paper_writing/experiments/analysis/final_vs_native_directions.csv",
+      "git_blob": "1b24e028ba5a3bdc635c1fdc82340bcdd7ed0c58",
+      "source": "results/vttiny/thesis-finalization/r6-extended/metrics/summary.json",
+      "definition": "improved/equal/worse and raw delta extrema, positive scores or negative errors favorable, tolerance 1e-9 pp"
+    },
+    {
+      "path": "paper_writing/experiments/analysis/final_sequence_rank_summary.csv",
+      "git_blob": "9a138a7736d59ccf4862ff8184e775437aa8a8c1",
+      "source": "results/vttiny/thesis-finalization/r6-extended/metrics/summary.json",
+      "definition": "sole/tied/non-first rank count, HOTA and IDF1 separately, nine main arms, tolerance 1e-9 pp"
+    }
+  ],
+  "notes": [
+    "No training or new tracking run; 21 SVG newly generated, five identical previously archived SVG reused.",
+    "The R6-Extended main9 replaces the older R6 subset for the new writing document; original evidence tables and historical scope preserved.",
+    "All figures are temporary writing materials, not verified final publication layout. Real R7 image cards require local assets."
+  ]
+}
