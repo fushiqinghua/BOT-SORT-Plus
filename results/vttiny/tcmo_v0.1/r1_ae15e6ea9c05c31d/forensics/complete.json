@@ -1,0 +1,18 @@
+{
+  "files_sha256": {
+    "focus_evidence.json": "286f292914c443048cabf88db2e65eaea130e128d83fd8edca202388441f1198",
+    "focus_frame_trace.csv": "804244f5dceb3497a134fba17ac56a50f7ac296b13f86ba3bb4333a3f11b9734",
+    "fp_changes_focus.csv": "0db61e69987f83c056644d9f579f008155b3a699ed3a346c18f5301ac23bf183",
+    "fp_stage_deltas.csv": "813e1c89c2f510326b19cdf9283fb2d362236a664a11b777eb3c584610d63b39",
+    "ir_commits.csv": "1bde0985ee5f5f779d620440e22a8f0535d5ce01c890e068dadfdf6306f96d0e",
+    "per_sequence.csv": "c135c0169e32db95b099ffc03c32f5bdc25e28ccfa355abac858ab24e522a1c5",
+    "strict_id_focus.csv": "6037dd5cf441d75841c6a33ce249e62c5f3e75b2185c6a20aac595c636b545a5",
+    "summary.json": "bfc3e3ac02ba923a40bbe2920a84bf32449fdbc10c602c319e166ff33ab8f6c9",
+    "switch_changes.csv": "8c14d1ddb4e2b293af668b36a1e6fe0070e95fbbc88906fc3c203dec1289abdf"
+  },
+  "full_verification_sha256": "24cbeb5e1703d8befb8b707ed36a837186885bd81034528db7d660cde362c8e5",
+  "paired_gt_receipt_sha256": "625b0f6819c6db1c169a90b68a664cf4da37653754200d92fb4fde4d834db40b",
+  "prediction_report_sha256": "091b96e67b51fae6f256a282b093438172d7f1beb97deaf9c3dc9d86518a5c36",
+  "source_sha256": "268cf4cbf41cfdc42f1d5da7c9b471c369f3befdcc8da5e05467b605430cfbf0",
+  "status": "R1_FROZEN_FORENSICS_COMPLETE"
+}

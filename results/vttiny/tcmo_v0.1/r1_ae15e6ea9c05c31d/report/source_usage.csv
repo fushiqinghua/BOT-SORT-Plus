@@ -1,0 +1,9 @@
+arm,source,anchor_output_but_m0_already_matched,anchored_original_m0_miss,committed,cross_modal_group,history_unknown,immediate_added_hit,immediate_fp,immediate_tp,matched_other_than_anchor
+M0,V,,,,,,,,,
+M0,T,,,,,,,,,
+M1,V,17,96,235,0,88,110,106,129,1
+M1,T,,,,,,,,,
+M2,V,,,,,,,,,
+M2,T,16,54,181,0,74,62,101,80,0
+M3,V,11,84,200,0,75,94,92,108,0
+M3,T,8,49,151,0,64,55,87,64,0

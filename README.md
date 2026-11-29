@@ -2,7 +2,7 @@
 
 本分支 `research/vttiny-multimodal-observation` 独立建立于 W R4.2 冻结提交 `f90501853b07bcca5d10e99cd17f6dc9db42bfb4`。保留 B/G/W 研究与历史归档；新 TCMO 代码、实验、图表仅在本分支维护，不改变 `research/vttiny-thesis-finalization` 和 `research/vttiny-weak-evidence`。
 
-**当前状态：R0_COMPLETE / R1 NOT_RUN。** 已核验独立 V/T 权重、训练侧配准与校准，完成 30 段的 R0 只读机会分析，并整理 18 例图卡索引。R1 方案及 R2 后续任务见原任务书。
+**当前状态：R0、R1、R2 与 M5 有条件写回已归档。** R1 完成四组正式在线对照，R2 完成配准及量测噪声消融，有条件写回已在完整 30 段评测。
 
 | 入口 | 内容 |
 |---|---|
@@ -13,7 +13,7 @@
 | [本地交接](docs/botsort_plus/tcmo_v0.1/LOCAL_RUNBOOK.md) | 拉取、准备、实现顺序及待实现命令 |
 | [回传与图表](docs/botsort_plus/tcmo_v0.1/RESULTS_TEMPLATE.md) | 结果字段、真实图卡及论文图表 |
 | [设计协议](configs/research/tcmo_v0.1_protocol.json) · [本机模板](configs/research/tcmo_v0.1.example.json) | 固定组别与参数起点（待训练侧校准核验） |
-| [结果入口](results/vttiny/tcmo_v0.1/README.md) | [R0 全量结果与复核](results/vttiny/tcmo_v0.1/r0_20261128/README.md) |
+| [结果入口](results/vttiny/tcmo_v0.1/README.md) | [R0–R2、错因分析与写回消融](results/vttiny/tcmo_v0.1/README.md) |
 
 R1 参考 M0 是历史 BG_W0（HOTA 39.0339、IDF1 44.2372、MOTA 25.6842）；新增 M1 RGB、M2 IR、M3 RGB+IR、C1 直接合并、C2 错位红外。每组完整官方开发评测 30 段、12590 输入帧。W 优先，共享弱更新预算，保护原生/B/已有 W，GT 不进入预测。R0 只读机会与在线指标必须区分。技术正确后不因科学结果负向中止；所有组正常回传。
 

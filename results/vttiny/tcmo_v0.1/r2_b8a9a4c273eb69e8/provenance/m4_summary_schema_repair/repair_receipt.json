@@ -1,0 +1,8 @@
+{
+  "corrected_source_sha256": "6dc05f45c6407febe47e402901d5990aa826266df7543b65ae5c048a21542cd3",
+  "corrected_summary_sha256": "79149dd665dd4384bfc4ea080db24ae01ef5c9c682a5c8d766563cb1d515223f",
+  "old_summary_sha256": "57cff78add14f54d26f4187f30ac175f9cb8e0d3339d54f2dc16077b8475c7a3",
+  "predictions_modified": false,
+  "prior_source_sha256": "6b2c6a29d743711c4537ea652588ce5ac75b7e1a196329f969a6a3d04aae20e2",
+  "table_bytes_unchanged": true
+}

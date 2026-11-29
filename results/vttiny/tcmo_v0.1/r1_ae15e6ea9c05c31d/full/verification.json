@@ -1,0 +1,3542 @@
+{
+  "bundle_sha256": "dfdb806ee57ea64746484715b6a67f34b78887092ac5a113261c76975adc9a58",
+  "checks": {
+    "M0": {
+      "five_stream_parity": true,
+      "frames": 12590,
+      "protocol_sha256": "78f59eb58a473e0a72efd9269785905f4af0b71054a3586376cbf1f6c7bf7211",
+      "sequence": {
+        "DJI_0028_3": {
+          "counts": {
+            "W0_committed": 20,
+            "W0_proposed": 20,
+            "W0_rejected": 0,
+            "eligible_tracks": 31,
+            "frames": 570,
+            "missing_confirmed_after_w0": 61,
+            "missing_ready_anchor": 30
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "a86ca83e6f706dca740be46bc39277c59857e8af84f63ebf57ee23bb3d299e1e",
+            "native_decisions": "47ebc648c861cae9b042b335df581eea9237cbab86b46e73a66c3c7b78fe7ed4",
+            "native_events": "e1b613f899bd037d5ab1903b3093f7cbbc8a7ed745a660198aee4d88c4e1aa19",
+            "state_chain": "d97096d2af9b75a74837f7cb5ec3f50b2524fded9e9f6afbfa7844bc4b3bcad8",
+            "weak_events": "e85d6da0cb2250af8888245a2325ec365bd2981780dade8519ec4e6c688e4a77"
+          },
+          "tcmo_sha256": "064ca1cd52b67ec4302361c71febf2e5d1295d58abe5717f91f4d8fa2d398df8"
+        },
+        "DJI_0030_2": {
+          "counts": {
+            "W0_committed": 10,
+            "W0_proposed": 10,
+            "W0_rejected": 0,
+            "anchor_prior_reject": 1,
+            "eligible_tracks": 10,
+            "frames": 590,
+            "missing_confirmed_after_w0": 26,
+            "missing_ready_anchor": 15
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "381b8bf4ce6255b349d32d3fe8cda3880001a7a89d98f8ce791d8536a93854e1",
+            "native_decisions": "8cef7b33ef368df26feb4ba8b50d51330a58206c3896de2ce76faa48a007e353",
+            "native_events": "582e35bd22b05981f93c67d2d3c4276ef0455e6a891ac8ee7e7f0b7b3d30b34f",
+            "state_chain": "491a0a65ae7f4775ac8d85fb2b7cb9f4977936886abe945a006fb2999e74ab39",
+            "weak_events": "b3df03e36be27858fcc81eaf0ddf65f001f3c8ad208deea71f4744ef3b18d990"
+          },
+          "tcmo_sha256": "7d1e77f8d61ff799e1448e394ca22b53e85e690d251775533531c95ff65f3ff1"
+        },
+        "DJI_0032_3": {
+          "counts": {
+            "W0_committed": 9,
+            "W0_proposed": 9,
+            "W0_rejected": 0,
+            "anchor_prior_reject": 4,
+            "eligible_tracks": 53,
+            "frames": 290,
+            "missing_confirmed_after_w0": 88,
+            "missing_ready_anchor": 31
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "e356a1020fd7714472055d2ce8ba31d4f7ea8e21cc0753b4997c1d1087b21fad",
+            "native_decisions": "1a8761451cf43ed90bf99adf0fcc07255866631d4a998ce689c0193bf1e9ffa3",
+            "native_events": "b6814dc9338e5a25e6543d6f5702933ce96174badf5db1196d94b3866b32aba1",
+            "state_chain": "5f5b59fd1276373400e99232f0604dd60f67d1255e86646c38cb0b3bb4566f70",
+            "weak_events": "f42c591f4af70670ab78032bffc04cf69c8a99c0810bcb1005c94b0a9b43d9e8"
+          },
+          "tcmo_sha256": "9e2b454f1ca43597e294a045bbee1485bf8af1a9906e75b7d6659019b6bf5cfe"
+        },
+        "DJI_0049_2": {
+          "counts": {
+            "W0_committed": 5,
+            "W0_proposed": 5,
+            "W0_rejected": 0,
+            "eligible_tracks": 3,
+            "frames": 90,
+            "missing_confirmed_after_w0": 9,
+            "missing_ready_anchor": 6
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "235ad950883507e0528b32dcfa69c4556ddee952c3d64ee7ffb5f912b83d2be4",
+            "native_decisions": "d8cff48db2a3e09eff5570661387efcacd60a6287042a09c0c00c77a3d1ae351",
+            "native_events": "590b44efaa9f8690b1ed4cae88579a68323faa9ba7821736f8e83ba084e8919e",
+            "state_chain": "df4b1c5cd89bf455caefdde0848e70385492454928cc4365dbc91e6361d5b7e9",
+            "weak_events": "07a8f3e3a9a6965b497971b09686ff6dd3c0623fd2cead4cb1b077c18c8fecef"
+          },
+          "tcmo_sha256": "379f4002c6c7f16e1019d0919e3fe8ec12b74c576b2862c8549741a251bfa93a"
+        },
+        "DJI_0051_2": {
+          "counts": {
+            "W0_committed": 6,
+            "W0_proposed": 6,
+            "W0_rejected": 0,
+            "anchor_prior_reject": 3,
+            "eligible_tracks": 8,
+            "frames": 580,
+            "missing_confirmed_after_w0": 37,
+            "missing_ready_anchor": 26
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "ec4b4bd7f5b13d7d6a39a48156f64c23195f10e98a63246e3e35336c13d5b1c5",
+            "native_decisions": "1baaa9d8676a1670e5661d3ef878bd33127d456a223b97553b7df0b339bb789d",
+            "native_events": "1c917e85d8035d51b952105ea9b1ce9dcd22f5521567a9a0ef641bc18e5130ca",
+            "state_chain": "420734c26736ad2adacb11f791c05d4235797ac53f5fd3ad2317cfb659a59d4a",
+            "weak_events": "efabda2fe1aff075e8d824e4b50a07568e2ca2dbd255ca48601f7cffb8f99ef9"
+          },
+          "tcmo_sha256": "cf1c40f5ac81474b7c2775160b17b3d98360e631b1688916334a7b080426d7da"
+        },
+        "DJI_0061_2": {
+          "counts": {
+            "W0_committed": 151,
+            "W0_proposed": 151,
+            "W0_rejected": 0,
+            "anchor_prior_reject": 4,
+            "eligible_tracks": 449,
+            "frames": 240,
+            "missing_confirmed_after_w0": 670,
+            "missing_ready_anchor": 217
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "24039b503805616b94ae38f137f49e1d87fc72a829c4ac5185b8060a0da1f98f",
+            "native_decisions": "e52a9eece5d8dbe563655fa83c28fa9f506ef3f89471931cf45306cf4fd3cb89",
+            "native_events": "bd4764d1e59386717d1ecbe5f5130754b490a2b93fcca2abe3a360a9e5c3dc0f",
+            "state_chain": "32f917834a4e7c3e77bd9969561c30675a18c8f1d06fcaee0fe1edcd35d12582",
+            "weak_events": "b80992619157a15f61985092b8f52c5394c58f6e9f536a48d984ed18332888d8"
+          },
+          "tcmo_sha256": "25da0eb1be8c5ba06e7543795dd18fba84ba5f4d2e504a6c9edaeec61907ef42"
+        },
+        "DJI_0073_3": {
+          "counts": {
+            "W0_committed": 76,
+            "W0_proposed": 76,
+            "W0_rejected": 0,
+            "eligible_tracks": 74,
+            "frames": 360,
+            "missing_confirmed_after_w0": 163,
+            "missing_ready_anchor": 89
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "df798d2db366c8efefa7b76c7b4b618a2d4a2c60a2b3d6a4ee7b96c39831d041",
+            "native_decisions": "16cad4ba6c233875b7ebf410c0a4afcc11ba6adfda05cfdceabd6deeada001d9",
+            "native_events": "d7df498e28312502d2f7657cb2abeb523932cd555f50815f9e87ff5413898ad0",
+            "state_chain": "aecf89f57c4a99066dd6b046b825c701e35d6a6be506241fb185c162f9a13f63",
+            "weak_events": "2af803333d7a146d45a09a92fed42569f1535f0657f5ead43b08f3afcc9f17db"
+          },
+          "tcmo_sha256": "297d3b3288e6a4b8cc427873d82f04131f20471f8b398ef754578628fb50e51e"
+        },
+        "DJI_0109_1": {
+          "counts": {
+            "W0_committed": 2,
+            "W0_proposed": 2,
+            "W0_rejected": 0,
+            "eligible_tracks": 0,
+            "frames": 90,
+            "missing_confirmed_after_w0": 2,
+            "missing_ready_anchor": 2
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "5f28c041297fb932f1da030f003c409f7f6d564ad3743eaaeb412472b520f132",
+            "native_decisions": "054a8435890d1d1adbcb6d3e14aa948d11c023da6d72ff6f3cb597d9f28765a9",
+            "native_events": "c8f0c77739f210d2fb32e3bbc010fa174aeba5f77ba868b4076b493814a5f8f4",
+            "state_chain": "d851dbda34257b286199ddb9fbc88b33f059a308e4cb3d6f749cca95072da4a9",
+            "weak_events": "79e4e37b7d385411901993a759e88ff18bb22f5bfa728598ca931ad8393cc209"
+          },
+          "tcmo_sha256": "88ff22abd021fd9eb3d2ddd4f00116b19e638304da36107ba33c1ad9f7238b4b"
+        },
+        "DJI_0119_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "eligible_tracks": 0,
+            "frames": 180
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "6d10856ef08245e31a0d44433a903f27329d223e507d25eab44568a9ff683ced",
+            "native_decisions": "fee4462f810f93c1b79713bbb71963549ddbf9fc117be4acb2a8fc5359484c8d",
+            "native_events": "0f6821f1463d69cb09ac7fe52d812b7967c55fce04bd46bda526fb33f5a26f95",
+            "state_chain": "b1611301ab17d8419d7f75acc9ab7458b9a4140cf100547776fbf1cd787c2b72",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "12841957d66fccbe266b1e36722c105473a9dfa5790424d0fa9032a1aa959665"
+        },
+        "DJI_0129_2": {
+          "counts": {
+            "W0_committed": 8,
+            "W0_proposed": 8,
+            "W0_rejected": 0,
+            "eligible_tracks": 2,
+            "frames": 590,
+            "missing_confirmed_after_w0": 5,
+            "missing_ready_anchor": 3
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "a251b851a199dac14f9019b2029620129b274a8021b676b69b9c58b0ec464a1f",
+            "native_decisions": "c003215490feacc38d07e43db870d8c22cc407bcb70e83d20fb20887ee6df408",
+            "native_events": "289c50c6f2b2ddd65ed16839468bacbe4ec3425b94eea0dfbf127ed28c84267b",
+            "state_chain": "7d93cb8975b50cd3307f5a1d2275cff10c126ab63e1a39dc951fe4592c6d5890",
+            "weak_events": "c0823e1e5668597a532404368479488ce30db0f325e4d51493e5a5a59fd94338"
+          },
+          "tcmo_sha256": "1cc2f5c4679ca8d5663a01b2efa69d34d4dc3d5c8bb66f1caee86ae9cfb33497"
+        },
+        "DJI_0141_2": {
+          "counts": {
+            "W0_committed": 74,
+            "W0_proposed": 74,
+            "W0_rejected": 0,
+            "eligible_tracks": 38,
+            "frames": 410,
+            "missing_confirmed_after_w0": 93,
+            "missing_ready_anchor": 55
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "dab3516673c62645b4c7ea7029faf34367bc5cb1125282fb44356e434d4b960c",
+            "native_decisions": "aab449ebf4f5af633052237ca7192a38a236180fa715df123876bd68f19a54f3",
+            "native_events": "3aa401918df12d5e6a2b7e64606dde0cd3898b7a31393e64fb27d32061f62d8f",
+            "state_chain": "7133cc6492050813ab3adc5f67753a6c80b69ad21f2884e0d5fcdc091f0d0b3b",
+            "weak_events": "c8a3260a1eaaf2fd76826fd47ef5fec57fe8f6e05eea73a2f630ea98d6deba77"
+          },
+          "tcmo_sha256": "7c99238e782e2d842d3218c7b0151aae8553b65dfb6b0fdb127df68782e409a4"
+        },
+        "DJI_0155_2": {
+          "counts": {
+            "W0_committed": 2,
+            "W0_proposed": 2,
+            "W0_rejected": 0,
+            "eligible_tracks": 7,
+            "frames": 410,
+            "missing_confirmed_after_w0": 11,
+            "missing_ready_anchor": 4
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "2b3bb0cc64c0568c0f9a7c5fdefe13be1170c5f3e682fae6db9d225cde0ab3b5",
+            "native_decisions": "de999586dc8081e8bdb68de5f0b79eda8405a1e5d21ec719d5d15030540bc1e2",
+            "native_events": "22e73347ba5f2f8029b44c68fb5923bfdeb7b7674fd6ee2af0558bb038078464",
+            "state_chain": "c8618a9c107aa60decd18a4c390604683fb49f44b8daddea793f185188db77c4",
+            "weak_events": "4f81a9b8805ad7eafaf77e30ccaa39b5cec1f3d329ddff6a875d7caf734f73b9"
+          },
+          "tcmo_sha256": "4ee270a5f0733ff8c047c4b82fb3dd8cc7d6eee5c74cfcc86d9f63dc3a9de644"
+        },
+        "DJI_0159_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "anchor_prior_reject": 1,
+            "eligible_tracks": 2,
+            "frames": 250,
+            "missing_confirmed_after_w0": 12,
+            "missing_ready_anchor": 9
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "f7e7fafe5345a8161e13f6b9a1574fe11e44c59f5deee79d20844ca260e2bd63",
+            "native_decisions": "b46a39d66c282ae141368de148eb74caead7f334431e9eac5a78b3cea8317561",
+            "native_events": "37d187891fdc830e1b92e797da2efa682164629cef1c2b5c14d6ea3b7bf72cfe",
+            "state_chain": "274b996d33bfc1513a4b3c4cee25df77626c78fdda05ed79bc8629da71e01e10",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "7cc3c8f06f4474cc2e04f50fd8ee6abfadfa0c83d1e5caeb29748e8770166ce7"
+        },
+        "DJI_0169_3": {
+          "counts": {
+            "W0_committed": 23,
+            "W0_proposed": 23,
+            "W0_rejected": 0,
+            "eligible_tracks": 34,
+            "frames": 290,
+            "missing_confirmed_after_w0": 63,
+            "missing_ready_anchor": 29
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "aeb3e97fb920ff81455f7588709db02865135e26d39e1077baf8ecec0d549b8e",
+            "native_decisions": "c16cd513e720402b86e720ca24355cc63cc976b9cf2be4480be1320075429dc4",
+            "native_events": "f58c385aa67c17d5792bb9157919fec74de4f9dcef480fcacecade49b7e1c425",
+            "state_chain": "ecac0839e78eac306554b4acaf0735ada64bec559fbddb4fa998329fefe0f029",
+            "weak_events": "341647efd7ab1912cd746e94337391bf04b8c671c7f169b8918930a60228c537"
+          },
+          "tcmo_sha256": "bab53dee57fb69e6579edc678583ce15d42c177c87c3ac567cbf5c6a1b8a6fc8"
+        },
+        "DJI_0173_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "anchor_prior_reject": 4,
+            "eligible_tracks": 10,
+            "frames": 450,
+            "missing_confirmed_after_w0": 36,
+            "missing_ready_anchor": 22
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "1cede6db1edd7e20230605028dfb6b960d7426a96a6d49accc4e70e5c3fb5f07",
+            "native_decisions": "e115c92eab8db17391a9f239ae9e6005bec9ee96385046ae2baa36ae9042a942",
+            "native_events": "b93cb131a4ac8251c387f73d26b1d45fec8476dfc482c6468dc749406d825acf",
+            "state_chain": "6e0d53d70fd7eca61e851e691f831c0cd9eebfdb29be47e5682fafedfce367bd",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "f3c4854b355921617fa86aeba1c12bfd462718684117f748e351dfec88d17b27"
+        },
+        "DJI_0181_3": {
+          "counts": {
+            "W0_committed": 58,
+            "W0_proposed": 58,
+            "W0_rejected": 0,
+            "anchor_prior_reject": 5,
+            "eligible_tracks": 38,
+            "frames": 320,
+            "missing_confirmed_after_w0": 102,
+            "missing_ready_anchor": 59
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "d3ac1c9b02b7caba69dd9185f334158fcf7f8bef00a6b3af6f8b9802ff840967",
+            "native_decisions": "45ac30bd387f71f53fcdb658a48361f4c584d39aeded165f7bfd47665bfa0426",
+            "native_events": "bd3661ab32b86134a9dd91156777936dd65f1062a6c19ee83cebd20743839c1f",
+            "state_chain": "bd668cd1c40914df0029f45a3470b06d416f5f50128071e80d333f7d225a3904",
+            "weak_events": "e7db76d0763bbc8ae72a11a1e144d3db130d55dfdd5a74978384be3f38786508"
+          },
+          "tcmo_sha256": "06bc1f7e66c47f17813a10b0f8016ab03f5bf38e7e28eb2be4c9cd5b4504cf3d"
+        },
+        "DJI_0221_2": {
+          "counts": {
+            "W0_committed": 1,
+            "W0_proposed": 1,
+            "W0_rejected": 0,
+            "eligible_tracks": 12,
+            "frames": 590,
+            "missing_confirmed_after_w0": 21,
+            "missing_ready_anchor": 9
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "b8f66f206ee717e5fd7d1f6c76589eb06fff1502ca142cd63daef3ea48a10328",
+            "native_decisions": "c193e487152f3a0d3da691b02cd58d48b30c9fe0c499f6352f6117bbaafd7a40",
+            "native_events": "04f3ead5d4d68d367b807240981c8eade371bb250a255fa29ca39e1128f98d6e",
+            "state_chain": "a1b11c2258f97bb98ce02a1ad551e4a5948ab46e88e96558c2f76b9143758c08",
+            "weak_events": "71b269f113d5e280c0a7f3cda9b57c78cc5089f1cac14da68ef483de6803684e"
+          },
+          "tcmo_sha256": "b77a501e6aec14b526be09df60bc0759088dc6cb171c44320072388b03db0355"
+        },
+        "DJI_0225_1": {
+          "counts": {
+            "W0_committed": 13,
+            "W0_proposed": 13,
+            "W0_rejected": 0,
+            "anchor_prior_reject": 1,
+            "eligible_tracks": 27,
+            "frames": 329,
+            "missing_confirmed_after_w0": 53,
+            "missing_ready_anchor": 25
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "2bb93a5aeb5525c46f1b9e3400c5c36ec80160fcbf5a783a649de4dea7f50920",
+            "native_decisions": "84502c20bc2d9d4d466f89afbe3f4ef7c08b4fedcd0d38e5884056705b69d3d7",
+            "native_events": "0c5ad41b0ff49a2a3e0a87eed6b3fca6391c9ee72f7cdfa5699d2787c4c2ab51",
+            "state_chain": "02308105fcd49a59a721d2d74c041a8714820d8c62e9f10fc5d2ac1a287e3867",
+            "weak_events": "a0d3339ca246206a6a14cc53b5eb9b12bc688f96a7be8eb3746c0ddd2e98699b"
+          },
+          "tcmo_sha256": "6fd3327f981afcbd723dc4385ec71c0b67616ac8d408baaecc9f1c19202b93a7"
+        },
+        "DJI_0237_2": {
+          "counts": {
+            "W0_committed": 7,
+            "W0_proposed": 7,
+            "W0_rejected": 0,
+            "eligible_tracks": 9,
+            "frames": 410,
+            "missing_confirmed_after_w0": 17,
+            "missing_ready_anchor": 8
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "514b9e65c5ad6a995aed998cc3db58d8412fca2d051642efc06ce08c456daca1",
+            "native_decisions": "1af1bc8205c8a7c5490793babe47089fab7d68bcadba5c9d8afe8b68a26e1348",
+            "native_events": "7746237b7a45e5a969bd2cc2f6b4a06205fb1f2db705a5bd8c2f6b01aebc4c32",
+            "state_chain": "e35f1ae55a3e4c37453b1909b2fc7693382fd4209e64376b4da9aefeb247000e",
+            "weak_events": "536e0c181869073f142ca48545bd56ffe0f254a5065f16242e34a8bff69a302b"
+          },
+          "tcmo_sha256": "c93969a14fbeff01e161ad329710b235483392a3da3a0c10c00757ef62390fe8"
+        },
+        "DJI_0255_1": {
+          "counts": {
+            "W0_committed": 1,
+            "W0_proposed": 1,
+            "W0_rejected": 0,
+            "eligible_tracks": 9,
+            "frames": 600,
+            "missing_confirmed_after_w0": 12,
+            "missing_ready_anchor": 3
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "abd3dc47f1c853cc1e8b96b5a9c7d7b1a65ea6fa7967ed945c0266210f503889",
+            "native_decisions": "40649a5f5a91093c9c58d04e127b1d5c9ba3abd123b657354c2d40ba48cfa09c",
+            "native_events": "a8d118b2fa0080455a5181710938ceb10779421e877daac32ae9ae2cad09dff1",
+            "state_chain": "d58272b24b5f1f1f6e5e12e907c9199eb347540a4156486ad70cd722b7ccff4a",
+            "weak_events": "e9893ebea0d6e6c394ab6bfb23ac1bca219d3819ba33665d176516a819a5094b"
+          },
+          "tcmo_sha256": "496eff971375571056df0664a06fe775e67b3e66d5db5ebafac0c82b77c5d04d"
+        },
+        "DJI_0257_2": {
+          "counts": {
+            "W0_committed": 2,
+            "W0_proposed": 2,
+            "W0_rejected": 0,
+            "anchor_prior_reject": 1,
+            "eligible_tracks": 9,
+            "frames": 590,
+            "missing_confirmed_after_w0": 22,
+            "missing_ready_anchor": 12
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "48a98fd0a19e8c5fc95cefbfec9d47168b2a37051b8b50b9020042ab65de37f4",
+            "native_decisions": "7efe52fd7e1d7ecc1e6fcba51286d3db1fe60dc0658f4e40e35838ff99cbfb31",
+            "native_events": "c5fcfc86fc4930f13cf1f7f85d54a1162de787dabc751ad627d8474f69ee96a3",
+            "state_chain": "ffae69f20f971461303b37990a868b1632a72a2aca4bc99a99e18abc4d5c2cd9",
+            "weak_events": "c7777401fa04fe1780ee93d224c2760b6ee78b62f7f2aa20f2226e498bdf916f"
+          },
+          "tcmo_sha256": "96d24618f67142645600332a0bc30f8b4197d6d5451c8fce19ee2ef3e4a9c4dd"
+        },
+        "DJI_0277_2": {
+          "counts": {
+            "W0_committed": 6,
+            "W0_proposed": 6,
+            "W0_rejected": 0,
+            "eligible_tracks": 8,
+            "frames": 366,
+            "missing_confirmed_after_w0": 16,
+            "missing_ready_anchor": 8
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "cbd52fd3dd6f298d2cea68ffca08f9bc9fadc63bd7a726e16656cb9bc8fea5c2",
+            "native_decisions": "a8a5225995b6048e52da6b348b0cbed9ae3faa8bfe9a39f722b45ddf0d6d4c55",
+            "native_events": "f50a88ae59c14a7d27c815bc75a09fa3659b944564fa1d9a691fed6af48030fe",
+            "state_chain": "b43d3c30be3001a08516422f24064b24f34b11e0ed1fa18323a2975a9dcdd9a3",
+            "weak_events": "c10e55c980f3d394b6d3d41db6e77d3ef3147b9f34bff4534405be22e79bcc30"
+          },
+          "tcmo_sha256": "0032c24c04ca4393be4c6b82d5c73185b820e0e5104309d2edd2e7dc3a4e9d92"
+        },
+        "DJI_0283_1": {
+          "counts": {
+            "W0_committed": 37,
+            "W0_proposed": 37,
+            "W0_rejected": 0,
+            "eligible_tracks": 32,
+            "frames": 450,
+            "missing_confirmed_after_w0": 56,
+            "missing_ready_anchor": 24
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "22cbb93c35fc8be959e089e84ebc3e50f55f089f4dac1e38fc6c57f279523cc3",
+            "native_decisions": "91d78361f73ccbf14fedab51ddfd6f080b672a845865b8dd576ec3f308d7dead",
+            "native_events": "b8fab3a1f6bc3cdb0267d3457630f61ccede0f75f8d776954bfad240269f9d94",
+            "state_chain": "b0a7054ca660a65d6bf2c836db2dadda1f724ee9df6e69f6a530bdf15eedf64d",
+            "weak_events": "36f5f82326365b8a6e24688d80a566fa554ebe4a91434aed53dbda2e0a4834b7"
+          },
+          "tcmo_sha256": "d9da4b612f7eb0647220781e67ffe986b148cc93089e023443bf8b99020b8857"
+        },
+        "DJI_0303_2": {
+          "counts": {
+            "W0_committed": 10,
+            "W0_proposed": 10,
+            "W0_rejected": 0,
+            "eligible_tracks": 31,
+            "frames": 577,
+            "missing_confirmed_after_w0": 56,
+            "missing_ready_anchor": 25
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "9530fe6bb15ed14941133cb09f22179a9f1407f2a476fa189731bd28d5bc6b27",
+            "native_decisions": "8442b36535623c4bcfd91d1ff70198c4a8bc0bbc63144181834194810061f7b3",
+            "native_events": "fac94e41aad2b3fbba77831863973c9c1b553c9e8bd2ed8cb555efead3105873",
+            "state_chain": "4d72c8cbf8272fc70504911844af72cb024849d984eab574f49ea7c700aaecab",
+            "weak_events": "9e6ec892e00736a02c86e771af4a8f33898730d24e10de01e3d29f337834abd1"
+          },
+          "tcmo_sha256": "5c00a1ad7ac0434969b3d3b4c9f1794cc9d8716c6420735b19a112d1cbb7e778"
+        },
+        "DJI_0307_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "eligible_tracks": 0,
+            "frames": 180
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "a8495a971dfabe97f68796b2b1e19001b7d353943aca30747461ca2d4833cb39",
+            "native_decisions": "6fba25a257240fee6b4c1ccc51aca1bb353641e2248ed358e1e85ad2b286e96e",
+            "native_events": "9d051fa8dc43f7ae95142ac9f3f1ab5473ba1b526059aa6b026a602b1a8893db",
+            "state_chain": "9999a53da44f570a198595a1d781c5479e4c9a8053d8399c8040d9776e3a8561",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "41dd5edb1b600fc81b7cd6b7528e87e857a985cbf5204c6751322d564350f44f"
+        },
+        "DJI_0309_4": {
+          "counts": {
+            "W0_committed": 15,
+            "W0_proposed": 15,
+            "W0_rejected": 0,
+            "anchor_prior_reject": 4,
+            "eligible_tracks": 26,
+            "frames": 603,
+            "missing_confirmed_after_w0": 66,
+            "missing_ready_anchor": 36
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "ed6a037118fea48d2d3294329cd58a0d3dc74a1fb0e07dc674fc782269002cb4",
+            "native_decisions": "527c02708093de491209f004ea1e269a02da25d840cda6f5e180d924a539781f",
+            "native_events": "cc4ec43088841a65d4895ce55069a814db6703357bd665329e7ee5d691810026",
+            "state_chain": "1f2660a572cd2104700f1b989d3f22c3daeb8d385c7d9500f270e4d82f224949",
+            "weak_events": "5493ad264eeefbde78a4a8e345403630ef4c5064c9cde8a2a29c524ac454d74c"
+          },
+          "tcmo_sha256": "27005738ecb6882c5a04b4da803ce28bd5b4f9f2742dbe9a0064e9d224e9f9b6"
+        },
+        "DJI_0325_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "eligible_tracks": 2,
+            "frames": 595,
+            "missing_confirmed_after_w0": 3,
+            "missing_ready_anchor": 1
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "f15cb6ea13a8002dad776275cb9b0d5fa0bb001c83844fc9f448ec87d231d142",
+            "native_decisions": "b099dc1fc55a124d381496103bcc567f8a8a6340df0b56a9edcbbf79e906a713",
+            "native_events": "37079655755dc5ad5705b4d589a662478b28c681d23242cf7f36c6cb6ec05c20",
+            "state_chain": "65c64d374777f466e257b5f425ef48edb1849a707fafdc52568dcdf31be643d5",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "a284dfc74033f05ca572ba3f41eb857702504d9fd2a75c6af0e111ad954ff921"
+        },
+        "DJI_0327_3": {
+          "counts": {
+            "W0_committed": 168,
+            "W0_proposed": 168,
+            "W0_rejected": 0,
+            "eligible_tracks": 60,
+            "frames": 390,
+            "missing_confirmed_after_w0": 208,
+            "missing_ready_anchor": 148
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "a59feb5bfa7e772677e6b1f5344b527962bf51fecd41dba542c7dede33580e09",
+            "native_decisions": "edbb4444db2f94fbafa5932b3bfeb6d0e5f88da72d1d92e60cefb29f3782fb83",
+            "native_events": "c30186e94fb5f6d98b2633ac1c800d279a53f443c292a9c3ec515b6a610a7830",
+            "state_chain": "a6602226826bbd6d51923fa1c6d5924a63dcf0bef24268b647b1ad3b232994fc",
+            "weak_events": "de00f6cb13aa62ce01a21a87eed1f43af01e550b6eaf6507e829d656018548f9"
+          },
+          "tcmo_sha256": "1628087431946c8b5821013375dba27c6007fd877ca3e1ef14602ef877711177"
+        },
+        "DJI_0339_2": {
+          "counts": {
+            "W0_committed": 14,
+            "W0_proposed": 14,
+            "W0_rejected": 0,
+            "eligible_tracks": 14,
+            "frames": 600,
+            "missing_confirmed_after_w0": 32,
+            "missing_ready_anchor": 18
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "52d4d7d06139fa1b64f3da8ec64ee2971fda9f9848e1dd4c484dd7c374f06307",
+            "native_decisions": "2e2e7d3f6847386ff39888e10a58a5d0c66fc4388c9c527a7f62861d91b9d310",
+            "native_events": "0fa0090d3fecf7eda7e0c5e219cb21805da3bd0e2e79afbdf927e8e1947ba687",
+            "state_chain": "90ab2467e9c1638d2004c279ca847aa218523c78efa19dc47b53960a7050d167",
+            "weak_events": "3fab20c0f76ec267811b49419deb3378e26dca31499d0553c42528e4768509d4"
+          },
+          "tcmo_sha256": "bdbce30ea753e934817fc9bd5cea8ab91ae1fdbb2002899b3f847780302c9889"
+        },
+        "DJI_0345_2": {
+          "counts": {
+            "W0_committed": 12,
+            "W0_proposed": 12,
+            "W0_rejected": 0,
+            "eligible_tracks": 10,
+            "frames": 600,
+            "missing_confirmed_after_w0": 20,
+            "missing_ready_anchor": 10
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "12bdb4b5f9094013f3ed85fb09eaaea162c9e88500120f98810a3afcaee80622",
+            "native_decisions": "ce45a0fda468987d150e867cad40400e4053a821b1a33429103052156d32ca66",
+            "native_events": "599b97b57ed28b663ed9ff6c1f30023986e7b720f54dc1a2c84343c83eb35f58",
+            "state_chain": "660397cc2fd82f3d24dbf9a142d1b5cad3ff1c082c6b0384f33d3389eb62754f",
+            "weak_events": "255a61ce59957f7e531b3ae2a8661ea59907d94f3e6964b7c743cfe954abe8fa"
+          },
+          "tcmo_sha256": "23176c82565050fcbc891634bada68c317f73fb4018c8b026a7586d7da668357"
+        }
+      },
+      "sequences": 30,
+      "totals": {
+        "W0_committed": 730,
+        "W0_proposed": 730,
+        "W0_rejected": 0,
+        "anchor_prior_reject": 28,
+        "eligible_tracks": 1008,
+        "frames": 12590,
+        "missing_confirmed_after_w0": 1960,
+        "missing_ready_anchor": 924
+      }
+    },
+    "M1": {
+      "five_stream_parity": false,
+      "frames": 12590,
+      "protocol_sha256": "119b480b8b8d48e1985a66e7e9b215f63209edb1a799a9f6fd7502d008b04989",
+      "sequence": {
+        "DJI_0028_3": {
+          "counts": {
+            "W0_committed": 20,
+            "W0_proposed": 20,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_V": 5,
+            "eligible_tracks": 31,
+            "feasible_edges": 5,
+            "frames": 570,
+            "geometry_reject": 208,
+            "groups": 266,
+            "missing_confirmed_after_w0": 64,
+            "missing_ready_anchor": 33,
+            "mixed_groups": 0,
+            "near_owner_reject": 68,
+            "proposed_V": 5,
+            "q_reject": 22,
+            "source_rows_V": 5510,
+            "top5_excluded": 0
+          },
+          "first_commit": 168,
+          "hashes": {
+            "mot": "eec076be26462a10b2082264c78c89739716470d9541f459527e991137de4aa0",
+            "native_decisions": "0d6ecf20d47f28b58790026d8ae0ca050f7aba09dee071ca1299d88db4bab623",
+            "native_events": "dee7c6b52b193330463898a7fb387b1a509ffe41494ead4f61de788bec2443b5",
+            "state_chain": "e41ee6cc0d305043510ab264339e9294926284eb80c9b3176b3e087cc594165a",
+            "weak_events": "c2797eb7ef8d42348e470f64ef9d4a6505cb43ae44024e15c5d17b82699d1d8b"
+          },
+          "tcmo_sha256": "df99c67b6bfdf9fabfb6fe371a0701377a60e399477c341a8a2420144777c1bb"
+        },
+        "DJI_0030_2": {
+          "counts": {
+            "W0_committed": 10,
+            "W0_proposed": 10,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 1,
+            "assignment_tie": 0,
+            "eligible_tracks": 10,
+            "feasible_edges": 0,
+            "frames": 590,
+            "geometry_reject": 46,
+            "groups": 51,
+            "missing_confirmed_after_w0": 26,
+            "missing_ready_anchor": 15,
+            "mixed_groups": 0,
+            "near_owner_reject": 1,
+            "q_reject": 11,
+            "source_rows_V": 3381,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "381b8bf4ce6255b349d32d3fe8cda3880001a7a89d98f8ce791d8536a93854e1",
+            "native_decisions": "8cef7b33ef368df26feb4ba8b50d51330a58206c3896de2ce76faa48a007e353",
+            "native_events": "582e35bd22b05981f93c67d2d3c4276ef0455e6a891ac8ee7e7f0b7b3d30b34f",
+            "state_chain": "491a0a65ae7f4775ac8d85fb2b7cb9f4977936886abe945a006fb2999e74ab39",
+            "weak_events": "b3df03e36be27858fcc81eaf0ddf65f001f3c8ad208deea71f4744ef3b18d990"
+          },
+          "tcmo_sha256": "3c2da471cd8512d79c8b58439207d2a3700d04fdf41550e329459f3a674a8786"
+        },
+        "DJI_0032_3": {
+          "counts": {
+            "W0_committed": 9,
+            "W0_proposed": 9,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 4,
+            "assignment_tie": 0,
+            "committed_V": 7,
+            "cost_reject": 2,
+            "eligible_tracks": 53,
+            "feasible_edges": 7,
+            "frames": 290,
+            "geometry_reject": 521,
+            "groups": 756,
+            "missing_confirmed_after_w0": 92,
+            "missing_ready_anchor": 35,
+            "mixed_groups": 0,
+            "near_owner_reject": 162,
+            "proposed_V": 7,
+            "q_reject": 209,
+            "source_rows_V": 4834,
+            "top5_excluded": 0
+          },
+          "first_commit": 90,
+          "hashes": {
+            "mot": "7c990d6f3c56d04abdcb1570caec5e9fa12523948bf8da301bb7511cc6003c47",
+            "native_decisions": "58e20dadb4efe47809b752f8d175aac388d55d67b377c0ae4389a47fbdc4f0c6",
+            "native_events": "e8c1b8c207f224cb3ec3ccfcfbc01ff0f1a80c2066e886739ac91c16ff51528e",
+            "state_chain": "b6bf2234e4434244d97b822a199e950209237cf51f5a48d513f8fa182a581cf2",
+            "weak_events": "f42c591f4af70670ab78032bffc04cf69c8a99c0810bcb1005c94b0a9b43d9e8"
+          },
+          "tcmo_sha256": "0b1f25a4862a2d7f98bcff160d534ee5a1dd6c486409f91e77c7b72315c5e1ef"
+        },
+        "DJI_0049_2": {
+          "counts": {
+            "W0_committed": 5,
+            "W0_proposed": 5,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_V": 2,
+            "eligible_tracks": 3,
+            "feasible_edges": 2,
+            "frames": 90,
+            "geometry_reject": 5,
+            "groups": 11,
+            "missing_confirmed_after_w0": 9,
+            "missing_ready_anchor": 6,
+            "mixed_groups": 0,
+            "proposed_V": 2,
+            "q_reject": 4,
+            "source_rows_V": 375,
+            "top5_excluded": 0
+          },
+          "first_commit": 36,
+          "hashes": {
+            "mot": "6e40a5c0bd6e43780f4e31c71fe02eb302928b6be103af1473a10f9ccf2c88be",
+            "native_decisions": "cab6d36eb3e60d5fb7582fe127c6313c1f00000ede147a4a17e633dbcc5dc24c",
+            "native_events": "952c683f6b3683ccc9d57bb638443182149158e2562c104421a59641b0112baf",
+            "state_chain": "13d75188429469fe6ccad1bdc4fe1a4d9db41a876d70f7ec29e8a413e2da6a4f",
+            "weak_events": "39482d38d18550884ce3f790d49f3a7f3421a666519a92105bcb331e84fd6b96"
+          },
+          "tcmo_sha256": "2e7bb697e29f1a7e8a7de948d03dee477bc9a6a36bc69ed452464b564e17dc9d"
+        },
+        "DJI_0051_2": {
+          "counts": {
+            "W0_committed": 6,
+            "W0_proposed": 6,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 3,
+            "assignment_tie": 0,
+            "committed_V": 1,
+            "eligible_tracks": 8,
+            "feasible_edges": 1,
+            "frames": 580,
+            "geometry_reject": 3,
+            "groups": 15,
+            "missing_confirmed_after_w0": 37,
+            "missing_ready_anchor": 26,
+            "mixed_groups": 0,
+            "near_owner_reject": 8,
+            "proposed_V": 1,
+            "q_reject": 3,
+            "source_rows_V": 1368,
+            "top5_excluded": 0
+          },
+          "first_commit": 563,
+          "hashes": {
+            "mot": "04d74ba6016e62b35092cee12c2aca586b93daf073ccc1420234850084fc3a49",
+            "native_decisions": "d04aa3800d06e0ba7abcec1a49da6fcd2e34862ca89565c55d30e9f13bb64f05",
+            "native_events": "bad3c51f9d3bddf47ed9f2366c0ed171610e83c98f8d61663c5b8ef24f9337c4",
+            "state_chain": "5fc93f433314940575faa04ecc11f40106f8ee2b34cc6345a776e0f659591b10",
+            "weak_events": "efabda2fe1aff075e8d824e4b50a07568e2ca2dbd255ca48601f7cffb8f99ef9"
+          },
+          "tcmo_sha256": "ca0746ca19d9dfef610dcce98e461bda2d0509d86701484d55f3db531cdc5494"
+        },
+        "DJI_0061_2": {
+          "counts": {
+            "W0_committed": 156,
+            "W0_proposed": 156,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 7,
+            "assignment_tie": 0,
+            "committed_V": 115,
+            "cost_reject": 14,
+            "eligible_tracks": 439,
+            "feasible_edges": 139,
+            "frames": 240,
+            "geometry_reject": 31341,
+            "groups": 19040,
+            "missing_confirmed_after_w0": 736,
+            "missing_ready_anchor": 290,
+            "mixed_groups": 0,
+            "near_owner_reject": 1305,
+            "proposed_V": 116,
+            "q_reject": 9459,
+            "rejected_finalization_V": 1,
+            "source_rows_V": 23150,
+            "top5_excluded": 0
+          },
+          "first_commit": 3,
+          "hashes": {
+            "mot": "ad1b2c48507139110081abacbbdc5ab503d2377167468381ac18bde4f53f8c61",
+            "native_decisions": "529352f6e555552ee4b61f62a229b6c7c94f80a57a97cfc4948260b7a2e2e848",
+            "native_events": "1d9e80ecdbbebae75ae132b07c217482eb019a73f32dad4e0be23fe5f80b1a43",
+            "state_chain": "614a5d52e7539f3900afa51a7a74ed630c28f9309a948d8c1fc47923ad4cf59a",
+            "weak_events": "ce1ae82e812e4adee7cf6e8ad1dfd563ffbc12da95a440ca1e815bedd3003a79"
+          },
+          "tcmo_sha256": "ab14848dfbeeaa4d7654d052fd31bac08dd0ed6a6c4453a48eb400e05db37d11"
+        },
+        "DJI_0073_3": {
+          "counts": {
+            "W0_committed": 76,
+            "W0_proposed": 76,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_V": 14,
+            "cost_reject": 2,
+            "eligible_tracks": 75,
+            "feasible_edges": 14,
+            "frames": 360,
+            "geometry_reject": 2389,
+            "groups": 3087,
+            "missing_confirmed_after_w0": 172,
+            "missing_ready_anchor": 97,
+            "mixed_groups": 0,
+            "near_owner_reject": 592,
+            "proposed_V": 14,
+            "q_reject": 470,
+            "source_rows_V": 16571,
+            "top5_excluded": 0
+          },
+          "first_commit": 32,
+          "hashes": {
+            "mot": "066f86764b6ec7b4e91f792f863b1265a6abe6b7d6bb3efa86a4ff033d4fe9a6",
+            "native_decisions": "56099615b30b424ab5db2dbdb5907a9012cc3d805383ef94922454073249c0b0",
+            "native_events": "5cd15298d3ab62565b88f606c09a7c72918a81a68a2bcdc2d948ff41496ac99b",
+            "state_chain": "dbe6190f0f58f1d7976b90ec4216cca757a5c12b7d1ea825156a9b508505dbd6",
+            "weak_events": "56e17a1b8221a062f504ac3ea38e31f85b6420b987055893b29528bf9210a9c9"
+          },
+          "tcmo_sha256": "8ff88ec7a2abb639cd904af8862126b24c13cf290adbdcfdca15a37f6203c104"
+        },
+        "DJI_0109_1": {
+          "counts": {
+            "W0_committed": 2,
+            "W0_proposed": 2,
+            "W0_rejected": 0,
+            "eligible_tracks": 0,
+            "frames": 90,
+            "missing_confirmed_after_w0": 2,
+            "missing_ready_anchor": 2,
+            "source_rows_V": 373
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "5f28c041297fb932f1da030f003c409f7f6d564ad3743eaaeb412472b520f132",
+            "native_decisions": "054a8435890d1d1adbcb6d3e14aa948d11c023da6d72ff6f3cb597d9f28765a9",
+            "native_events": "c8f0c77739f210d2fb32e3bbc010fa174aeba5f77ba868b4076b493814a5f8f4",
+            "state_chain": "d851dbda34257b286199ddb9fbc88b33f059a308e4cb3d6f749cca95072da4a9",
+            "weak_events": "79e4e37b7d385411901993a759e88ff18bb22f5bfa728598ca931ad8393cc209"
+          },
+          "tcmo_sha256": "1edd9d84d54072c65636ccef7359d9a6916026f786fbdd73e91589c305ac4c05"
+        },
+        "DJI_0119_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "eligible_tracks": 0,
+            "frames": 180,
+            "source_rows_V": 242
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "6d10856ef08245e31a0d44433a903f27329d223e507d25eab44568a9ff683ced",
+            "native_decisions": "fee4462f810f93c1b79713bbb71963549ddbf9fc117be4acb2a8fc5359484c8d",
+            "native_events": "0f6821f1463d69cb09ac7fe52d812b7967c55fce04bd46bda526fb33f5a26f95",
+            "state_chain": "b1611301ab17d8419d7f75acc9ab7458b9a4140cf100547776fbf1cd787c2b72",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "7aa9e54699e6b59de488139407a304936a4b23cd567d69b4a96aa64f1059326a"
+        },
+        "DJI_0129_2": {
+          "counts": {
+            "W0_committed": 8,
+            "W0_proposed": 8,
+            "W0_rejected": 0,
+            "eligible_tracks": 2,
+            "frames": 590,
+            "missing_confirmed_after_w0": 5,
+            "missing_ready_anchor": 3,
+            "source_rows_V": 759
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "a251b851a199dac14f9019b2029620129b274a8021b676b69b9c58b0ec464a1f",
+            "native_decisions": "c003215490feacc38d07e43db870d8c22cc407bcb70e83d20fb20887ee6df408",
+            "native_events": "289c50c6f2b2ddd65ed16839468bacbe4ec3425b94eea0dfbf127ed28c84267b",
+            "state_chain": "7d93cb8975b50cd3307f5a1d2275cff10c126ab63e1a39dc951fe4592c6d5890",
+            "weak_events": "c0823e1e5668597a532404368479488ce30db0f325e4d51493e5a5a59fd94338"
+          },
+          "tcmo_sha256": "d94c5c16437be539cde1e344e116674a2285ecca167c04991a5334d214cfe2db"
+        },
+        "DJI_0141_2": {
+          "counts": {
+            "W0_committed": 74,
+            "W0_proposed": 74,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_V": 14,
+            "eligible_tracks": 39,
+            "feasible_edges": 14,
+            "frames": 410,
+            "geometry_reject": 2093,
+            "groups": 2188,
+            "missing_confirmed_after_w0": 104,
+            "missing_ready_anchor": 65,
+            "mixed_groups": 0,
+            "near_owner_reject": 168,
+            "proposed_V": 14,
+            "q_reject": 691,
+            "source_rows_V": 30305,
+            "top5_excluded": 0
+          },
+          "first_commit": 80,
+          "hashes": {
+            "mot": "ddecda3a9fb40f72ec826a65c523371262b620d9a1c051c685004f3bda770aa5",
+            "native_decisions": "838686263e39137073c33e2d6ff96794e9c69c926e4e8982fe739977af84a7c9",
+            "native_events": "c3616b434c66aaae038fe6a6ddd5c23660cc8d39b8c65745a7b27b581af31f46",
+            "state_chain": "2dd139860f4af8caa7937208fd812b8588eaaf5ef019ddee4915fc667a00bafd",
+            "weak_events": "4e2c54c81ace682857d0f71758cd6cc5105f85186b5faf3144bf84f3d795046f"
+          },
+          "tcmo_sha256": "9ac94e28e060ead4334b1bf6df3c10f7ee56e3367d9c8c1bffe4c7719d86f75f"
+        },
+        "DJI_0155_2": {
+          "counts": {
+            "W0_committed": 2,
+            "W0_proposed": 2,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_V": 1,
+            "cost_reject": 1,
+            "eligible_tracks": 7,
+            "feasible_edges": 1,
+            "frames": 410,
+            "geometry_reject": 8,
+            "groups": 21,
+            "missing_confirmed_after_w0": 11,
+            "missing_ready_anchor": 4,
+            "mixed_groups": 0,
+            "proposed_V": 1,
+            "q_reject": 11,
+            "source_rows_V": 1383,
+            "top5_excluded": 0
+          },
+          "first_commit": 256,
+          "hashes": {
+            "mot": "c81d5b505595258156c31c35558739014f35e2bf1e6c89901adb3aa7cef115f5",
+            "native_decisions": "1034f7b3db5f52a841993ed470f264357b8d37c8ddb2db5c6cf0428a75edf553",
+            "native_events": "36c11346ac1c2c52beba57fc881a9158f7c9762bb574ec2fd4461034044f6751",
+            "state_chain": "41852e74af0a44879edd8879e393cd43e38de8fd7cfb4727b448a8e438265125",
+            "weak_events": "4f81a9b8805ad7eafaf77e30ccaa39b5cec1f3d329ddff6a875d7caf734f73b9"
+          },
+          "tcmo_sha256": "368ea6fd974a20d39167553dcdbe273b18820c84a3a0b4d6f0c94766d67512e7"
+        },
+        "DJI_0159_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 1,
+            "assignment_tie": 0,
+            "eligible_tracks": 2,
+            "feasible_edges": 0,
+            "frames": 250,
+            "geometry_reject": 2,
+            "groups": 2,
+            "missing_confirmed_after_w0": 12,
+            "missing_ready_anchor": 9,
+            "mixed_groups": 0,
+            "source_rows_V": 223,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "f7e7fafe5345a8161e13f6b9a1574fe11e44c59f5deee79d20844ca260e2bd63",
+            "native_decisions": "b46a39d66c282ae141368de148eb74caead7f334431e9eac5a78b3cea8317561",
+            "native_events": "37d187891fdc830e1b92e797da2efa682164629cef1c2b5c14d6ea3b7bf72cfe",
+            "state_chain": "274b996d33bfc1513a4b3c4cee25df77626c78fdda05ed79bc8629da71e01e10",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "0f50a12ddd0c24059a3ebdc098f4b423a10d2307bda82ad27997e643fcf5e4ce"
+        },
+        "DJI_0169_3": {
+          "counts": {
+            "W0_committed": 23,
+            "W0_proposed": 23,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_V": 8,
+            "eligible_tracks": 34,
+            "feasible_edges": 8,
+            "frames": 290,
+            "geometry_reject": 426,
+            "groups": 566,
+            "missing_confirmed_after_w0": 67,
+            "missing_ready_anchor": 33,
+            "mixed_groups": 0,
+            "near_owner_reject": 106,
+            "proposed_V": 8,
+            "q_reject": 109,
+            "source_rows_V": 5681,
+            "top5_excluded": 0
+          },
+          "first_commit": 12,
+          "hashes": {
+            "mot": "3d8298c8c1e86a8214e48c5a0cb05ef616bbbadabf35f472a187b16a2585a722",
+            "native_decisions": "69e8ccf1317851107989ddb64c9e3bab3d53a3b2264b56ea74a6e371e00925b5",
+            "native_events": "f506ecfa12ddcdd64ba05eda67251971e9b56d42fbdc956b42f0287811e2360c",
+            "state_chain": "48b5d930e2fea9bc8583eb3155b6dd366303f66f423cc8354cbeb936bf18857d",
+            "weak_events": "1d20ace3d5ca7920a552078088e1ccb7d51106133f6fa5db843eab8474890196"
+          },
+          "tcmo_sha256": "0e8f9ed5dcd5858db74f216097f31baa4341d8fd8a02b66ab39222675b78c2bb"
+        },
+        "DJI_0173_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 4,
+            "assignment_tie": 0,
+            "committed_V": 1,
+            "eligible_tracks": 10,
+            "feasible_edges": 1,
+            "frames": 450,
+            "geometry_reject": 7,
+            "groups": 14,
+            "missing_confirmed_after_w0": 36,
+            "missing_ready_anchor": 22,
+            "mixed_groups": 0,
+            "near_owner_reject": 1,
+            "proposed_V": 1,
+            "q_reject": 5,
+            "source_rows_V": 445,
+            "top5_excluded": 0
+          },
+          "first_commit": 446,
+          "hashes": {
+            "mot": "0cdfcfeb2b9a2634bdbbbc9dc5dec89586089c25645b8d4e3fc1dc6032074f91",
+            "native_decisions": "4d01714e87e5307d64be59d5681a966ed1f15b6449bac1c1901185b4da08c1cd",
+            "native_events": "0d90f65b50c4e515411ef4762882079726dd41adb9c0cb8ee1520bc4a1fc8587",
+            "state_chain": "ac0d32f8717948decede4aef5ac3f385d6d05732e564758d0cf52c1f059ca629",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "3b074b8dde9df9617c06d084dadff5dd48a721f13774c95540fb48bd045495d5"
+        },
+        "DJI_0181_3": {
+          "counts": {
+            "W0_committed": 58,
+            "W0_proposed": 58,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 5,
+            "assignment_tie": 0,
+            "committed_V": 6,
+            "cost_reject": 1,
+            "eligible_tracks": 39,
+            "feasible_edges": 8,
+            "frames": 320,
+            "geometry_reject": 571,
+            "groups": 811,
+            "missing_confirmed_after_w0": 107,
+            "missing_ready_anchor": 63,
+            "mixed_groups": 0,
+            "near_owner_reject": 116,
+            "proposed_V": 6,
+            "q_reject": 138,
+            "source_rows_V": 7080,
+            "top5_excluded": 0
+          },
+          "first_commit": 22,
+          "hashes": {
+            "mot": "f1cd9d70134b8be242b2bfa5af9d607fe1aeeb5464400bb32ce9f941b58a7287",
+            "native_decisions": "278661dea543a925b07d515dd0560e197cb19de22f09dfcb6018d383e9b6501d",
+            "native_events": "b89e45ae0cdc529decef4b96d5863893e2afa6d39b9500469482ec0d79d525cd",
+            "state_chain": "7e4fa6676ba6f80ce260e7cbdbc6577459b96c0edaebd248dea24c69069deeb8",
+            "weak_events": "0ffb93e0e6cdec9d79071afcc257f16a90bbe692bf4aa9bdd36bc31f1d6f720d"
+          },
+          "tcmo_sha256": "b03b7bdeec4d9aa0f075549f5faf770ba522265ef84341d9b847082dd25da24f"
+        },
+        "DJI_0221_2": {
+          "counts": {
+            "W0_committed": 1,
+            "W0_proposed": 1,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "cost_reject": 1,
+            "eligible_tracks": 12,
+            "feasible_edges": 0,
+            "frames": 590,
+            "geometry_reject": 6,
+            "groups": 19,
+            "missing_confirmed_after_w0": 21,
+            "missing_ready_anchor": 9,
+            "mixed_groups": 0,
+            "q_reject": 12,
+            "source_rows_V": 884,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "b8f66f206ee717e5fd7d1f6c76589eb06fff1502ca142cd63daef3ea48a10328",
+            "native_decisions": "c193e487152f3a0d3da691b02cd58d48b30c9fe0c499f6352f6117bbaafd7a40",
+            "native_events": "04f3ead5d4d68d367b807240981c8eade371bb250a255fa29ca39e1128f98d6e",
+            "state_chain": "a1b11c2258f97bb98ce02a1ad551e4a5948ab46e88e96558c2f76b9143758c08",
+            "weak_events": "71b269f113d5e280c0a7f3cda9b57c78cc5089f1cac14da68ef483de6803684e"
+          },
+          "tcmo_sha256": "40b919371a0e6ea878ecae60fe82c0278795009bd461d8a585ecc7055581fa82"
+        },
+        "DJI_0225_1": {
+          "counts": {
+            "W0_committed": 13,
+            "W0_proposed": 13,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 1,
+            "assignment_tie": 0,
+            "committed_V": 7,
+            "cost_reject": 1,
+            "eligible_tracks": 27,
+            "feasible_edges": 10,
+            "frames": 329,
+            "geometry_reject": 356,
+            "groups": 443,
+            "missing_confirmed_after_w0": 59,
+            "missing_ready_anchor": 31,
+            "mixed_groups": 0,
+            "near_owner_reject": 25,
+            "proposed_V": 7,
+            "q_reject": 84,
+            "source_rows_V": 5069,
+            "top5_excluded": 0
+          },
+          "first_commit": 42,
+          "hashes": {
+            "mot": "35b4bf32636afefdc6d1377908ffbbe035d3e69823daf5bd081b70c87a83fc85",
+            "native_decisions": "1fb38cbd46cfc3572bb1d710584c8e483bdc356af4b33668d70b70149da326ed",
+            "native_events": "4e338b805661624756016d1f463782f54db36d78eae60f439cf23e25df1400e8",
+            "state_chain": "fc33ec9ab10b77f1cdf4fc08fb9f367bfde07bc71ea053319b2bfcb5105dc290",
+            "weak_events": "dcf2d6ac3b709f5fabf183f53cd87d59945d3fc7cb3c7e4c5bacd13e13674a27"
+          },
+          "tcmo_sha256": "7df1a4cac53bcd3fd8fb9168ddefa4db8d999a3c6e0f72f25a71132254d7754e"
+        },
+        "DJI_0237_2": {
+          "counts": {
+            "W0_committed": 7,
+            "W0_proposed": 7,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_V": 3,
+            "eligible_tracks": 9,
+            "feasible_edges": 3,
+            "frames": 410,
+            "geometry_reject": 15,
+            "groups": 28,
+            "missing_confirmed_after_w0": 20,
+            "missing_ready_anchor": 11,
+            "mixed_groups": 0,
+            "near_owner_reject": 4,
+            "proposed_V": 3,
+            "q_reject": 6,
+            "source_rows_V": 1010,
+            "top5_excluded": 0
+          },
+          "first_commit": 58,
+          "hashes": {
+            "mot": "94b1a9cd07a28de882e180a39b7d2685a56002bf1c6110247bb39b16543dace9",
+            "native_decisions": "94fef5321c87c40406518790212fba9b49e2fe69390c477f55e345a57e3a2cde",
+            "native_events": "28db635634860c2ba2dd7310fd2c4d7f8bd887056232296deb60a59156e19920",
+            "state_chain": "0fc998d749308f8e98b79f5dae581c1f15ab1c1e98c83d5578017393b2782b7a",
+            "weak_events": "c61ae2c5e05645ab075aaa5db936638b9d54e2e2089a7ea5ff14f07c5ab6b719"
+          },
+          "tcmo_sha256": "2192c657bfaef77d2978997d9be18646521fd24143536dfd8042f949e6b74347"
+        },
+        "DJI_0255_1": {
+          "counts": {
+            "W0_committed": 1,
+            "W0_proposed": 1,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "eligible_tracks": 9,
+            "feasible_edges": 0,
+            "frames": 600,
+            "geometry_reject": 10,
+            "groups": 12,
+            "missing_confirmed_after_w0": 12,
+            "missing_ready_anchor": 3,
+            "mixed_groups": 0,
+            "q_reject": 2,
+            "source_rows_V": 780,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "abd3dc47f1c853cc1e8b96b5a9c7d7b1a65ea6fa7967ed945c0266210f503889",
+            "native_decisions": "40649a5f5a91093c9c58d04e127b1d5c9ba3abd123b657354c2d40ba48cfa09c",
+            "native_events": "a8d118b2fa0080455a5181710938ceb10779421e877daac32ae9ae2cad09dff1",
+            "state_chain": "d58272b24b5f1f1f6e5e12e907c9199eb347540a4156486ad70cd722b7ccff4a",
+            "weak_events": "e9893ebea0d6e6c394ab6bfb23ac1bca219d3819ba33665d176516a819a5094b"
+          },
+          "tcmo_sha256": "3b5ad6618e1d0357b1545b27f914009bda1c7963fda7e9b7257851b088a6ec88"
+        },
+        "DJI_0257_2": {
+          "counts": {
+            "W0_committed": 2,
+            "W0_proposed": 2,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 1,
+            "assignment_tie": 0,
+            "committed_V": 2,
+            "eligible_tracks": 9,
+            "feasible_edges": 2,
+            "frames": 590,
+            "geometry_reject": 9,
+            "groups": 20,
+            "missing_confirmed_after_w0": 23,
+            "missing_ready_anchor": 13,
+            "mixed_groups": 0,
+            "near_owner_reject": 4,
+            "proposed_V": 2,
+            "q_reject": 5,
+            "source_rows_V": 1121,
+            "top5_excluded": 0
+          },
+          "first_commit": 48,
+          "hashes": {
+            "mot": "90060db9304dcdc2498b41564f0a005bd38d72cd8873835a30a227bcfb035d75",
+            "native_decisions": "e90830721549eaea4fee0efa5a52af265618a0dbfd559007bfc6c9165b0ef6d8",
+            "native_events": "5a172e39c8900273167ac99df4767af2e20998f40071e37bdc054a2338afa5b1",
+            "state_chain": "228895bfda31f4add396d0827e1e008570d960afca98a0f2702ce726beafcc8d",
+            "weak_events": "8c4c89563cfcafddd270d8c724e2b6acaba6c39373ed63b2c6ad017ba0c70999"
+          },
+          "tcmo_sha256": "6a6205c7431f79f01dd742fa46e05930fba927838405d9e5d30a2a7d312c94a1"
+        },
+        "DJI_0277_2": {
+          "counts": {
+            "W0_committed": 6,
+            "W0_proposed": 6,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "eligible_tracks": 8,
+            "feasible_edges": 0,
+            "frames": 366,
+            "geometry_reject": 17,
+            "groups": 10,
+            "missing_confirmed_after_w0": 16,
+            "missing_ready_anchor": 8,
+            "mixed_groups": 0,
+            "near_owner_reject": 2,
+            "source_rows_V": 965,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "cbd52fd3dd6f298d2cea68ffca08f9bc9fadc63bd7a726e16656cb9bc8fea5c2",
+            "native_decisions": "a8a5225995b6048e52da6b348b0cbed9ae3faa8bfe9a39f722b45ddf0d6d4c55",
+            "native_events": "f50a88ae59c14a7d27c815bc75a09fa3659b944564fa1d9a691fed6af48030fe",
+            "state_chain": "b43d3c30be3001a08516422f24064b24f34b11e0ed1fa18323a2975a9dcdd9a3",
+            "weak_events": "c10e55c980f3d394b6d3d41db6e77d3ef3147b9f34bff4534405be22e79bcc30"
+          },
+          "tcmo_sha256": "c346897ef30d32d521687be2100a97e7e30cd2f64a92dfbbe5fd2a805ab51ba6"
+        },
+        "DJI_0283_1": {
+          "counts": {
+            "W0_committed": 37,
+            "W0_proposed": 37,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_V": 7,
+            "cost_reject": 1,
+            "eligible_tracks": 32,
+            "feasible_edges": 7,
+            "frames": 450,
+            "geometry_reject": 289,
+            "groups": 459,
+            "missing_confirmed_after_w0": 61,
+            "missing_ready_anchor": 29,
+            "mixed_groups": 0,
+            "near_owner_reject": 78,
+            "proposed_V": 7,
+            "q_reject": 135,
+            "source_rows_V": 6982,
+            "top5_excluded": 0
+          },
+          "first_commit": 67,
+          "hashes": {
+            "mot": "2006cd3c8b6c9ddc2ba2aebb950c0f732f69a932b02264058a1982a29abd0130",
+            "native_decisions": "cb85991081d29f87a53a6d8b1352d15def681a18fef0fd559cfb108080219804",
+            "native_events": "45b9e4996b850598162b1ad458d89e1699f69578897e9b3bce8b3c369ebf6313",
+            "state_chain": "24e9ef70000d9d292306208db38194e3dc755abeab03a4bfcf02a3d217e08b8b",
+            "weak_events": "8a3a5ff9e34245b3c66a1aca798a2b7ea40c73c46a7be56b7c45684467568a69"
+          },
+          "tcmo_sha256": "389e60ab5013b43aefe8615a24975cf10c9f9a0634d62ebc25cb7ac0dfb6747f"
+        },
+        "DJI_0303_2": {
+          "counts": {
+            "W0_committed": 10,
+            "W0_proposed": 10,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_V": 7,
+            "cost_reject": 3,
+            "eligible_tracks": 33,
+            "feasible_edges": 8,
+            "frames": 577,
+            "geometry_reject": 61,
+            "groups": 109,
+            "missing_confirmed_after_w0": 62,
+            "missing_ready_anchor": 29,
+            "mixed_groups": 0,
+            "near_owner_reject": 3,
+            "proposed_V": 7,
+            "q_reject": 38,
+            "source_rows_V": 2408,
+            "top5_excluded": 0
+          },
+          "first_commit": 43,
+          "hashes": {
+            "mot": "2c157db19a5552b62f8178890cf2838969e07cde1cfd122440a48f5ed8423988",
+            "native_decisions": "3abfd8e680f29bb7c88f0d8df7914987a15737003c993d6ced65959b28d2c637",
+            "native_events": "a7e8cdb833981c6a5b2caaecd3ed293f5a81fd1e583233bc5ae2eb06f3473692",
+            "state_chain": "4e931e2f572700b77d7cb95605e96da5bcd2a9e773784f870264988fb2954d18",
+            "weak_events": "1bff3755b2b40f5b49cd2303c6ad90f27336a8af12519d8085958d9c83e21b3a"
+          },
+          "tcmo_sha256": "db0053df7517fad0c86aad294986bd1955b8769b7c562f7942a0ef31abe0fa7e"
+        },
+        "DJI_0307_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "eligible_tracks": 0,
+            "frames": 180,
+            "source_rows_V": 44
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "a8495a971dfabe97f68796b2b1e19001b7d353943aca30747461ca2d4833cb39",
+            "native_decisions": "6fba25a257240fee6b4c1ccc51aca1bb353641e2248ed358e1e85ad2b286e96e",
+            "native_events": "9d051fa8dc43f7ae95142ac9f3f1ab5473ba1b526059aa6b026a602b1a8893db",
+            "state_chain": "9999a53da44f570a198595a1d781c5479e4c9a8053d8399c8040d9776e3a8561",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "93176f96821f68a015fa883deae409fc4c4e19e33fcb6ce201209f4bd72be4eb"
+        },
+        "DJI_0309_4": {
+          "counts": {
+            "W0_committed": 15,
+            "W0_proposed": 15,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 4,
+            "assignment_tie": 0,
+            "committed_V": 3,
+            "eligible_tracks": 26,
+            "feasible_edges": 3,
+            "frames": 603,
+            "geometry_reject": 43,
+            "groups": 72,
+            "missing_confirmed_after_w0": 68,
+            "missing_ready_anchor": 38,
+            "mixed_groups": 0,
+            "near_owner_reject": 5,
+            "proposed_V": 3,
+            "q_reject": 21,
+            "source_rows_V": 1971,
+            "top5_excluded": 0
+          },
+          "first_commit": 401,
+          "hashes": {
+            "mot": "d2e79b15d4dc8dd0da8b671206f75265b78746519a8964b40296081f5129eaa0",
+            "native_decisions": "8386df9a98cf850df6f91b75e75e1026822bab1f63d9ebd0985ac46b46a207fb",
+            "native_events": "cc0efc9c17c49f66c704d454bb60cb6cea052f7f281d63c510267e73fb02af96",
+            "state_chain": "b2f8139febe78b7ceb121568bcbc6b4ed648a6a6dea0f57e08225ad72c031897",
+            "weak_events": "1553983e9bdbe2e01fd77903fe284aaea1c772d6b7f732f09ff1b6fe6d7b54cf"
+          },
+          "tcmo_sha256": "bb9fcd5673393e355146a6f7103c6658ede34808974c9943f5d132a3d790a9c8"
+        },
+        "DJI_0325_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "eligible_tracks": 2,
+            "frames": 595,
+            "missing_confirmed_after_w0": 3,
+            "missing_ready_anchor": 1,
+            "source_rows_V": 217
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "f15cb6ea13a8002dad776275cb9b0d5fa0bb001c83844fc9f448ec87d231d142",
+            "native_decisions": "b099dc1fc55a124d381496103bcc567f8a8a6340df0b56a9edcbbf79e906a713",
+            "native_events": "37079655755dc5ad5705b4d589a662478b28c681d23242cf7f36c6cb6ec05c20",
+            "state_chain": "65c64d374777f466e257b5f425ef48edb1849a707fafdc52568dcdf31be643d5",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "462e8a2f35f9dceaebc7b8eec1acf17abfecc9867240c28a7fc74545094a7e8f"
+        },
+        "DJI_0327_3": {
+          "counts": {
+            "W0_committed": 168,
+            "W0_proposed": 168,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_V": 31,
+            "cost_reject": 1,
+            "eligible_tracks": 63,
+            "feasible_edges": 32,
+            "frames": 390,
+            "geometry_reject": 4536,
+            "groups": 5181,
+            "missing_confirmed_after_w0": 229,
+            "missing_ready_anchor": 166,
+            "mixed_groups": 0,
+            "near_owner_reject": 14,
+            "proposed_V": 31,
+            "q_reject": 1017,
+            "source_rows_V": 34725,
+            "top5_excluded": 0
+          },
+          "first_commit": 37,
+          "hashes": {
+            "mot": "fd963185efff2eef80dd32f4556f4a3b68bcee87a24c592499c02d7e35a3f958",
+            "native_decisions": "67f2516e3126e74408d62f6e282915131f4e8c66d5267744f9257ada7ee50456",
+            "native_events": "4a9259b8e760772f2abe703c6082512ec31167b52bc1694e4604707b7cee3e4a",
+            "state_chain": "133a691cfda359574159d1bb7689017253be6f0dfcdbc5c380accaa0dc75acd6",
+            "weak_events": "425cdadc030e3d8e8e0af73a8a2573f082b30743b75bad0d765da58520d05376"
+          },
+          "tcmo_sha256": "165114c0a0c55c33005a9fd461b97921287f91ee2c850af5c94fed791906ee10"
+        },
+        "DJI_0339_2": {
+          "counts": {
+            "W0_committed": 14,
+            "W0_proposed": 14,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "eligible_tracks": 14,
+            "feasible_edges": 0,
+            "frames": 600,
+            "geometry_reject": 25,
+            "groups": 47,
+            "missing_confirmed_after_w0": 32,
+            "missing_ready_anchor": 18,
+            "mixed_groups": 0,
+            "q_reject": 22,
+            "source_rows_V": 2030,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "52d4d7d06139fa1b64f3da8ec64ee2971fda9f9848e1dd4c484dd7c374f06307",
+            "native_decisions": "2e2e7d3f6847386ff39888e10a58a5d0c66fc4388c9c527a7f62861d91b9d310",
+            "native_events": "0fa0090d3fecf7eda7e0c5e219cb21805da3bd0e2e79afbdf927e8e1947ba687",
+            "state_chain": "90ab2467e9c1638d2004c279ca847aa218523c78efa19dc47b53960a7050d167",
+            "weak_events": "3fab20c0f76ec267811b49419deb3378e26dca31499d0553c42528e4768509d4"
+          },
+          "tcmo_sha256": "e9a375024eb4710b7a3a5c0c7f1a4c56abe66d38ad58c59530d4a791df8200e7"
+        },
+        "DJI_0345_2": {
+          "counts": {
+            "W0_committed": 12,
+            "W0_proposed": 12,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_V": 1,
+            "eligible_tracks": 10,
+            "feasible_edges": 1,
+            "frames": 600,
+            "geometry_reject": 2,
+            "groups": 5,
+            "missing_confirmed_after_w0": 21,
+            "missing_ready_anchor": 11,
+            "mixed_groups": 0,
+            "proposed_V": 1,
+            "q_reject": 2,
+            "source_rows_V": 516,
+            "top5_excluded": 0
+          },
+          "first_commit": 70,
+          "hashes": {
+            "mot": "cf407c6f685ccc19baf0f94a1470a9f42f17aa8c0f772063c10255d0811f507d",
+            "native_decisions": "89920b1a6b6eefe35e1db5ae2a932737098469e297e746cba56448bd9457db1b",
+            "native_events": "99697976ba4c452c9db28a4355ba3e2ebdea8587bfba6ebc7c08739b5e92426a",
+            "state_chain": "55dc14c9f4cb3206d071e243a39f0b26b68de62ee009801fd777f4b7e74c759b",
+            "weak_events": "255a61ce59957f7e531b3ae2a8661ea59907d94f3e6964b7c743cfe954abe8fa"
+          },
+          "tcmo_sha256": "8b696eb44a22775f4f24b6ac072df7c5e564009b424295a2d0c919fa55668ea3"
+        }
+      },
+      "sequences": 30,
+      "totals": {
+        "W0_committed": 735,
+        "W0_proposed": 735,
+        "W0_rejected": 0,
+        "ambiguous_candidates": 0,
+        "anchor_prior_reject": 31,
+        "assignment_tie": 0,
+        "committed_V": 235,
+        "cost_reject": 27,
+        "eligible_tracks": 1006,
+        "feasible_edges": 266,
+        "frames": 12590,
+        "geometry_reject": 42989,
+        "groups": 33233,
+        "missing_confirmed_after_w0": 2107,
+        "missing_ready_anchor": 1070,
+        "mixed_groups": 0,
+        "near_owner_reject": 2662,
+        "proposed_V": 236,
+        "q_reject": 12476,
+        "rejected_finalization_V": 1,
+        "source_rows_V": 160402,
+        "top5_excluded": 0
+      }
+    },
+    "M2": {
+      "five_stream_parity": false,
+      "frames": 12590,
+      "protocol_sha256": "08b2c6e0413e6914cff13322cb60315b2093946a3e12bfc32b07684af5174ed7",
+      "sequence": {
+        "DJI_0028_3": {
+          "counts": {
+            "W0_committed": 20,
+            "W0_proposed": 20,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 4,
+            "eligible_tracks": 31,
+            "feasible_edges": 4,
+            "frames": 570,
+            "geometry_reject": 288,
+            "groups": 268,
+            "missing_confirmed_after_w0": 64,
+            "missing_ready_anchor": 33,
+            "mixed_groups": 0,
+            "proposed_T": 4,
+            "q_reject": 17,
+            "source_rows_T": 5608,
+            "top5_excluded": 0
+          },
+          "first_commit": 309,
+          "hashes": {
+            "mot": "a3ae83044f1887708c4c822cd9e86318530942b7eff2cb4149887f4297ba0746",
+            "native_decisions": "c19f1ef78ac2c8e671c73f23e984d1d6055f7b183a461edd8c4194cc58a5f132",
+            "native_events": "063579703a2a3cd8402a40587d9381161f79af8cb1715d5dde65e464616a0993",
+            "state_chain": "f5d063eab0eadb496f5dcfbe9ec8b9c73a2b672c417c8ef2365ac2dc19b864e4",
+            "weak_events": "282d07032191b19daa0f1bce8a0b81625cd1cdd97ab3d508fe5eee33c5f7663d"
+          },
+          "tcmo_sha256": "f4d94e57adcf90e75cbb7d2185f30c8b99db8c3f4439114a04ea73cbfd93c6d6"
+        },
+        "DJI_0030_2": {
+          "counts": {
+            "W0_committed": 10,
+            "W0_proposed": 10,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 1,
+            "assignment_tie": 0,
+            "eligible_tracks": 10,
+            "feasible_edges": 0,
+            "frames": 590,
+            "geometry_reject": 52,
+            "groups": 50,
+            "missing_confirmed_after_w0": 26,
+            "missing_ready_anchor": 15,
+            "mixed_groups": 0,
+            "q_reject": 4,
+            "source_rows_T": 3421,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "381b8bf4ce6255b349d32d3fe8cda3880001a7a89d98f8ce791d8536a93854e1",
+            "native_decisions": "8cef7b33ef368df26feb4ba8b50d51330a58206c3896de2ce76faa48a007e353",
+            "native_events": "582e35bd22b05981f93c67d2d3c4276ef0455e6a891ac8ee7e7f0b7b3d30b34f",
+            "state_chain": "491a0a65ae7f4775ac8d85fb2b7cb9f4977936886abe945a006fb2999e74ab39",
+            "weak_events": "b3df03e36be27858fcc81eaf0ddf65f001f3c8ad208deea71f4744ef3b18d990"
+          },
+          "tcmo_sha256": "8e18e347f2b32a489c924a164638de75597492117e8f9f5347493a4e96d20170"
+        },
+        "DJI_0032_3": {
+          "counts": {
+            "W0_committed": 9,
+            "W0_proposed": 9,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 4,
+            "assignment_tie": 0,
+            "committed_T": 9,
+            "cost_reject": 1,
+            "eligible_tracks": 53,
+            "feasible_edges": 10,
+            "frames": 290,
+            "geometry_reject": 649,
+            "groups": 630,
+            "missing_confirmed_after_w0": 96,
+            "missing_ready_anchor": 39,
+            "mixed_groups": 0,
+            "near_owner_reject": 2,
+            "proposed_T": 9,
+            "q_reject": 69,
+            "source_rows_T": 3935,
+            "top5_excluded": 0
+          },
+          "first_commit": 3,
+          "hashes": {
+            "mot": "a66fd1d6fb1325ead06d50f7b525f0bef47f99ef30be890071bc35e1a9645dc4",
+            "native_decisions": "5c7e4cf84b40ba712cf5f8e31506b19e2808b4de2bb7e526c2b8f32642d45705",
+            "native_events": "921dede87118410ff0f49642ca590386569edf11f4ffcf3e3a60fabc611a9384",
+            "state_chain": "4bfae19f0581cb57e183ceb6131f2d4a05752350c34f7e1d73f65fd262538bb9",
+            "weak_events": "f42c591f4af70670ab78032bffc04cf69c8a99c0810bcb1005c94b0a9b43d9e8"
+          },
+          "tcmo_sha256": "45b9563f373ba850373e015482119eaccfbd3d50079777ced341b56437770d3d"
+        },
+        "DJI_0049_2": {
+          "counts": {
+            "W0_committed": 5,
+            "W0_proposed": 5,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "eligible_tracks": 3,
+            "feasible_edges": 0,
+            "frames": 90,
+            "geometry_reject": 1,
+            "groups": 1,
+            "missing_confirmed_after_w0": 9,
+            "missing_ready_anchor": 6,
+            "mixed_groups": 0,
+            "source_rows_T": 13,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "235ad950883507e0528b32dcfa69c4556ddee952c3d64ee7ffb5f912b83d2be4",
+            "native_decisions": "d8cff48db2a3e09eff5570661387efcacd60a6287042a09c0c00c77a3d1ae351",
+            "native_events": "590b44efaa9f8690b1ed4cae88579a68323faa9ba7821736f8e83ba084e8919e",
+            "state_chain": "df4b1c5cd89bf455caefdde0848e70385492454928cc4365dbc91e6361d5b7e9",
+            "weak_events": "07a8f3e3a9a6965b497971b09686ff6dd3c0623fd2cead4cb1b077c18c8fecef"
+          },
+          "tcmo_sha256": "10b25721492f2bb2481fac24c89703a52b69432dbf52647981983d6971311733"
+        },
+        "DJI_0051_2": {
+          "counts": {
+            "W0_committed": 6,
+            "W0_proposed": 6,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 3,
+            "assignment_tie": 0,
+            "eligible_tracks": 8,
+            "feasible_edges": 0,
+            "frames": 580,
+            "geometry_reject": 15,
+            "groups": 19,
+            "missing_confirmed_after_w0": 37,
+            "missing_ready_anchor": 26,
+            "mixed_groups": 0,
+            "q_reject": 4,
+            "source_rows_T": 1269,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "ec4b4bd7f5b13d7d6a39a48156f64c23195f10e98a63246e3e35336c13d5b1c5",
+            "native_decisions": "1baaa9d8676a1670e5661d3ef878bd33127d456a223b97553b7df0b339bb789d",
+            "native_events": "1c917e85d8035d51b952105ea9b1ce9dcd22f5521567a9a0ef641bc18e5130ca",
+            "state_chain": "420734c26736ad2adacb11f791c05d4235797ac53f5fd3ad2317cfb659a59d4a",
+            "weak_events": "efabda2fe1aff075e8d824e4b50a07568e2ca2dbd255ca48601f7cffb8f99ef9"
+          },
+          "tcmo_sha256": "12526c3fca3a6ff0bd78624399f390c92c20d0a8fc768bcb65cfb4322458748c"
+        },
+        "DJI_0061_2": {
+          "counts": {
+            "W0_committed": 153,
+            "W0_proposed": 153,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 3,
+            "assignment_tie": 0,
+            "committed_T": 90,
+            "cost_reject": 15,
+            "eligible_tracks": 446,
+            "feasible_edges": 100,
+            "frames": 240,
+            "geometry_reject": 28507,
+            "groups": 15986,
+            "missing_confirmed_after_w0": 723,
+            "missing_ready_anchor": 274,
+            "mixed_groups": 0,
+            "near_owner_reject": 380,
+            "proposed_T": 90,
+            "q_reject": 7615,
+            "source_rows_T": 19705,
+            "top5_excluded": 0
+          },
+          "first_commit": 3,
+          "hashes": {
+            "mot": "23b228a6a0db3a5284199a2f5cede76faf25082abe0201b1490681993db90ab9",
+            "native_decisions": "3b98d0a9408b96f8be86d7d0663fb11e64e94849410503c0b28967a9aa2cd1ce",
+            "native_events": "8fa69be6e4cacd4eb225c20c2af7e776d89ee1fb1c5b4920cc2bbf668f5c6b72",
+            "state_chain": "3357d83ee3b28429fc6f4be8a4a0b5fa0bb9e20488847181a0e3a7c782573bed",
+            "weak_events": "5b60e95dabb95514db146c7e2f7c291dc4a8c19c58fa2c96da31e99c388a8b34"
+          },
+          "tcmo_sha256": "daecbf5433b203ac9b48bc7ccd11ed66dcd4be588b6e6d241ab2417c27466e46"
+        },
+        "DJI_0073_3": {
+          "counts": {
+            "W0_committed": 76,
+            "W0_proposed": 76,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 13,
+            "eligible_tracks": 75,
+            "feasible_edges": 20,
+            "frames": 360,
+            "geometry_reject": 2936,
+            "groups": 2967,
+            "missing_confirmed_after_w0": 172,
+            "missing_ready_anchor": 97,
+            "mixed_groups": 0,
+            "near_owner_reject": 166,
+            "proposed_T": 13,
+            "q_reject": 306,
+            "source_rows_T": 16107,
+            "top5_excluded": 0
+          },
+          "first_commit": 23,
+          "hashes": {
+            "mot": "7d4ecbb58b586f32879b3f6fa268a234e48e3c3f6c12db6c663ae0270a7cc39d",
+            "native_decisions": "3e91b1c04145af1ce31e3f7d23ec69f7f6f6b50447adbb297e46f94318541d06",
+            "native_events": "a934bce30d54a3b51f693571f2a4171a98c384a5ea08a574524f1bf9699cd7c3",
+            "state_chain": "8eedfaceccf24d90b373b848b0a9c0078b4bd86a7fbfac59e5cacde2bf8cf05b",
+            "weak_events": "4025be4bf9c9f97e0c539646cae139b8f9a8739c9f347819e24bb46396c1b5a9"
+          },
+          "tcmo_sha256": "bd73c6f10240cce6d61f4bbf0a856b2df155c4278d246534a090cb962594586f"
+        },
+        "DJI_0109_1": {
+          "counts": {
+            "W0_committed": 2,
+            "W0_proposed": 2,
+            "W0_rejected": 0,
+            "eligible_tracks": 0,
+            "frames": 90,
+            "missing_confirmed_after_w0": 2,
+            "missing_ready_anchor": 2,
+            "source_rows_T": 100
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "5f28c041297fb932f1da030f003c409f7f6d564ad3743eaaeb412472b520f132",
+            "native_decisions": "054a8435890d1d1adbcb6d3e14aa948d11c023da6d72ff6f3cb597d9f28765a9",
+            "native_events": "c8f0c77739f210d2fb32e3bbc010fa174aeba5f77ba868b4076b493814a5f8f4",
+            "state_chain": "d851dbda34257b286199ddb9fbc88b33f059a308e4cb3d6f749cca95072da4a9",
+            "weak_events": "79e4e37b7d385411901993a759e88ff18bb22f5bfa728598ca931ad8393cc209"
+          },
+          "tcmo_sha256": "29cb643b31e96102296479de333d6536785157965950d6416934af6905fbe399"
+        },
+        "DJI_0119_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "eligible_tracks": 0,
+            "frames": 180,
+            "source_rows_T": 193
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "6d10856ef08245e31a0d44433a903f27329d223e507d25eab44568a9ff683ced",
+            "native_decisions": "fee4462f810f93c1b79713bbb71963549ddbf9fc117be4acb2a8fc5359484c8d",
+            "native_events": "0f6821f1463d69cb09ac7fe52d812b7967c55fce04bd46bda526fb33f5a26f95",
+            "state_chain": "b1611301ab17d8419d7f75acc9ab7458b9a4140cf100547776fbf1cd787c2b72",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "835b5ddfbffc0f0d9ec5e60452cde58a9942237d9b9a1b7e3940dcf1d8f79735"
+        },
+        "DJI_0129_2": {
+          "counts": {
+            "W0_committed": 8,
+            "W0_proposed": 8,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "eligible_tracks": 2,
+            "feasible_edges": 0,
+            "frames": 590,
+            "geometry_reject": 1,
+            "groups": 2,
+            "missing_confirmed_after_w0": 5,
+            "missing_ready_anchor": 3,
+            "mixed_groups": 0,
+            "q_reject": 1,
+            "source_rows_T": 718,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "a251b851a199dac14f9019b2029620129b274a8021b676b69b9c58b0ec464a1f",
+            "native_decisions": "c003215490feacc38d07e43db870d8c22cc407bcb70e83d20fb20887ee6df408",
+            "native_events": "289c50c6f2b2ddd65ed16839468bacbe4ec3425b94eea0dfbf127ed28c84267b",
+            "state_chain": "7d93cb8975b50cd3307f5a1d2275cff10c126ab63e1a39dc951fe4592c6d5890",
+            "weak_events": "c0823e1e5668597a532404368479488ce30db0f325e4d51493e5a5a59fd94338"
+          },
+          "tcmo_sha256": "84f48d63aed730cc5c1dc02fbdfc703c4cc673ca84bca3cfad7075757cf948ea"
+        },
+        "DJI_0141_2": {
+          "counts": {
+            "W0_committed": 74,
+            "W0_proposed": 74,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 2,
+            "eligible_tracks": 38,
+            "feasible_edges": 2,
+            "frames": 410,
+            "geometry_reject": 559,
+            "groups": 457,
+            "missing_confirmed_after_w0": 95,
+            "missing_ready_anchor": 57,
+            "mixed_groups": 0,
+            "proposed_T": 2,
+            "q_reject": 144,
+            "source_rows_T": 6692,
+            "top5_excluded": 0
+          },
+          "first_commit": 71,
+          "hashes": {
+            "mot": "ea3cd90c4fd7b9156c30d14e63ac198f72a941073f62bb0a5b4a4e91eb26aac0",
+            "native_decisions": "b3bb07bb1495ee4d8b358f5b0d0947b6a32fb6d0c541635f0615d1c86f751686",
+            "native_events": "4b8125564eabf88d2b3da17bda627100a084641e3416f1d6a2b4d03f08c2b3d9",
+            "state_chain": "2b340320e295bd5b4c92a32e98532fe93fe1875700d8d668951b37616cc059c3",
+            "weak_events": "c8a3260a1eaaf2fd76826fd47ef5fec57fe8f6e05eea73a2f630ea98d6deba77"
+          },
+          "tcmo_sha256": "d15341dfa7c1570b127728c0b32e94c24a80d94370d2d1079eee092b05f3ad82"
+        },
+        "DJI_0155_2": {
+          "counts": {
+            "W0_committed": 2,
+            "W0_proposed": 2,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 3,
+            "eligible_tracks": 7,
+            "feasible_edges": 3,
+            "frames": 410,
+            "geometry_reject": 8,
+            "groups": 11,
+            "missing_confirmed_after_w0": 12,
+            "missing_ready_anchor": 5,
+            "mixed_groups": 0,
+            "proposed_T": 3,
+            "source_rows_T": 714,
+            "top5_excluded": 0
+          },
+          "first_commit": 79,
+          "hashes": {
+            "mot": "f6c61f49a068eab4b8950e00f9a260925a3300e7e778a0e3023d923a895c983b",
+            "native_decisions": "c4b65c84133a8f4bd0eef32cdbdd0a01bf1e009a6c77a9ad4b4249e786428529",
+            "native_events": "2e2490f427eb69fde8f4ecf3a3c14bfa1d5bdb532c821618dc2742a4cc1f38ab",
+            "state_chain": "b5a306c46c9dbca95e3149a37c7f5602b51e94b1c7370b0cae30de74dbd5039a",
+            "weak_events": "a2ace30addf3e62632dd3ad301365cdb1f45f1246f87f2cd2dcbe0b4234c41bd"
+          },
+          "tcmo_sha256": "12bc4810317038d45b5274a7ab3478a1e78c871918247d7b8b68f17033e40914"
+        },
+        "DJI_0159_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 1,
+            "assignment_tie": 0,
+            "eligible_tracks": 2,
+            "feasible_edges": 0,
+            "frames": 250,
+            "geometry_reject": 2,
+            "groups": 2,
+            "missing_confirmed_after_w0": 12,
+            "missing_ready_anchor": 9,
+            "mixed_groups": 0,
+            "source_rows_T": 218,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "f7e7fafe5345a8161e13f6b9a1574fe11e44c59f5deee79d20844ca260e2bd63",
+            "native_decisions": "b46a39d66c282ae141368de148eb74caead7f334431e9eac5a78b3cea8317561",
+            "native_events": "37d187891fdc830e1b92e797da2efa682164629cef1c2b5c14d6ea3b7bf72cfe",
+            "state_chain": "274b996d33bfc1513a4b3c4cee25df77626c78fdda05ed79bc8629da71e01e10",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "38f55be4df7d66dff2c322d0e20f9017fa22c4b8425a3125ab34bd99731e759b"
+        },
+        "DJI_0169_3": {
+          "counts": {
+            "W0_committed": 23,
+            "W0_proposed": 23,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 4,
+            "eligible_tracks": 34,
+            "feasible_edges": 4,
+            "frames": 290,
+            "geometry_reject": 346,
+            "groups": 375,
+            "missing_confirmed_after_w0": 67,
+            "missing_ready_anchor": 33,
+            "mixed_groups": 0,
+            "near_owner_reject": 17,
+            "proposed_T": 4,
+            "q_reject": 53,
+            "source_rows_T": 3515,
+            "top5_excluded": 0
+          },
+          "first_commit": 18,
+          "hashes": {
+            "mot": "f30ac863f29fc6e9854072647faea34aed3585f12026cd7d685cb9803f3b01dd",
+            "native_decisions": "627e90aea1e4dd5a9bae2391b4c5867d28e69988677b7c79f1e975e6e99a1355",
+            "native_events": "6a6b9153d3422f71dce9c1ad6221d7c0382a8d1dd6ae6bdac6a31d4a01712d7b",
+            "state_chain": "1371673e9bbdb4053aeac3b869fe9e7dcc45eed13c521cbac17b2b3efa8ca302",
+            "weak_events": "dd2d40f7181e9a735b16618229185758820e14b856ea84f8c5903528dfedd5d5"
+          },
+          "tcmo_sha256": "f44de1b6b3c08fe3f1a47bd5511296c9f480c68afe676068a46aa7770db9111a"
+        },
+        "DJI_0173_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 4,
+            "assignment_tie": 0,
+            "eligible_tracks": 10,
+            "feasible_edges": 0,
+            "frames": 450,
+            "geometry_reject": 8,
+            "groups": 9,
+            "missing_confirmed_after_w0": 36,
+            "missing_ready_anchor": 22,
+            "mixed_groups": 0,
+            "q_reject": 1,
+            "source_rows_T": 389,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "1cede6db1edd7e20230605028dfb6b960d7426a96a6d49accc4e70e5c3fb5f07",
+            "native_decisions": "e115c92eab8db17391a9f239ae9e6005bec9ee96385046ae2baa36ae9042a942",
+            "native_events": "b93cb131a4ac8251c387f73d26b1d45fec8476dfc482c6468dc749406d825acf",
+            "state_chain": "6e0d53d70fd7eca61e851e691f831c0cd9eebfdb29be47e5682fafedfce367bd",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "1cf3ea2cf11cfc70f9d190294c8ea14193c6728d47ba14bfa1f164cdd5867511"
+        },
+        "DJI_0181_3": {
+          "counts": {
+            "W0_committed": 58,
+            "W0_proposed": 58,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 5,
+            "assignment_tie": 0,
+            "committed_T": 4,
+            "eligible_tracks": 39,
+            "feasible_edges": 4,
+            "frames": 320,
+            "geometry_reject": 820,
+            "groups": 1156,
+            "missing_confirmed_after_w0": 106,
+            "missing_ready_anchor": 62,
+            "mixed_groups": 0,
+            "near_owner_reject": 28,
+            "proposed_T": 4,
+            "q_reject": 337,
+            "source_rows_T": 9481,
+            "top5_excluded": 0
+          },
+          "first_commit": 11,
+          "hashes": {
+            "mot": "bbb82db7abdc19b5650997d7246adffc105675083e0d89adce3ecee1e42f1ba2",
+            "native_decisions": "c7d72de69a701455e2aa6c3b664f8bee467c71a17a74bbc02063792521109b72",
+            "native_events": "efa68409f330f6d00f1ee8828aa2564d82c98320684d74987d8df847a6c357b3",
+            "state_chain": "663ff3c9487df017247470fa04f34737f9a2de9cd0cf42edab37dd1a96014745",
+            "weak_events": "ef5680330ee214af99a515a60baac2fb62b311e6101b4a4427cc1a1fb849aa55"
+          },
+          "tcmo_sha256": "1e836f712930cf91be751415d928c6d51a3f957109af8fc69e2cc33170101744"
+        },
+        "DJI_0221_2": {
+          "counts": {
+            "W0_committed": 1,
+            "W0_proposed": 1,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 8,
+            "cost_reject": 1,
+            "eligible_tracks": 12,
+            "feasible_edges": 8,
+            "frames": 590,
+            "geometry_reject": 15,
+            "groups": 25,
+            "missing_confirmed_after_w0": 26,
+            "missing_ready_anchor": 14,
+            "mixed_groups": 0,
+            "proposed_T": 8,
+            "q_reject": 1,
+            "source_rows_T": 1196,
+            "top5_excluded": 0
+          },
+          "first_commit": 35,
+          "hashes": {
+            "mot": "3b2d9abab5520b71f8bcaad80d99e330d588fef9e3db3494a1ae107e1ca93280",
+            "native_decisions": "720a3a23a730c6e9f905d96761c95f9077fa4fd503c92f5491f8d5505fca851f",
+            "native_events": "987f3fdc3a5cb30c9774e1d9a56dc2200700a4084565f6eb765fabcf7f842a9b",
+            "state_chain": "fc2ff20eaf20311b2cf4a0cc40ab8dc036b6a3ff9996e5552c80e47cae756f68",
+            "weak_events": "62dabce7e7b1c847ff8ec5a3e53c6d4fe5e78431d8e585c1379a2932f701bf2c"
+          },
+          "tcmo_sha256": "957fd7cb1193253e465fbaea04e93af738ed088b22845a4a571d4b6b1cba2c23"
+        },
+        "DJI_0225_1": {
+          "counts": {
+            "W0_committed": 13,
+            "W0_proposed": 13,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 1,
+            "assignment_tie": 0,
+            "cost_reject": 1,
+            "eligible_tracks": 27,
+            "feasible_edges": 0,
+            "frames": 329,
+            "geometry_reject": 187,
+            "groups": 213,
+            "missing_confirmed_after_w0": 53,
+            "missing_ready_anchor": 25,
+            "mixed_groups": 0,
+            "near_owner_reject": 11,
+            "q_reject": 33,
+            "source_rows_T": 2493,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "2bb93a5aeb5525c46f1b9e3400c5c36ec80160fcbf5a783a649de4dea7f50920",
+            "native_decisions": "84502c20bc2d9d4d466f89afbe3f4ef7c08b4fedcd0d38e5884056705b69d3d7",
+            "native_events": "0c5ad41b0ff49a2a3e0a87eed6b3fca6391c9ee72f7cdfa5699d2787c4c2ab51",
+            "state_chain": "02308105fcd49a59a721d2d74c041a8714820d8c62e9f10fc5d2ac1a287e3867",
+            "weak_events": "a0d3339ca246206a6a14cc53b5eb9b12bc688f96a7be8eb3746c0ddd2e98699b"
+          },
+          "tcmo_sha256": "49713d54db29193a0e3c80c8017d0cd9bc098c05c73b2e6f43f5e8dec445f371"
+        },
+        "DJI_0237_2": {
+          "counts": {
+            "W0_committed": 7,
+            "W0_proposed": 7,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "eligible_tracks": 9,
+            "feasible_edges": 0,
+            "frames": 410,
+            "geometry_reject": 108,
+            "groups": 121,
+            "missing_confirmed_after_w0": 17,
+            "missing_ready_anchor": 8,
+            "mixed_groups": 0,
+            "q_reject": 13,
+            "source_rows_T": 4271,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "514b9e65c5ad6a995aed998cc3db58d8412fca2d051642efc06ce08c456daca1",
+            "native_decisions": "1af1bc8205c8a7c5490793babe47089fab7d68bcadba5c9d8afe8b68a26e1348",
+            "native_events": "7746237b7a45e5a969bd2cc2f6b4a06205fb1f2db705a5bd8c2f6b01aebc4c32",
+            "state_chain": "e35f1ae55a3e4c37453b1909b2fc7693382fd4209e64376b4da9aefeb247000e",
+            "weak_events": "536e0c181869073f142ca48545bd56ffe0f254a5065f16242e34a8bff69a302b"
+          },
+          "tcmo_sha256": "fc9ab3a3ca214f354a9aecb5f72e05d3dfc5ba22fec0c15a445873de65b4d8f1"
+        },
+        "DJI_0255_1": {
+          "counts": {
+            "W0_committed": 1,
+            "W0_proposed": 1,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 2,
+            "eligible_tracks": 9,
+            "feasible_edges": 2,
+            "frames": 600,
+            "geometry_reject": 6,
+            "groups": 11,
+            "missing_confirmed_after_w0": 15,
+            "missing_ready_anchor": 6,
+            "mixed_groups": 0,
+            "proposed_T": 2,
+            "q_reject": 3,
+            "source_rows_T": 576,
+            "top5_excluded": 0
+          },
+          "first_commit": 185,
+          "hashes": {
+            "mot": "6e22c914c263781f1363d4368548ba9259a4ef8879e101e682c147103331e153",
+            "native_decisions": "f37c59f03705a943f96f5dbe09f1fd060a5868f7e41a731c1aa60f98783dd4c4",
+            "native_events": "b56774f8d86c36d23a035e257362e322ec48db86eefecf5994d957e2f9562eaa",
+            "state_chain": "b1c050070938db1bd652c43ddc452387b784d4bbdfe643b67643cd78519c8347",
+            "weak_events": "e9893ebea0d6e6c394ab6bfb23ac1bca219d3819ba33665d176516a819a5094b"
+          },
+          "tcmo_sha256": "f143eb33a2a4e188243762a115bbc18bb69d1963adf285903e2366b01e9bab4a"
+        },
+        "DJI_0257_2": {
+          "counts": {
+            "W0_committed": 2,
+            "W0_proposed": 2,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 1,
+            "assignment_tie": 0,
+            "eligible_tracks": 9,
+            "feasible_edges": 0,
+            "frames": 590,
+            "geometry_reject": 17,
+            "groups": 21,
+            "missing_confirmed_after_w0": 22,
+            "missing_ready_anchor": 12,
+            "mixed_groups": 0,
+            "q_reject": 4,
+            "source_rows_T": 1931,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "48a98fd0a19e8c5fc95cefbfec9d47168b2a37051b8b50b9020042ab65de37f4",
+            "native_decisions": "7efe52fd7e1d7ecc1e6fcba51286d3db1fe60dc0658f4e40e35838ff99cbfb31",
+            "native_events": "c5fcfc86fc4930f13cf1f7f85d54a1162de787dabc751ad627d8474f69ee96a3",
+            "state_chain": "ffae69f20f971461303b37990a868b1632a72a2aca4bc99a99e18abc4d5c2cd9",
+            "weak_events": "c7777401fa04fe1780ee93d224c2760b6ee78b62f7f2aa20f2226e498bdf916f"
+          },
+          "tcmo_sha256": "e510f658e8ff1203d431f63be97e6dd6b3759cc5028fa24e9ae90cd7f2053c64"
+        },
+        "DJI_0277_2": {
+          "counts": {
+            "W0_committed": 6,
+            "W0_proposed": 6,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 1,
+            "eligible_tracks": 8,
+            "feasible_edges": 1,
+            "frames": 366,
+            "geometry_reject": 20,
+            "groups": 12,
+            "missing_confirmed_after_w0": 17,
+            "missing_ready_anchor": 9,
+            "mixed_groups": 0,
+            "proposed_T": 1,
+            "source_rows_T": 987,
+            "top5_excluded": 0
+          },
+          "first_commit": 213,
+          "hashes": {
+            "mot": "363ede052ac39e8fb8a608039ce4038a7ade91ddb90ff0e373a3243c60196c2f",
+            "native_decisions": "6be2bfa3bf9a9514d961bb30a564ea0202bfb04f64071c6025093b3eeeeb5459",
+            "native_events": "593e4a7d729c0e46bb7536649b69bc2d3d3cc83891d2af3fe8861346b22d40ae",
+            "state_chain": "38b1b6e0178d04c0859935040de20e156ac285e4aba8ee79cbd425e2218c7910",
+            "weak_events": "04d9c71d4cedcad15ec8bff41500a10bc6239bb405bb6e3852fd3ab44af2dc5c"
+          },
+          "tcmo_sha256": "29f901185e4c03af7d9f6d5cbd87d06b7d70f9e7375585850bf836b7cc0393fa"
+        },
+        "DJI_0283_1": {
+          "counts": {
+            "W0_committed": 35,
+            "W0_proposed": 35,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 9,
+            "cost_reject": 1,
+            "eligible_tracks": 33,
+            "feasible_edges": 9,
+            "frames": 450,
+            "geometry_reject": 343,
+            "groups": 342,
+            "missing_confirmed_after_w0": 66,
+            "missing_ready_anchor": 33,
+            "mixed_groups": 0,
+            "near_owner_reject": 2,
+            "proposed_T": 9,
+            "q_reject": 44,
+            "source_rows_T": 5032,
+            "top5_excluded": 0
+          },
+          "first_commit": 9,
+          "hashes": {
+            "mot": "d7899c5c880efb5d1474a10e52d9f5bda20b5f10211342d4a54ea911fe42f4db",
+            "native_decisions": "ed1f5ce8df51954f125a8ce76f4376c93eff42712530a4f6989d8a586af6b905",
+            "native_events": "4f4eba216008552ca64a86cb232c1c0f02b060f61d86b9a2f9ddc56c087a8fe2",
+            "state_chain": "99fa89cdcc77185a8c1bbfd15543bb401597cdfa5dc71c975188988a18e68fdf",
+            "weak_events": "16395bc327f1591aa582e186abf3b8a8b69f6c21cc71926b085bbde8822cf7fc"
+          },
+          "tcmo_sha256": "35de03279263e2977053788c3c2f635a578dff427d5b01b97f383285c01ccd51"
+        },
+        "DJI_0303_2": {
+          "counts": {
+            "W0_committed": 10,
+            "W0_proposed": 10,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 3,
+            "eligible_tracks": 30,
+            "feasible_edges": 3,
+            "frames": 577,
+            "geometry_reject": 118,
+            "groups": 184,
+            "missing_confirmed_after_w0": 59,
+            "missing_ready_anchor": 29,
+            "mixed_groups": 0,
+            "proposed_T": 3,
+            "q_reject": 71,
+            "source_rows_T": 3346,
+            "top5_excluded": 0
+          },
+          "first_commit": 196,
+          "hashes": {
+            "mot": "c305f671a6cf41149784f8a5df644062c9b2ae42ef1721f525ee16828b618be8",
+            "native_decisions": "ed9587aee4167e43c64610ed10585993320d2fd230ca0be7a57b0477e79f45df",
+            "native_events": "42879779d903a3d61f23c8ad2587dd49d09831dc3d6aa24704b92a3a1dafaeb9",
+            "state_chain": "aa0f66c8e238bca7ba792c70d1f8a6b6737a58404052de327d7b041f12f63d80",
+            "weak_events": "9e6ec892e00736a02c86e771af4a8f33898730d24e10de01e3d29f337834abd1"
+          },
+          "tcmo_sha256": "557e599b959a6a76a0f42333ebe0394be7f41030c94b4b85c704e24cc14b2c0d"
+        },
+        "DJI_0307_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "eligible_tracks": 0,
+            "frames": 180,
+            "source_rows_T": 153
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "a8495a971dfabe97f68796b2b1e19001b7d353943aca30747461ca2d4833cb39",
+            "native_decisions": "6fba25a257240fee6b4c1ccc51aca1bb353641e2248ed358e1e85ad2b286e96e",
+            "native_events": "9d051fa8dc43f7ae95142ac9f3f1ab5473ba1b526059aa6b026a602b1a8893db",
+            "state_chain": "9999a53da44f570a198595a1d781c5479e4c9a8053d8399c8040d9776e3a8561",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "7e6093bda1f5bbf77d8911e4affb39ec01979e67e86956e494bf7566161ee318"
+        },
+        "DJI_0309_4": {
+          "counts": {
+            "W0_committed": 15,
+            "W0_proposed": 15,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 4,
+            "assignment_tie": 0,
+            "committed_T": 2,
+            "eligible_tracks": 26,
+            "feasible_edges": 2,
+            "frames": 603,
+            "geometry_reject": 38,
+            "groups": 53,
+            "missing_confirmed_after_w0": 67,
+            "missing_ready_anchor": 37,
+            "mixed_groups": 0,
+            "proposed_T": 2,
+            "q_reject": 13,
+            "source_rows_T": 1205,
+            "top5_excluded": 0
+          },
+          "first_commit": 424,
+          "hashes": {
+            "mot": "04f8e23db9c28ade254ed098e7f7815adb461fd2a07f632fbb381818c0c3a175",
+            "native_decisions": "122fded1adb160c8d020c476c53c2dbec7e43840945a9fe759809bc952bbd623",
+            "native_events": "5e03d5e605ad7424d460973e9fb584b9c72d66274e06e1463dfe7ff7060baaa3",
+            "state_chain": "07016ea76e74e28d4f7b20b035a38abeb1b9f9cc069024a5a205512aee9f6f39",
+            "weak_events": "d506e63d963a1de076ae0c67a8d627e0c006fa552f741bf3723052fad15c18c7"
+          },
+          "tcmo_sha256": "40bd4033480e99be34046514bd885a30a847c3eff55ffdf83ecf5ccfcc66356d"
+        },
+        "DJI_0325_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "eligible_tracks": 2,
+            "feasible_edges": 0,
+            "frames": 595,
+            "geometry_reject": 8,
+            "groups": 9,
+            "missing_confirmed_after_w0": 3,
+            "missing_ready_anchor": 1,
+            "mixed_groups": 0,
+            "q_reject": 1,
+            "source_rows_T": 2783,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "f15cb6ea13a8002dad776275cb9b0d5fa0bb001c83844fc9f448ec87d231d142",
+            "native_decisions": "b099dc1fc55a124d381496103bcc567f8a8a6340df0b56a9edcbbf79e906a713",
+            "native_events": "37079655755dc5ad5705b4d589a662478b28c681d23242cf7f36c6cb6ec05c20",
+            "state_chain": "65c64d374777f466e257b5f425ef48edb1849a707fafdc52568dcdf31be643d5",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "d74163c2bdd8d1aeb3405dd2bb218723d38746eb963457794e1b44488e2a4e61"
+        },
+        "DJI_0327_3": {
+          "counts": {
+            "W0_committed": 169,
+            "W0_proposed": 169,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 14,
+            "eligible_tracks": 60,
+            "feasible_edges": 14,
+            "frames": 390,
+            "geometry_reject": 3042,
+            "groups": 3198,
+            "missing_confirmed_after_w0": 219,
+            "missing_ready_anchor": 159,
+            "mixed_groups": 0,
+            "near_owner_reject": 6,
+            "proposed_T": 14,
+            "q_reject": 405,
+            "source_rows_T": 22277,
+            "top5_excluded": 0
+          },
+          "first_commit": 43,
+          "hashes": {
+            "mot": "98521d5f2843b0192f2ebfdfd87a49765f0531a4f3de12bc73a55dfde6cbfea7",
+            "native_decisions": "76831356672f1d0cf9840dac56d8f8e26d66b574e8aed32a626a4f8526829152",
+            "native_events": "88a41d272228738d2f043eb97cc794e7d0864b33834dc1e31c6a3f7d49418c99",
+            "state_chain": "9f7c95a6342265f4b79f3056c1d23f24aaa4ec0cc78cc735c456d6fc8e341aab",
+            "weak_events": "ace0880efc092da44bdaea827ae152e9037aa863657cce9f5e137dda7c4c032d"
+          },
+          "tcmo_sha256": "6f17443d77aa0708f019b9ce29d36977f778c5e0c1af185611a6045b1776e361"
+        },
+        "DJI_0339_2": {
+          "counts": {
+            "W0_committed": 14,
+            "W0_proposed": 14,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 9,
+            "eligible_tracks": 14,
+            "feasible_edges": 9,
+            "frames": 600,
+            "geometry_reject": 39,
+            "groups": 65,
+            "missing_confirmed_after_w0": 36,
+            "missing_ready_anchor": 22,
+            "mixed_groups": 0,
+            "proposed_T": 9,
+            "q_reject": 17,
+            "source_rows_T": 2745,
+            "top5_excluded": 0
+          },
+          "first_commit": 49,
+          "hashes": {
+            "mot": "337a53ff56a4e43290140d9d777f546b45de125191b1bfdda9bece0206524bce",
+            "native_decisions": "f3483affa8356d8fc1b615b83c4a8d4b37181b50cf6a133e8d689040ad90ec97",
+            "native_events": "63b8e6317c9694522ada10f0ec91e50a4e03e4451103113c05736563d7a2c941",
+            "state_chain": "f0b23105024ae3b5d3781d1e81143d8ffa65e256f0fbb5236deaa52b7b2bf1e6",
+            "weak_events": "3fab20c0f76ec267811b49419deb3378e26dca31499d0553c42528e4768509d4"
+          },
+          "tcmo_sha256": "1a9ff23b52e139f9e84872585f68dca9278aa3270641b415f33b45f1e146401e"
+        },
+        "DJI_0345_2": {
+          "counts": {
+            "W0_committed": 12,
+            "W0_proposed": 12,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 4,
+            "eligible_tracks": 10,
+            "feasible_edges": 4,
+            "frames": 600,
+            "geometry_reject": 51,
+            "groups": 59,
+            "missing_confirmed_after_w0": 23,
+            "missing_ready_anchor": 13,
+            "mixed_groups": 0,
+            "proposed_T": 4,
+            "q_reject": 4,
+            "source_rows_T": 3083,
+            "top5_excluded": 0
+          },
+          "first_commit": 113,
+          "hashes": {
+            "mot": "14d99c5f897f0f3efc3bbb8a36dcea18aba3e2a790c53f825c7b8f28f407f26c",
+            "native_decisions": "528df45a785ca0d5cb3fa7e0b18220b1e6595261e17a871b769e2ed006011715",
+            "native_events": "b154229ad35cfc6e3893c30a41411949ac91c71d0ca2ed8b6b231a7ed609c398",
+            "state_chain": "cff84084b56cd1464ad34aeacee93048c1a3d015458d36566f34a008dfd82b8d",
+            "weak_events": "c1a7b01fba58239b70090871d43e8eacae50d6d284e286307606f022e8afe6b6"
+          },
+          "tcmo_sha256": "466bdc77e56587e4a025fa68a26d9359752cd03cb611dfbba6d08d43bb05cf75"
+        }
+      },
+      "sequences": 30,
+      "totals": {
+        "W0_committed": 731,
+        "W0_proposed": 731,
+        "W0_rejected": 0,
+        "ambiguous_candidates": 0,
+        "anchor_prior_reject": 27,
+        "assignment_tie": 0,
+        "committed_T": 181,
+        "cost_reject": 19,
+        "eligible_tracks": 1007,
+        "feasible_edges": 199,
+        "frames": 12590,
+        "geometry_reject": 38184,
+        "groups": 26246,
+        "missing_confirmed_after_w0": 2085,
+        "missing_ready_anchor": 1051,
+        "mixed_groups": 0,
+        "near_owner_reject": 612,
+        "proposed_T": 181,
+        "q_reject": 9160,
+        "source_rows_T": 124156,
+        "top5_excluded": 0
+      }
+    },
+    "M3": {
+      "five_stream_parity": false,
+      "frames": 12590,
+      "protocol_sha256": "cc53e82c606b4f7dd1249917a1274cccbe06173d5a1d2130f3896a02c0ee0a64",
+      "sequence": {
+        "DJI_0028_3": {
+          "counts": {
+            "W0_committed": 20,
+            "W0_proposed": 20,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 4,
+            "committed_V": 5,
+            "eligible_tracks": 31,
+            "feasible_edges": 9,
+            "frames": 570,
+            "geometry_reject": 496,
+            "groups": 534,
+            "missing_confirmed_after_w0": 67,
+            "missing_ready_anchor": 36,
+            "mixed_groups": 0,
+            "near_owner_reject": 68,
+            "proposed_T": 4,
+            "proposed_V": 5,
+            "q_reject": 39,
+            "source_rows_T": 5608,
+            "source_rows_V": 5510,
+            "top5_excluded": 0
+          },
+          "first_commit": 168,
+          "hashes": {
+            "mot": "e498ba4f2d6ae9e93489d360c87aee778e4ff0fb76fd1de16ec11c65174eeca3",
+            "native_decisions": "d479b0dd7a354865bbea7893b6c4cc5bc9a9277a7b94754215e3e1d91b782edb",
+            "native_events": "c36b1667c47e7bc4dabc89f174504b15effa5bf69bda451027434b26b7d6231e",
+            "state_chain": "f4d501df191e85ffcb8a5fb1c3cba20f95bc05df7656a418f2029a06d7019e3f",
+            "weak_events": "6b3b33f4df5b42217b37584e154e8ed627a198f663fe5c9118679bf883edcb29"
+          },
+          "tcmo_sha256": "da13ad72eecd3177678a7f838716788af508f1572ab4b987c008420d09a9efae"
+        },
+        "DJI_0030_2": {
+          "counts": {
+            "W0_committed": 10,
+            "W0_proposed": 10,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 1,
+            "assignment_tie": 0,
+            "eligible_tracks": 10,
+            "feasible_edges": 0,
+            "frames": 590,
+            "geometry_reject": 98,
+            "groups": 101,
+            "missing_confirmed_after_w0": 26,
+            "missing_ready_anchor": 15,
+            "mixed_groups": 0,
+            "near_owner_reject": 1,
+            "q_reject": 15,
+            "source_rows_T": 3421,
+            "source_rows_V": 3381,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "381b8bf4ce6255b349d32d3fe8cda3880001a7a89d98f8ce791d8536a93854e1",
+            "native_decisions": "8cef7b33ef368df26feb4ba8b50d51330a58206c3896de2ce76faa48a007e353",
+            "native_events": "582e35bd22b05981f93c67d2d3c4276ef0455e6a891ac8ee7e7f0b7b3d30b34f",
+            "state_chain": "491a0a65ae7f4775ac8d85fb2b7cb9f4977936886abe945a006fb2999e74ab39",
+            "weak_events": "b3df03e36be27858fcc81eaf0ddf65f001f3c8ad208deea71f4744ef3b18d990"
+          },
+          "tcmo_sha256": "3ffee9f7f7c1662ffb3abcfc2a1fdc6107b27e59e38b02f525e756ef58d00d56"
+        },
+        "DJI_0032_3": {
+          "counts": {
+            "W0_committed": 9,
+            "W0_proposed": 9,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 4,
+            "assignment_tie": 0,
+            "committed_T": 9,
+            "committed_V": 6,
+            "cost_reject": 3,
+            "eligible_tracks": 53,
+            "feasible_edges": 17,
+            "frames": 290,
+            "geometry_reject": 1170,
+            "groups": 1386,
+            "missing_confirmed_after_w0": 99,
+            "missing_ready_anchor": 42,
+            "mixed_groups": 0,
+            "near_owner_reject": 164,
+            "proposed_T": 9,
+            "proposed_V": 6,
+            "q_reject": 278,
+            "source_rows_T": 3935,
+            "source_rows_V": 4834,
+            "top5_excluded": 0
+          },
+          "first_commit": 3,
+          "hashes": {
+            "mot": "7d2b1c7826a67270b42da24187a6702b62be489d4b109b2c7ccb99b98bdf93b7",
+            "native_decisions": "61231bdd1772e624c4fb8912e46d6cc6f9386dd558072c65a6e249d1faecb445",
+            "native_events": "f956cfa68f51869a8045ebc4d84187831b65905656f628b535521a132810e3ac",
+            "state_chain": "0b880007609cf582093982df574d8619be7857b66d27551be541420edf63cc45",
+            "weak_events": "f42c591f4af70670ab78032bffc04cf69c8a99c0810bcb1005c94b0a9b43d9e8"
+          },
+          "tcmo_sha256": "3254c81d96621ee1475aaba3f18ad4fab91aa561b32830f1fffbd92df6c16633"
+        },
+        "DJI_0049_2": {
+          "counts": {
+            "W0_committed": 5,
+            "W0_proposed": 5,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_V": 2,
+            "eligible_tracks": 3,
+            "feasible_edges": 2,
+            "frames": 90,
+            "geometry_reject": 6,
+            "groups": 12,
+            "missing_confirmed_after_w0": 9,
+            "missing_ready_anchor": 6,
+            "mixed_groups": 0,
+            "proposed_V": 2,
+            "q_reject": 4,
+            "source_rows_T": 13,
+            "source_rows_V": 375,
+            "top5_excluded": 0
+          },
+          "first_commit": 36,
+          "hashes": {
+            "mot": "6e40a5c0bd6e43780f4e31c71fe02eb302928b6be103af1473a10f9ccf2c88be",
+            "native_decisions": "cab6d36eb3e60d5fb7582fe127c6313c1f00000ede147a4a17e633dbcc5dc24c",
+            "native_events": "952c683f6b3683ccc9d57bb638443182149158e2562c104421a59641b0112baf",
+            "state_chain": "13d75188429469fe6ccad1bdc4fe1a4d9db41a876d70f7ec29e8a413e2da6a4f",
+            "weak_events": "39482d38d18550884ce3f790d49f3a7f3421a666519a92105bcb331e84fd6b96"
+          },
+          "tcmo_sha256": "868b8c317438e73f73e0a98f907c07a6e783290db69618e739d43d0a20b5ef2f"
+        },
+        "DJI_0051_2": {
+          "counts": {
+            "W0_committed": 6,
+            "W0_proposed": 6,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 3,
+            "assignment_tie": 0,
+            "committed_V": 1,
+            "eligible_tracks": 8,
+            "feasible_edges": 1,
+            "frames": 580,
+            "geometry_reject": 18,
+            "groups": 34,
+            "missing_confirmed_after_w0": 37,
+            "missing_ready_anchor": 26,
+            "mixed_groups": 0,
+            "near_owner_reject": 8,
+            "proposed_V": 1,
+            "q_reject": 7,
+            "source_rows_T": 1269,
+            "source_rows_V": 1368,
+            "top5_excluded": 0
+          },
+          "first_commit": 563,
+          "hashes": {
+            "mot": "04d74ba6016e62b35092cee12c2aca586b93daf073ccc1420234850084fc3a49",
+            "native_decisions": "d04aa3800d06e0ba7abcec1a49da6fcd2e34862ca89565c55d30e9f13bb64f05",
+            "native_events": "bad3c51f9d3bddf47ed9f2366c0ed171610e83c98f8d61663c5b8ef24f9337c4",
+            "state_chain": "5fc93f433314940575faa04ecc11f40106f8ee2b34cc6345a776e0f659591b10",
+            "weak_events": "efabda2fe1aff075e8d824e4b50a07568e2ca2dbd255ca48601f7cffb8f99ef9"
+          },
+          "tcmo_sha256": "e80cbf7f73aa52d18289ac1474f26c5ee0b729256dc81aec12f204224133226e"
+        },
+        "DJI_0061_2": {
+          "counts": {
+            "W0_committed": 157,
+            "W0_proposed": 157,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 7,
+            "assignment_tie": 0,
+            "committed_T": 70,
+            "committed_V": 91,
+            "cost_reject": 30,
+            "eligible_tracks": 435,
+            "feasible_edges": 226,
+            "frames": 240,
+            "geometry_reject": 58905,
+            "groups": 35058,
+            "missing_confirmed_after_w0": 773,
+            "missing_ready_anchor": 331,
+            "mixed_groups": 35,
+            "near_owner_reject": 1686,
+            "proposed_T": 70,
+            "proposed_V": 91,
+            "q_reject": 16782,
+            "source_rows_T": 19705,
+            "source_rows_V": 23150,
+            "top5_excluded": 0
+          },
+          "first_commit": 3,
+          "hashes": {
+            "mot": "a72feb6ff6fa18f4259c611460ed580b371d81eb659e2aef62e49d1510bee56d",
+            "native_decisions": "d451739b0277458a82297b5367a72aebde6e2655e3f0e14c60cf29ca29e7a19a",
+            "native_events": "e4692a266fb0fe268722f03831507ef8d7f5e4fd8a45424f291cad36eec6f0fb",
+            "state_chain": "f7d22503ada02f7de5628a1c962d426c768e2aaf25a025b24feda950f859821c",
+            "weak_events": "18a9581cbe2c85126e2af19add841c976a108639c087d6744225170917ae0919"
+          },
+          "tcmo_sha256": "3dce45fb69d4c466c6da81c7a2666806a5277a5aee8b8d0c502dcfe0f64c02b6"
+        },
+        "DJI_0073_3": {
+          "counts": {
+            "W0_committed": 76,
+            "W0_proposed": 76,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 21,
+            "assignment_tie": 0,
+            "committed_T": 10,
+            "committed_V": 8,
+            "cost_reject": 2,
+            "eligible_tracks": 76,
+            "feasible_edges": 34,
+            "frames": 360,
+            "geometry_reject": 5392,
+            "groups": 6100,
+            "missing_confirmed_after_w0": 175,
+            "missing_ready_anchor": 99,
+            "mixed_groups": 32,
+            "near_owner_reject": 756,
+            "proposed_T": 10,
+            "proposed_V": 8,
+            "q_reject": 783,
+            "source_rows_T": 16107,
+            "source_rows_V": 16571,
+            "top5_excluded": 0
+          },
+          "first_commit": 23,
+          "hashes": {
+            "mot": "7dfad6a7a4c7d73441b03691315faacf858320979febf1f2069b6111d0bf925e",
+            "native_decisions": "098488d5e34bed89be24ea5c86ab7d6189109ef10e17040d6e511c55d960596a",
+            "native_events": "ac4110e0d52d88becdf2eb10ff29572e9fc45879a567205b86eb061dac0ea448",
+            "state_chain": "291230db46ae0fbcd8993bafddbf216e87d2dd297eb3150dfb9772780bb15aa2",
+            "weak_events": "7e4843a35d2928e879e7756f78bf66ed782e7eec287fe528de971963adbf4738"
+          },
+          "tcmo_sha256": "25c43d8e91cf1fcf55e362a704c183e9652ef3eca51ef32274ec5fc89316455c"
+        },
+        "DJI_0109_1": {
+          "counts": {
+            "W0_committed": 2,
+            "W0_proposed": 2,
+            "W0_rejected": 0,
+            "eligible_tracks": 0,
+            "frames": 90,
+            "missing_confirmed_after_w0": 2,
+            "missing_ready_anchor": 2,
+            "source_rows_T": 100,
+            "source_rows_V": 373
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "5f28c041297fb932f1da030f003c409f7f6d564ad3743eaaeb412472b520f132",
+            "native_decisions": "054a8435890d1d1adbcb6d3e14aa948d11c023da6d72ff6f3cb597d9f28765a9",
+            "native_events": "c8f0c77739f210d2fb32e3bbc010fa174aeba5f77ba868b4076b493814a5f8f4",
+            "state_chain": "d851dbda34257b286199ddb9fbc88b33f059a308e4cb3d6f749cca95072da4a9",
+            "weak_events": "79e4e37b7d385411901993a759e88ff18bb22f5bfa728598ca931ad8393cc209"
+          },
+          "tcmo_sha256": "b1f48b73074ee863d5a0c00a9d91e1cb1c8d3308bead5e0b7759553229f67d15"
+        },
+        "DJI_0119_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "eligible_tracks": 0,
+            "frames": 180,
+            "source_rows_T": 193,
+            "source_rows_V": 242
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "6d10856ef08245e31a0d44433a903f27329d223e507d25eab44568a9ff683ced",
+            "native_decisions": "fee4462f810f93c1b79713bbb71963549ddbf9fc117be4acb2a8fc5359484c8d",
+            "native_events": "0f6821f1463d69cb09ac7fe52d812b7967c55fce04bd46bda526fb33f5a26f95",
+            "state_chain": "b1611301ab17d8419d7f75acc9ab7458b9a4140cf100547776fbf1cd787c2b72",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "a9d68dc227263f24557260cb30d2162eab02251d157d2372125851dd78ea9963"
+        },
+        "DJI_0129_2": {
+          "counts": {
+            "W0_committed": 8,
+            "W0_proposed": 8,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "eligible_tracks": 2,
+            "feasible_edges": 0,
+            "frames": 590,
+            "geometry_reject": 1,
+            "groups": 2,
+            "missing_confirmed_after_w0": 5,
+            "missing_ready_anchor": 3,
+            "mixed_groups": 0,
+            "q_reject": 1,
+            "source_rows_T": 718,
+            "source_rows_V": 759,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "a251b851a199dac14f9019b2029620129b274a8021b676b69b9c58b0ec464a1f",
+            "native_decisions": "c003215490feacc38d07e43db870d8c22cc407bcb70e83d20fb20887ee6df408",
+            "native_events": "289c50c6f2b2ddd65ed16839468bacbe4ec3425b94eea0dfbf127ed28c84267b",
+            "state_chain": "7d93cb8975b50cd3307f5a1d2275cff10c126ab63e1a39dc951fe4592c6d5890",
+            "weak_events": "c0823e1e5668597a532404368479488ce30db0f325e4d51493e5a5a59fd94338"
+          },
+          "tcmo_sha256": "b35c23b2086640e1b5100d4b4a79fbeb193bd7a542be014158f9aa1d579b3d9c"
+        },
+        "DJI_0141_2": {
+          "counts": {
+            "W0_committed": 74,
+            "W0_proposed": 74,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 3,
+            "assignment_tie": 0,
+            "committed_T": 2,
+            "committed_V": 14,
+            "eligible_tracks": 39,
+            "feasible_edges": 16,
+            "frames": 410,
+            "geometry_reject": 2661,
+            "groups": 2654,
+            "missing_confirmed_after_w0": 106,
+            "missing_ready_anchor": 67,
+            "mixed_groups": 0,
+            "near_owner_reject": 167,
+            "proposed_T": 2,
+            "proposed_V": 14,
+            "q_reject": 837,
+            "source_rows_T": 6692,
+            "source_rows_V": 30305,
+            "top5_excluded": 0
+          },
+          "first_commit": 71,
+          "hashes": {
+            "mot": "a2e1dcee672752388f45cd0b7f64c33c58133e8460a3e559f99545dfbccdd3df",
+            "native_decisions": "57cd07ef6d8b2401946b5de46e92ae069acde34ddcf556cf96730e29075a637a",
+            "native_events": "ac61ff1a48a07b70ac74ca4314d1cc4c18890f9ee2967862e00530fc2c2674d1",
+            "state_chain": "2d0e2d7d10779ef7445ee016f37f30089586c8135b55f86110c0fd5cc711c49f",
+            "weak_events": "4e2c54c81ace682857d0f71758cd6cc5105f85186b5faf3144bf84f3d795046f"
+          },
+          "tcmo_sha256": "ae9bd855553e043fd98048e37e2de04b5bfd7a641dbf22059ccc95dd7e041119"
+        },
+        "DJI_0155_2": {
+          "counts": {
+            "W0_committed": 2,
+            "W0_proposed": 2,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 3,
+            "committed_V": 1,
+            "cost_reject": 1,
+            "eligible_tracks": 7,
+            "feasible_edges": 4,
+            "frames": 410,
+            "geometry_reject": 16,
+            "groups": 32,
+            "missing_confirmed_after_w0": 12,
+            "missing_ready_anchor": 5,
+            "mixed_groups": 0,
+            "proposed_T": 3,
+            "proposed_V": 1,
+            "q_reject": 11,
+            "source_rows_T": 714,
+            "source_rows_V": 1383,
+            "top5_excluded": 0
+          },
+          "first_commit": 79,
+          "hashes": {
+            "mot": "10943c359e5b1c1dee70c65d5640ed16ba2a0143b9c82c08b1ad16a3ac947de0",
+            "native_decisions": "33ab785ebb8db58b860ae008d32c52029cbb4b9c15d95910c99d9c77fd38386e",
+            "native_events": "afd6e24d466961e2c1cfc60cd64e4e72be77864a3a38d755a01f9b9a1394112c",
+            "state_chain": "5e73c0778ee09b4ba3f144f16d8ec449fb4cc5dedd154a4d6bc9619379175a50",
+            "weak_events": "a2ace30addf3e62632dd3ad301365cdb1f45f1246f87f2cd2dcbe0b4234c41bd"
+          },
+          "tcmo_sha256": "10d9b5daffd84bbebb55de40c525dd6209f8ab7120e420e2de3865bc031e4121"
+        },
+        "DJI_0159_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 1,
+            "assignment_tie": 0,
+            "eligible_tracks": 2,
+            "feasible_edges": 0,
+            "frames": 250,
+            "geometry_reject": 4,
+            "groups": 4,
+            "missing_confirmed_after_w0": 12,
+            "missing_ready_anchor": 9,
+            "mixed_groups": 0,
+            "source_rows_T": 218,
+            "source_rows_V": 223,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "f7e7fafe5345a8161e13f6b9a1574fe11e44c59f5deee79d20844ca260e2bd63",
+            "native_decisions": "b46a39d66c282ae141368de148eb74caead7f334431e9eac5a78b3cea8317561",
+            "native_events": "37d187891fdc830e1b92e797da2efa682164629cef1c2b5c14d6ea3b7bf72cfe",
+            "state_chain": "274b996d33bfc1513a4b3c4cee25df77626c78fdda05ed79bc8629da71e01e10",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "b82d6032fc6adb642df42d1719c43f1f997ec4b0a90757d734f26657c5d7d886"
+        },
+        "DJI_0169_3": {
+          "counts": {
+            "W0_committed": 23,
+            "W0_proposed": 23,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 3,
+            "committed_V": 8,
+            "eligible_tracks": 34,
+            "feasible_edges": 11,
+            "frames": 290,
+            "geometry_reject": 761,
+            "groups": 922,
+            "missing_confirmed_after_w0": 70,
+            "missing_ready_anchor": 36,
+            "mixed_groups": 3,
+            "near_owner_reject": 126,
+            "proposed_T": 3,
+            "proposed_V": 8,
+            "q_reject": 165,
+            "source_rows_T": 3515,
+            "source_rows_V": 5681,
+            "top5_excluded": 0
+          },
+          "first_commit": 12,
+          "hashes": {
+            "mot": "44516d8de76fd0137b480ef6711f190d1b54944c10a80f1ce18f58dbf81c162c",
+            "native_decisions": "09d87093f95d6baa57d27c3ab26d76e8211faaa785aed4e4bc87162e750b6b8a",
+            "native_events": "1e4ab02e1be68e438071ec632722edee81ee2f2e41da2158e41fcb7de17abf84",
+            "state_chain": "57c91849fcaf0c5d477ac093bd146ffba3f81c676f36d667c1cb55445b3ec57c",
+            "weak_events": "13f5422d1d12ed106f124f93680bea65c096bcf32c70524633863cc9e949e747"
+          },
+          "tcmo_sha256": "1c4d6f5ebe123c2300f69f796f905181ca728bf31a75d750fdd259ecb6d75413"
+        },
+        "DJI_0173_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 4,
+            "assignment_tie": 0,
+            "committed_V": 1,
+            "eligible_tracks": 10,
+            "feasible_edges": 1,
+            "frames": 450,
+            "geometry_reject": 15,
+            "groups": 23,
+            "missing_confirmed_after_w0": 36,
+            "missing_ready_anchor": 22,
+            "mixed_groups": 0,
+            "near_owner_reject": 1,
+            "proposed_V": 1,
+            "q_reject": 6,
+            "source_rows_T": 389,
+            "source_rows_V": 445,
+            "top5_excluded": 0
+          },
+          "first_commit": 446,
+          "hashes": {
+            "mot": "0cdfcfeb2b9a2634bdbbbc9dc5dec89586089c25645b8d4e3fc1dc6032074f91",
+            "native_decisions": "4d01714e87e5307d64be59d5681a966ed1f15b6449bac1c1901185b4da08c1cd",
+            "native_events": "0d90f65b50c4e515411ef4762882079726dd41adb9c0cb8ee1520bc4a1fc8587",
+            "state_chain": "ac0d32f8717948decede4aef5ac3f385d6d05732e564758d0cf52c1f059ca629",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "f94d0711007ece650ec644e31c579aef722c888529f97c265dab4ce5f6718f9b"
+        },
+        "DJI_0181_3": {
+          "counts": {
+            "W0_committed": 58,
+            "W0_proposed": 58,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 5,
+            "assignment_tie": 0,
+            "committed_T": 3,
+            "committed_V": 6,
+            "cost_reject": 1,
+            "eligible_tracks": 39,
+            "feasible_edges": 12,
+            "frames": 320,
+            "geometry_reject": 1390,
+            "groups": 1959,
+            "missing_confirmed_after_w0": 109,
+            "missing_ready_anchor": 65,
+            "mixed_groups": 8,
+            "near_owner_reject": 145,
+            "proposed_T": 3,
+            "proposed_V": 6,
+            "q_reject": 475,
+            "source_rows_T": 9481,
+            "source_rows_V": 7080,
+            "top5_excluded": 0
+          },
+          "first_commit": 11,
+          "hashes": {
+            "mot": "b5815c8ad8423180bd9d00ef32dcf08a194b33e5afbe299003b75bfc7a2cb73f",
+            "native_decisions": "cdd78cd81eb9f41cf201e6fe25c87d233fa12eec4de2d6ba06acb72865d8566d",
+            "native_events": "6983d3d5ed93ce63dd146599c0e841326d23501cba27d84917897489576d7a1a",
+            "state_chain": "7e2e6b48d7a2ac4632537e2e717ef15ffc6d17e91ddf20c83892125dc7223d10",
+            "weak_events": "0ffb93e0e6cdec9d79071afcc257f16a90bbe692bf4aa9bdd36bc31f1d6f720d"
+          },
+          "tcmo_sha256": "53895e677431b9df7f1a20a4098ec0a7f7879bbbe278e0458f59f9d745fa69c9"
+        },
+        "DJI_0221_2": {
+          "counts": {
+            "W0_committed": 1,
+            "W0_proposed": 1,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 8,
+            "cost_reject": 2,
+            "eligible_tracks": 12,
+            "feasible_edges": 8,
+            "frames": 590,
+            "geometry_reject": 21,
+            "groups": 44,
+            "missing_confirmed_after_w0": 26,
+            "missing_ready_anchor": 14,
+            "mixed_groups": 0,
+            "proposed_T": 8,
+            "q_reject": 13,
+            "source_rows_T": 1196,
+            "source_rows_V": 884,
+            "top5_excluded": 0
+          },
+          "first_commit": 35,
+          "hashes": {
+            "mot": "3b2d9abab5520b71f8bcaad80d99e330d588fef9e3db3494a1ae107e1ca93280",
+            "native_decisions": "720a3a23a730c6e9f905d96761c95f9077fa4fd503c92f5491f8d5505fca851f",
+            "native_events": "987f3fdc3a5cb30c9774e1d9a56dc2200700a4084565f6eb765fabcf7f842a9b",
+            "state_chain": "fc2ff20eaf20311b2cf4a0cc40ab8dc036b6a3ff9996e5552c80e47cae756f68",
+            "weak_events": "62dabce7e7b1c847ff8ec5a3e53c6d4fe5e78431d8e585c1379a2932f701bf2c"
+          },
+          "tcmo_sha256": "0ad7664966ec775de07f38164f484af93db25a10508adb30c44d3c790ab4fdc3"
+        },
+        "DJI_0225_1": {
+          "counts": {
+            "W0_committed": 13,
+            "W0_proposed": 13,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 1,
+            "assignment_tie": 0,
+            "committed_V": 7,
+            "cost_reject": 2,
+            "eligible_tracks": 27,
+            "feasible_edges": 10,
+            "frames": 329,
+            "geometry_reject": 543,
+            "groups": 654,
+            "missing_confirmed_after_w0": 59,
+            "missing_ready_anchor": 31,
+            "mixed_groups": 2,
+            "near_owner_reject": 36,
+            "proposed_V": 7,
+            "q_reject": 117,
+            "source_rows_T": 2493,
+            "source_rows_V": 5069,
+            "top5_excluded": 0
+          },
+          "first_commit": 42,
+          "hashes": {
+            "mot": "35b4bf32636afefdc6d1377908ffbbe035d3e69823daf5bd081b70c87a83fc85",
+            "native_decisions": "1fb38cbd46cfc3572bb1d710584c8e483bdc356af4b33668d70b70149da326ed",
+            "native_events": "4e338b805661624756016d1f463782f54db36d78eae60f439cf23e25df1400e8",
+            "state_chain": "fc33ec9ab10b77f1cdf4fc08fb9f367bfde07bc71ea053319b2bfcb5105dc290",
+            "weak_events": "dcf2d6ac3b709f5fabf183f53cd87d59945d3fc7cb3c7e4c5bacd13e13674a27"
+          },
+          "tcmo_sha256": "bae4b47bcf38c33bf54ff4823378209742613efac496371b997bf465cf9b1f63"
+        },
+        "DJI_0237_2": {
+          "counts": {
+            "W0_committed": 7,
+            "W0_proposed": 7,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_V": 3,
+            "eligible_tracks": 9,
+            "feasible_edges": 3,
+            "frames": 410,
+            "geometry_reject": 123,
+            "groups": 149,
+            "missing_confirmed_after_w0": 20,
+            "missing_ready_anchor": 11,
+            "mixed_groups": 0,
+            "near_owner_reject": 4,
+            "proposed_V": 3,
+            "q_reject": 19,
+            "source_rows_T": 4271,
+            "source_rows_V": 1010,
+            "top5_excluded": 0
+          },
+          "first_commit": 58,
+          "hashes": {
+            "mot": "94b1a9cd07a28de882e180a39b7d2685a56002bf1c6110247bb39b16543dace9",
+            "native_decisions": "94fef5321c87c40406518790212fba9b49e2fe69390c477f55e345a57e3a2cde",
+            "native_events": "28db635634860c2ba2dd7310fd2c4d7f8bd887056232296deb60a59156e19920",
+            "state_chain": "0fc998d749308f8e98b79f5dae581c1f15ab1c1e98c83d5578017393b2782b7a",
+            "weak_events": "c61ae2c5e05645ab075aaa5db936638b9d54e2e2089a7ea5ff14f07c5ab6b719"
+          },
+          "tcmo_sha256": "770cf5f71180e7f016b8a1cc52d279e878bb69053e09604a5e4ac7fe892fbd0f"
+        },
+        "DJI_0255_1": {
+          "counts": {
+            "W0_committed": 1,
+            "W0_proposed": 1,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 2,
+            "eligible_tracks": 9,
+            "feasible_edges": 2,
+            "frames": 600,
+            "geometry_reject": 16,
+            "groups": 23,
+            "missing_confirmed_after_w0": 15,
+            "missing_ready_anchor": 6,
+            "mixed_groups": 0,
+            "proposed_T": 2,
+            "q_reject": 5,
+            "source_rows_T": 576,
+            "source_rows_V": 780,
+            "top5_excluded": 0
+          },
+          "first_commit": 185,
+          "hashes": {
+            "mot": "6e22c914c263781f1363d4368548ba9259a4ef8879e101e682c147103331e153",
+            "native_decisions": "f37c59f03705a943f96f5dbe09f1fd060a5868f7e41a731c1aa60f98783dd4c4",
+            "native_events": "b56774f8d86c36d23a035e257362e322ec48db86eefecf5994d957e2f9562eaa",
+            "state_chain": "b1c050070938db1bd652c43ddc452387b784d4bbdfe643b67643cd78519c8347",
+            "weak_events": "e9893ebea0d6e6c394ab6bfb23ac1bca219d3819ba33665d176516a819a5094b"
+          },
+          "tcmo_sha256": "2fb535d465cc7c2af30b969b88f11c088e4103a165a07e58064ddac97653ac22"
+        },
+        "DJI_0257_2": {
+          "counts": {
+            "W0_committed": 2,
+            "W0_proposed": 2,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 1,
+            "assignment_tie": 0,
+            "committed_V": 2,
+            "eligible_tracks": 9,
+            "feasible_edges": 2,
+            "frames": 590,
+            "geometry_reject": 26,
+            "groups": 41,
+            "missing_confirmed_after_w0": 23,
+            "missing_ready_anchor": 13,
+            "mixed_groups": 0,
+            "near_owner_reject": 4,
+            "proposed_V": 2,
+            "q_reject": 9,
+            "source_rows_T": 1931,
+            "source_rows_V": 1121,
+            "top5_excluded": 0
+          },
+          "first_commit": 48,
+          "hashes": {
+            "mot": "90060db9304dcdc2498b41564f0a005bd38d72cd8873835a30a227bcfb035d75",
+            "native_decisions": "e90830721549eaea4fee0efa5a52af265618a0dbfd559007bfc6c9165b0ef6d8",
+            "native_events": "5a172e39c8900273167ac99df4767af2e20998f40071e37bdc054a2338afa5b1",
+            "state_chain": "228895bfda31f4add396d0827e1e008570d960afca98a0f2702ce726beafcc8d",
+            "weak_events": "8c4c89563cfcafddd270d8c724e2b6acaba6c39373ed63b2c6ad017ba0c70999"
+          },
+          "tcmo_sha256": "e081f03dd23a3e83970a3cd65524a86dfb526e7a841bda067c013af41e82bffc"
+        },
+        "DJI_0277_2": {
+          "counts": {
+            "W0_committed": 6,
+            "W0_proposed": 6,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 1,
+            "eligible_tracks": 8,
+            "feasible_edges": 1,
+            "frames": 366,
+            "geometry_reject": 37,
+            "groups": 22,
+            "missing_confirmed_after_w0": 17,
+            "missing_ready_anchor": 9,
+            "mixed_groups": 0,
+            "near_owner_reject": 2,
+            "proposed_T": 1,
+            "source_rows_T": 987,
+            "source_rows_V": 965,
+            "top5_excluded": 0
+          },
+          "first_commit": 213,
+          "hashes": {
+            "mot": "363ede052ac39e8fb8a608039ce4038a7ade91ddb90ff0e373a3243c60196c2f",
+            "native_decisions": "6be2bfa3bf9a9514d961bb30a564ea0202bfb04f64071c6025093b3eeeeb5459",
+            "native_events": "593e4a7d729c0e46bb7536649b69bc2d3d3cc83891d2af3fe8861346b22d40ae",
+            "state_chain": "38b1b6e0178d04c0859935040de20e156ac285e4aba8ee79cbd425e2218c7910",
+            "weak_events": "04d9c71d4cedcad15ec8bff41500a10bc6239bb405bb6e3852fd3ab44af2dc5c"
+          },
+          "tcmo_sha256": "d11eb313accd239920a75f7d03e4723609d607bbe55393b36d62f30a71c69a01"
+        },
+        "DJI_0283_1": {
+          "counts": {
+            "W0_committed": 35,
+            "W0_proposed": 35,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 8,
+            "committed_V": 7,
+            "cost_reject": 2,
+            "eligible_tracks": 33,
+            "feasible_edges": 16,
+            "frames": 450,
+            "geometry_reject": 642,
+            "groups": 801,
+            "missing_confirmed_after_w0": 70,
+            "missing_ready_anchor": 37,
+            "mixed_groups": 0,
+            "near_owner_reject": 85,
+            "proposed_T": 8,
+            "proposed_V": 7,
+            "q_reject": 183,
+            "source_rows_T": 5032,
+            "source_rows_V": 6982,
+            "top5_excluded": 0
+          },
+          "first_commit": 9,
+          "hashes": {
+            "mot": "cb4530088249bbeca6cfcd1f31be71ca0cd14459a721da1d3b09449839777489",
+            "native_decisions": "d4f33932e353f77e6172a38fc6833faf2f65d170fab34ede946a8c6bd26997b5",
+            "native_events": "43cf0f8c345d131097748a10911896b0b657493d2adcca566041e22b32897862",
+            "state_chain": "7dac8b0c7d8df9aad345e2b3b100351748426fc25dc10dc674960b590eaec5f7",
+            "weak_events": "dcc49421b329653aa9ea1829d6b773422627dfa49eeb52eea534244d25585231"
+          },
+          "tcmo_sha256": "b332aaf783baad02d31577edd92b47c6fb35511e76f44dc1578fadb95d05d244"
+        },
+        "DJI_0303_2": {
+          "counts": {
+            "W0_committed": 10,
+            "W0_proposed": 10,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 3,
+            "committed_V": 7,
+            "cost_reject": 3,
+            "eligible_tracks": 33,
+            "feasible_edges": 15,
+            "frames": 577,
+            "geometry_reject": 193,
+            "groups": 317,
+            "missing_confirmed_after_w0": 66,
+            "missing_ready_anchor": 33,
+            "mixed_groups": 0,
+            "near_owner_reject": 3,
+            "proposed_T": 3,
+            "proposed_V": 7,
+            "q_reject": 115,
+            "source_rows_T": 3346,
+            "source_rows_V": 2408,
+            "top5_excluded": 0
+          },
+          "first_commit": 43,
+          "hashes": {
+            "mot": "f70de949b973c24f99f35f83748d6dd086016a16e73d9ba31eca72232c4f22a3",
+            "native_decisions": "261a205ba521e93ca3e24e9b05e194c69622241efb3896c45ea40f1dc3c597cb",
+            "native_events": "9d76f4f93035bcabe02d85b186fa870c8c978eb88aac110d32364e6688908a6b",
+            "state_chain": "47269a78141f283cd168305c49d1ad77af16742b94ebdf50ec36170395735ccc",
+            "weak_events": "1bff3755b2b40f5b49cd2303c6ad90f27336a8af12519d8085958d9c83e21b3a"
+          },
+          "tcmo_sha256": "708b0aa4e0f148b7a8181df2c3965d176cb213239a1961afb3f3407fad62e846"
+        },
+        "DJI_0307_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "eligible_tracks": 0,
+            "frames": 180,
+            "source_rows_T": 153,
+            "source_rows_V": 44
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "a8495a971dfabe97f68796b2b1e19001b7d353943aca30747461ca2d4833cb39",
+            "native_decisions": "6fba25a257240fee6b4c1ccc51aca1bb353641e2248ed358e1e85ad2b286e96e",
+            "native_events": "9d051fa8dc43f7ae95142ac9f3f1ab5473ba1b526059aa6b026a602b1a8893db",
+            "state_chain": "9999a53da44f570a198595a1d781c5479e4c9a8053d8399c8040d9776e3a8561",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "36394c5f4fc0d05ed89455b798ec6cb94915621dacfe9cc4545932bbf018c004"
+        },
+        "DJI_0309_4": {
+          "counts": {
+            "W0_committed": 15,
+            "W0_proposed": 15,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "anchor_prior_reject": 4,
+            "assignment_tie": 0,
+            "committed_T": 1,
+            "committed_V": 3,
+            "eligible_tracks": 26,
+            "feasible_edges": 5,
+            "frames": 603,
+            "geometry_reject": 81,
+            "groups": 125,
+            "missing_confirmed_after_w0": 68,
+            "missing_ready_anchor": 38,
+            "mixed_groups": 0,
+            "near_owner_reject": 5,
+            "proposed_T": 1,
+            "proposed_V": 3,
+            "q_reject": 34,
+            "source_rows_T": 1205,
+            "source_rows_V": 1971,
+            "top5_excluded": 0
+          },
+          "first_commit": 401,
+          "hashes": {
+            "mot": "dcb21fbe55e93bebec10349f0f60c281ff36d8ee1309571b3744537dfd082f86",
+            "native_decisions": "9171870d49c5ef85d32332660c922ca18f0ac5fdae2337f553f3ee416f10862c",
+            "native_events": "b8fcf61acef0f92144b4d23a5f8e5ab7241d43a101c7510dce232a81f9b5cd03",
+            "state_chain": "0c02f83fec4d4726761fc4a2efc46ef9d9097ea4b8057f732a0b23564bb13f4d",
+            "weak_events": "743bb592b61b4102f41e3bc6a02b8d11e99a02cb019a2776c02dbc175d9b90f7"
+          },
+          "tcmo_sha256": "c61995b7a8b4aee3c14b0258c57095425ed79d0c43823d16aaf28d769cfbeb28"
+        },
+        "DJI_0325_2": {
+          "counts": {
+            "W0_committed": 0,
+            "W0_proposed": 0,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "eligible_tracks": 2,
+            "feasible_edges": 0,
+            "frames": 595,
+            "geometry_reject": 8,
+            "groups": 9,
+            "missing_confirmed_after_w0": 3,
+            "missing_ready_anchor": 1,
+            "mixed_groups": 0,
+            "q_reject": 1,
+            "source_rows_T": 2783,
+            "source_rows_V": 217,
+            "top5_excluded": 0
+          },
+          "first_commit": null,
+          "hashes": {
+            "mot": "f15cb6ea13a8002dad776275cb9b0d5fa0bb001c83844fc9f448ec87d231d142",
+            "native_decisions": "b099dc1fc55a124d381496103bcc567f8a8a6340df0b56a9edcbbf79e906a713",
+            "native_events": "37079655755dc5ad5705b4d589a662478b28c681d23242cf7f36c6cb6ec05c20",
+            "state_chain": "65c64d374777f466e257b5f425ef48edb1849a707fafdc52568dcdf31be643d5",
+            "weak_events": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "tcmo_sha256": "11e1d288fa211c3999741e6e1ebc6de0a5c95e19cb2bed7a95a2e85592ba82d1"
+        },
+        "DJI_0327_3": {
+          "counts": {
+            "W0_committed": 169,
+            "W0_proposed": 169,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 11,
+            "committed_V": 27,
+            "cost_reject": 1,
+            "eligible_tracks": 62,
+            "feasible_edges": 45,
+            "frames": 390,
+            "geometry_reject": 7608,
+            "groups": 8348,
+            "missing_confirmed_after_w0": 236,
+            "missing_ready_anchor": 174,
+            "mixed_groups": 0,
+            "near_owner_reject": 20,
+            "proposed_T": 11,
+            "proposed_V": 27,
+            "q_reject": 1417,
+            "source_rows_T": 22277,
+            "source_rows_V": 34725,
+            "top5_excluded": 0
+          },
+          "first_commit": 37,
+          "hashes": {
+            "mot": "37a6b27a331064c0f17f1c879693f5fb918e546e84fd0fc0a906b9df8fd5ca76",
+            "native_decisions": "9bd61ccf0d246bdb45e01e2cc937e416c9483b877d0fd27388734316c5d5f959",
+            "native_events": "2ec22c15bc34dfaf57bffa25ca4f90c569f21c63ac2c765f4ff07f2ed4a8a8e2",
+            "state_chain": "82b1c5e88b57d1f4113b483fafc662aaad24f94b9bd3d41f19b4c2d2b0ec2922",
+            "weak_events": "1dd5508dc10b8eccc1bc9c003187f76152e5c8f61efa5dcf416eb1fa248f7837"
+          },
+          "tcmo_sha256": "af4bb7ba49f01cdfc351a32e4b554b615273a90f3b2cf3b90387ed153b795336"
+        },
+        "DJI_0339_2": {
+          "counts": {
+            "W0_committed": 14,
+            "W0_proposed": 14,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 9,
+            "eligible_tracks": 14,
+            "feasible_edges": 9,
+            "frames": 600,
+            "geometry_reject": 64,
+            "groups": 112,
+            "missing_confirmed_after_w0": 36,
+            "missing_ready_anchor": 22,
+            "mixed_groups": 0,
+            "proposed_T": 9,
+            "q_reject": 39,
+            "source_rows_T": 2745,
+            "source_rows_V": 2030,
+            "top5_excluded": 0
+          },
+          "first_commit": 49,
+          "hashes": {
+            "mot": "337a53ff56a4e43290140d9d777f546b45de125191b1bfdda9bece0206524bce",
+            "native_decisions": "f3483affa8356d8fc1b615b83c4a8d4b37181b50cf6a133e8d689040ad90ec97",
+            "native_events": "63b8e6317c9694522ada10f0ec91e50a4e03e4451103113c05736563d7a2c941",
+            "state_chain": "f0b23105024ae3b5d3781d1e81143d8ffa65e256f0fbb5236deaa52b7b2bf1e6",
+            "weak_events": "3fab20c0f76ec267811b49419deb3378e26dca31499d0553c42528e4768509d4"
+          },
+          "tcmo_sha256": "7385084cc9a5c10aac312812e65d968ad0a34d9bde9fceca43e64b68c0c90b0a"
+        },
+        "DJI_0345_2": {
+          "counts": {
+            "W0_committed": 12,
+            "W0_proposed": 12,
+            "W0_rejected": 0,
+            "ambiguous_candidates": 0,
+            "assignment_tie": 0,
+            "committed_T": 4,
+            "committed_V": 1,
+            "eligible_tracks": 10,
+            "feasible_edges": 5,
+            "frames": 600,
+            "geometry_reject": 53,
+            "groups": 64,
+            "missing_confirmed_after_w0": 24,
+            "missing_ready_anchor": 14,
+            "mixed_groups": 0,
+            "proposed_T": 4,
+            "proposed_V": 1,
+            "q_reject": 6,
+            "source_rows_T": 3083,
+            "source_rows_V": 516,
+            "top5_excluded": 0
+          },
+          "first_commit": 70,
+          "hashes": {
+            "mot": "13f7e277fe84a777ded5cf77edc15dfec0e47f915968e73134672c7dc274fbb7",
+            "native_decisions": "c55e4b308ed505975dabeae07a2a266156d96e1aaa729fd9d235260acd6ecb59",
+            "native_events": "550f216f407cda94733566368d63c73532e12bbd07aa54dafa32d236f0357f98",
+            "state_chain": "decc54ba9cf70c94e5eac55f256543e2c60ce128f497e64b52baaaba89e80997",
+            "weak_events": "c1a7b01fba58239b70090871d43e8eacae50d6d284e286307606f022e8afe6b6"
+          },
+          "tcmo_sha256": "1bed5c97d4b804ed32ef4d617b7af4c1bd36abcc918cfb6ffd52a329d411a2f4"
+        }
+      },
+      "sequences": 30,
+      "totals": {
+        "W0_committed": 735,
+        "W0_proposed": 735,
+        "W0_rejected": 0,
+        "ambiguous_candidates": 24,
+        "anchor_prior_reject": 31,
+        "assignment_tie": 0,
+        "committed_T": 151,
+        "committed_V": 200,
+        "cost_reject": 47,
+        "eligible_tracks": 1003,
+        "feasible_edges": 454,
+        "frames": 12590,
+        "geometry_reject": 80348,
+        "groups": 59530,
+        "missing_confirmed_after_w0": 2201,
+        "missing_ready_anchor": 1167,
+        "mixed_groups": 80,
+        "near_owner_reject": 3281,
+        "proposed_T": 151,
+        "proposed_V": 200,
+        "q_reject": 21361,
+        "source_rows_T": 124156,
+        "source_rows_V": 160402,
+        "top5_excluded": 0
+      }
+    }
+  },
+  "lengths": {
+    "DJI_0028_3": 570,
+    "DJI_0030_2": 590,
+    "DJI_0032_3": 290,
+    "DJI_0049_2": 90,
+    "DJI_0051_2": 580,
+    "DJI_0061_2": 240,
+    "DJI_0073_3": 360,
+    "DJI_0109_1": 90,
+    "DJI_0119_2": 180,
+    "DJI_0129_2": 590,
+    "DJI_0141_2": 410,
+    "DJI_0155_2": 410,
+    "DJI_0159_2": 250,
+    "DJI_0169_3": 290,
+    "DJI_0173_2": 450,
+    "DJI_0181_3": 320,
+    "DJI_0221_2": 590,
+    "DJI_0225_1": 329,
+    "DJI_0237_2": 410,
+    "DJI_0255_1": 600,
+    "DJI_0257_2": 590,
+    "DJI_0277_2": 366,
+    "DJI_0283_1": 450,
+    "DJI_0303_2": 577,
+    "DJI_0307_2": 180,
+    "DJI_0309_4": 603,
+    "DJI_0325_2": 595,
+    "DJI_0327_3": 390,
+    "DJI_0339_2": 600,
+    "DJI_0345_2": 600
+  },
+  "status": "R1_FOUR_ARM_REPLAY_PASS",
+  "streams": [
+    "mot",
+    "native_events",
+    "state_chain",
+    "weak_events",
+    "native_decisions"
+  ]
+}

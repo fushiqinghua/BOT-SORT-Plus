@@ -1,0 +1,135 @@
+{
+  "R2_run": false,
+  "classification": {
+    "all": {
+      "FP": {
+        "history_unknown": 57,
+        "native_identity_not_verified": 9,
+        "native_ir_other_gt": 10,
+        "native_same_gt_no_rgb_label": 2,
+        "same_gt_localization_residual": 3,
+        "same_gt_offset_crosses_050": 6
+      },
+      "TP": {
+        "CLEAR_anchor_TP": 57,
+        "history_unknown": 7
+      }
+    },
+    "focus": {
+      "FP": {
+        "history_unknown": 24,
+        "native_identity_not_verified": 8,
+        "native_ir_other_gt": 7,
+        "same_gt_localization_residual": 1,
+        "same_gt_offset_crosses_050": 1
+      },
+      "TP": {
+        "CLEAR_anchor_TP": 37,
+        "history_unknown": 3
+      }
+    }
+  },
+  "focus": {
+    "FN_delta": -18,
+    "FP_delta": 28,
+    "IDSW_delta": 6,
+    "IR_commit_FP": 41,
+    "IR_commit_TP": 40,
+    "M1_only_switch": 15,
+    "M1_only_switch_native_high": 13,
+    "M1_only_switch_native_low": 1,
+    "M1_only_switch_native_unconfirmed": 1,
+    "M1_strict": 59,
+    "M3_only_switch": 21,
+    "M3_only_switch_B_recovery": 1,
+    "M3_only_switch_native_high": 16,
+    "M3_only_switch_native_low": 2,
+    "M3_only_switch_native_unconfirmed": 2,
+    "M3_strict": 81,
+    "new_fp": 52,
+    "new_fp_B_recovery": 1,
+    "new_fp_TCMO_T": 35,
+    "new_fp_W0": 1,
+    "new_fp_native_high": 14,
+    "new_fp_native_low": 1,
+    "new_nonIR_fp_contiguous_after_IR5": 4,
+    "new_nonIR_fp_with_prior_IR5": 6,
+    "removed_fp": 24,
+    "shared_fp": 4426,
+    "shared_switch": 184,
+    "strict_M1_not_M3": 3,
+    "strict_M3_IR": 32,
+    "strict_M3_IR_and_M1_FN": 24,
+    "strict_M3_RGB_and_M1_FN": 1,
+    "strict_M3_not_M1": 25,
+    "strict_both": 56
+  },
+  "full": {
+    "FN_delta": -40,
+    "FP_delta": 69,
+    "IDSW_delta": 9,
+    "IR_commit_FP": 87,
+    "IR_commit_TP": 64,
+    "M1_only_switch": 20,
+    "M1_only_switch_native_high": 18,
+    "M1_only_switch_native_low": 1,
+    "M1_only_switch_native_unconfirmed": 1,
+    "M1_strict": 96,
+    "M3_only_switch": 29,
+    "M3_only_switch_B_recovery": 1,
+    "M3_only_switch_native_high": 21,
+    "M3_only_switch_native_low": 2,
+    "M3_only_switch_native_unconfirmed": 5,
+    "M3_strict": 133,
+    "new_fp": 110,
+    "new_fp_B_recovery": 2,
+    "new_fp_TCMO_T": 77,
+    "new_fp_W0": 1,
+    "new_fp_native_high": 18,
+    "new_fp_native_low": 12,
+    "new_nonIR_fp_contiguous_after_IR5": 15,
+    "new_nonIR_fp_with_prior_IR5": 19,
+    "removed_fp": 41,
+    "shared_fp": 16587,
+    "shared_switch": 334,
+    "strict_M1_not_M3": 3,
+    "strict_M3_IR": 49,
+    "strict_M3_IR_and_M1_FN": 39,
+    "strict_M3_RGB_and_M1_FN": 1,
+    "strict_M3_not_M1": 40,
+    "strict_both": 93
+  },
+  "info": {
+    "FP_pairing": "same observation row and birth, then same observation row, then same native birth",
+    "IR_shift_diagnostic": "frozen 2D Kalman gain times paired-GT center difference, using archived prior; offline diagnostic only",
+    "after_IR_max": 5,
+    "auxiliary_ir_manifest_sha256": "3fe5c7d0742e5eb2d9b3ecd84937e909617c6cf2a3f2a91103e37dcabb2de21f",
+    "membership": "CLEAR switch event key (sequence,frame,GT id)",
+    "track_birth_key": "(native birth frame, frozen detector row) within a sequence",
+    "trackeval": "12c8791b303e0a0b50f753af204249e622d0281a"
+  },
+  "prediction_rerun": false,
+  "stages": {
+    "all": {
+      "B_recovery": -11,
+      "TCMO_T": 87,
+      "TCMO_V": -14,
+      "W0": -1,
+      "native_birth": 0,
+      "native_high": 7,
+      "native_low": -1,
+      "native_unconfirmed": 2
+    },
+    "focus": {
+      "B_recovery": -7,
+      "TCMO_T": 41,
+      "TCMO_V": -9,
+      "W0": 1,
+      "native_birth": 0,
+      "native_high": 9,
+      "native_low": -8,
+      "native_unconfirmed": 1
+    }
+  },
+  "status": "R1_FROZEN_FORENSICS_COMPLETE"
+}

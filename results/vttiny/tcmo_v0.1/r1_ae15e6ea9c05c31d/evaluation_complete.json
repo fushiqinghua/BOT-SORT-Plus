@@ -1,0 +1,17 @@
+{
+  "prediction_bundle_sha256": "dfdb806ee57ea64746484715b6a67f34b78887092ac5a113261c76975adc9a58",
+  "report_sha256": {
+    "REPORT.md": "5ae81d0c0e8c61c692adde4297d213d3184ac6a14c4351c89dc48e1820754121",
+    "comparison.csv": "d281f89ffda8f7d68abbf25d44b4ae4ea2273213bd38993a4e323a40fff8f41c",
+    "coverage_overlap.csv": "69d84aa3d30b8b38761314f1ef7d128306a08a16921a87a0467d3eb1b9edab9c",
+    "deltas.csv": "0919e3575ba1ed371437ee787a8676381078b587d187eda2f0ceed2563298e8f",
+    "followup.csv": "02131a019d94e4d972d3c386ceadae6d1fae2865942e04ca1e64987ae189a1d1",
+    "per_sequence.csv": "b5333e585f8e1c10ce6db37cd0525df58241152315c0ee1df8743bbc9cda8240",
+    "private_direct_events.csv": "a440526de123108b618dc40f43d55fbdac4314e50fd74fc0b8a0065ed4ab2c16",
+    "source_usage.csv": "0519af365ed89a515e6ab727719a5506b827072a90f1bc026e27cb4268617234",
+    "source_usage_per_sequence.csv": "4325c83cbc62250bc489e4dfbb1a360804ca943b88e73f9ed6f2128e6e8d8976",
+    "summary.json": "091b96e67b51fae6f256a282b093438172d7f1beb97deaf9c3dc9d86518a5c36"
+  },
+  "status": "R1_REQUESTED_FOUR_ARMS_COMPLETE",
+  "verification_sha256": "24cbeb5e1703d8befb8b707ed36a837186885bd81034528db7d660cde362c8e5"
+}

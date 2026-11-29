@@ -1,0 +1,12 @@
+{
+  "status": "R2_COMPLETE",
+  "summary_sha256": "92d4bb1e21fa34dbe8adb4d3bc823bb8efd40932c58bb99096f58231590c2b93",
+  "table_sha256": {
+    "case_frames.csv": "74173bc8a6d7f5afd0e8e22df0a6a1fdaea3063b044fca9967656f9191ae8418",
+    "comparison.csv": "032a36dcc530b3335f41719d67293f545a49cc1ed56586030840e7d3ece562ba",
+    "deltas.csv": "caf77db3afe576fc4c45cc9c9269a7b67ec412f55fa3ff4d630394f150e0933c",
+    "noise_paired.csv": "8aa5bbb380540b8764ae4c485f8794137d013d466735b2b2a4d8e8da194bc12a",
+    "per_sequence.csv": "1cd2f86f3166ba9b78dc581a4e632ef473a0d97bec5e6dc651ac48ace58577bc"
+  },
+  "trackeval_summary_sha256": "9ef6f1761e6cd225a630b01fa50a4f4c2b3fb9efdbfb811fc50da5bdf3c3f457"
+}

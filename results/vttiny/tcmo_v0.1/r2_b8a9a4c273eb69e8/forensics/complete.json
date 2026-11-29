@@ -1,0 +1,22 @@
+{
+  "analysis_code": {
+    "analyze_m5.py": "51a839a97c45722b09713e4bcbabf10833d33f97be5bb10abe785418e03a386a",
+    "m5_ledger.py": "f19fbff41b166fc2d42e48ac5d798aa689660500ef6c4e490cbc66e62997afa7"
+  },
+  "files_sha256": {
+    "focus_timelines.json": "cc49c07d55eec06553ac18212583ac4b018d9f3a1efec429cd74ab3292cbabde",
+    "frame_counts_focus.csv": "d1a98aaac62201ca61ef1714d910b204195b6b386898091a4a23d94afb6f1721",
+    "per_sequence.csv": "2b6e461e4c3fa14b7bc274abe87a55f5ac6fad7d2891a0cb6a2ad2beb6fc4a6b",
+    "relocated_switches.csv": "5a59ac8a9dd4c33c7a847f6f412b83f0f11f30e99164387e4de6d2edc70dec87",
+    "same_state_clear.csv": "ac18bb3037bca79b6abf5af8fc598e9b691d20f56b1f8c052641616beda2a5d9",
+    "same_state_observations_focus.csv": "326d361f4b8ee5bd9d9f36996f69e1b2ab60fe7e57b69f062615abc884f8cc36",
+    "shared_feedback_episodes.csv": "0598ea131433e0fa756b9043e29bf044b82e411d5891a18510de52369240f4fb",
+    "stage_deltas.csv": "9ca6568c154d03ca5a1f0e213c7383a0824290a3225e79806398515636b8fc1b",
+    "summary.json": "8d1edb39a86b0044ed8b21f5dbdf1ca58f0c5fd8ed6f81aeebf26364b1448bc4",
+    "switches.csv": "0e37c1d61072874292e54e5df5b65ccd3174ec8e9844f6845e22483d1a9b074f",
+    "unpaired_fp_focus.csv": "8a1c89d8b6cf0301e90fae9586cb7571d41551e4f5c0c0fe70849ca2af421446"
+  },
+  "r2_prediction_kit_sha256": "542f1ee59a8bd42ce5d00626d251e2cf351faadfd0ac3b01529a5dc30b279075",
+  "r2_summary_sha256": "92d4bb1e21fa34dbe8adb4d3bc823bb8efd40932c58bb99096f58231590c2b93",
+  "status": "M5_FORENSICS_COMPLETE"
+}

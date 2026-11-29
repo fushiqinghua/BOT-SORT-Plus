@@ -1,0 +1,11 @@
+{
+  "status": "R2_M4_COMPLETE",
+  "summary_sha256": "79149dd665dd4384bfc4ea080db24ae01ef5c9c682a5c8d766563cb1d515223f",
+  "table_sha256": {
+    "case_frames.csv": "89d22c522ec34b02df248066574a22c9e0227f3a9835dd7a59d78e6e18c5ed8f",
+    "comparison.csv": "4ab2ae88965865e4f638745134eae1ee9d09be93e5d1846527a73d17fc49e5d8",
+    "deltas.csv": "7f0c0ea48f97c1bbbcbccf98b0f1fb4b112c6a237cbeb2fb8f0b72cf5637ec46",
+    "per_sequence.csv": "a46dd1ee26142d923a656fea7b2f2edca61cbdb09536c6dcad28bc1db6fe3929"
+  },
+  "trackeval_summary_sha256": "f9fd42468af1995c4d1d9b4dfbf29dcadbef0741ac2083b4efbda4b79616f1c4"
+}
