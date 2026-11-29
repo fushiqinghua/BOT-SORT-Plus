@@ -4,14 +4,15 @@
 
 ## 当前使用入口
 
-**先读取 [当前绘图规范 v1.1](guidelines/CURRENT.md)，再读取任务对应的真实方法素材，最后选择视觉参考。** 学术风格优先：接近 CVPR、ICCV、ECCV 与 IEEE Transactions 系列论文方法图的视觉表达，而非套用会议模板或照搬其他领域的算法。
+**先读取 [当前绘图规范 v1.2](guidelines/CURRENT.md)，再读取任务对应的真实方法素材，最后选择视觉参考。** 学术风格优先：接近 CVPR、ICCV、ECCV 与 IEEE Transactions 系列论文方法图的视觉表达，而非套用会议模板或照搬其他领域的算法。
 
 | 资产 | 用途 |
 |---|---|
-| [guidelines/CURRENT.md](guidelines/CURRENT.md) | 当前已确认规则（与 v1.1 原文逐字节一致） |
+| [guidelines/CURRENT.md](guidelines/CURRENT.md) | 当前已确认规则（与 v1.2 原文逐字节一致） |
 | [guidelines/v1.0.md](guidelines/v1.0.md) | 首版历史规范 |
-| [guidelines/v1.1.md](guidelines/v1.1.md) | 新增 CVPR/IEEE 总体视觉目标 |
-| [palette.json](palette.json) | 从 v1.1 原文提取的 JSON 色板 |
+| [guidelines/v1.1.md](guidelines/v1.1.md) | 历史版本：CVPR/IEEE 总体视觉目标 |
+| [guidelines/v1.2.md](guidelines/v1.2.md) | 当前版本：中文硕士论文图件默认中文优先 |
+| [palette.json](palette.json) | 从 v1.1 提取且 v1.2 沿用的 JSON 色板 |
 | [templates/figure_prompt.md](templates/figure_prompt.md) | 可直接复用的绘图任务指令 |
 | [templates/review_checklist.md](templates/review_checklist.md) | 定稿验收清单 |
 | [references/README.md](references/README.md) | 视觉参考图索引、来源与使用边界 |
@@ -23,10 +24,10 @@
 
 1. 切换到本分支读取 CURRENT、色板、Prompt 和验收清单；无需切换算法代码即可直接用 GitHub 文件链接读取。
 2. 提供本任务的真实方法材料。RAC-MOT 的 F2/F3/F4 分别参照 `paper_writing/materials/02_method_G.md`、`02_method_W.md`、`02_method_B.md`（正式绘制时从最新定型分支核对，不以本分支的历史方法快照替代）。
-3. 明确图的宏观抽象层次，按真实信息流安排非均匀空间。使用白底、低饱和度色块、黑色细线与箭头，短标签和可编辑变量；不照搬参考图算法。
+3. 明确图的宏观抽象层次，按真实信息流安排非均匀空间。使用白底、低饱和度色块、黑色细线与箭头，简洁中文标签和可编辑变量；保留必要正式算法缩写、专有名称及数学符号，避免重复双语；不照搬参考图算法。
 4. 提交可编辑 PPTX 与高清 PNG；实际渲染、缩小检查、逐张人工复核。未复核图不得标作最终论文图。
 
-F1、F2 已通过用户复核；F2 最终采用 v1.1 规范及真实时序 RGB frame pair。[F2 归档记录](https://github.com/fushiqinghua/BOT-SORT-Plus/tree/paper_writing/paper_writing/figures/formal/F2_RA-GMC) 已提交 paper_writing；二进制原件待补交，以实际文件与指纹核验为准。F3/F4 待绘制和复核。规范版本仍为 v1.1。
+F1、F2 已通过用户复核；F2 最终采用 v1.1 规范及真实时序 RGB frame pair。[F2 归档记录](https://github.com/fushiqinghua/BOT-SORT-Plus/tree/paper_writing/paper_writing/figures/formal/F2_RA-GMC) 已提交 paper_writing；二进制原件待补交，以实际文件与指纹核验为准。F3 英文候选图已绘制，中文化与复核待完成；F4 待绘制。当前规范为 v1.2，中文优先；既有已复核图不自动重绘。
 
 ## 版本管理
 

@@ -1,6 +1,6 @@
 # Figure Design · 论文绘图经验与可复用规范
 
-**分支：`figure_design` ｜ 当前绘图规范：[v1.1](figure_design/guidelines/CURRENT.md)**
+**分支：`figure_design` ｜ 当前绘图规范：[v1.2](figure_design/guidelines/CURRENT.md)**
 
 本分支专门用于积累、版本化管理和跨任务复用论文绘图经验。它从 `paper_writing` 的 [262ab3a](https://github.com/fushiqinghua/BOT-SORT-Plus/commit/262ab3adf7eb4ef1599bada613de82b968c9a964) 派生，保留原算法与研究素材作为历史快照，不作为算法迭代、实验运行或正式论文撰写分支。
 
@@ -14,7 +14,7 @@
 
 | 入口 | 用途 |
 |---|---|
-| [当前绘图规范 CURRENT.md](figure_design/guidelines/CURRENT.md) | **新绘图任务首先阅读**；当前为 v1.1 |
+| [当前绘图规范 CURRENT.md](figure_design/guidelines/CURRENT.md) | **新绘图任务首先阅读**；当前为 v1.2（中文优先） |
 | [绘图经验库详细导航](figure_design/README.md) | 完整资料说明及管理规则 |
 | [标准色板 palette.json](figure_design/palette.json) | 可供绘图脚本直接读取的统一颜色 |
 | [通用绘图 Prompt](figure_design/templates/figure_prompt.md) | 可直接提供给 ChatGPT、Codex 或人工绘图者 |
@@ -34,7 +34,8 @@ figure_design/
 ├── guidelines/
 │   ├── CURRENT.md               # 当前正式规范
 │   ├── v1.0.md                  # 历史版本：基础绘图经验
-│   └── v1.1.md                  # 当前版本：强化CVPR/IEEE视觉目标
+│   ├── v1.1.md                  # 历史版本：强化CVPR/IEEE视觉目标
+│   └── v1.2.md                  # 当前版本：中文硕士论文中文优先
 ├── references/
 │   ├── README.md                # 参考图来源及归档状态
 │   └── visual_grammar.svg       # 自主绘制的通用视觉语法
@@ -51,7 +52,8 @@ figure_design/
 | 空间组织 | 先明确真实信息流，再按分支、汇聚与输出分配空间；不机械等宽分栏 |
 | 信息抽象 | 图中只保留主要操作、数据结构与必要变量；详细推导、阈值及示例留给正文 |
 | 配色 | 白底、低饱和度平面色块、黑色细轮廓和箭头 |
-| 字体 | Times New Roman 为主；模块名称统一；数学变量采用衬线斜体及正确上下标 |
+| 图内语言 | 中文硕士论文默认简洁中文标签；仅保留必要算法缩写、专有名称、公式、符号和单位；不默认双语 |
+| 字体 | 中文统一微软雅黑；英文缩写和数字采用 Times New Roman；数学变量采用衬线斜体及正确上下标 |
 | 图形语法 | 按真实数据结构选择轨迹序列、特征块、变换网格、边界框或运算节点 |
 | 画布 | 根据内容选择比例，不强制16:9；仅有独立表达需要时增加子图 |
 | 技术真实性 | 不虚构算法、评分、矩阵、融合机制或实验结果；真实数据与示意明确区分 |
@@ -90,6 +92,8 @@ figure_design/
 
 严格按当前规范组织正式论文级方法图，优先保证接近 CVPR/IEEE 的
 学术风格、技术准确性、必要的宏观抽象和清晰的信息流。
+本项目为中文硕士论文，默认使用中文标题、模块名称、操作、状态、图例和坐标轴；
+保留必要的正式算法缩写、专有名称及数学符号，不重复中英文标签。
 只绘制当前指定图，提供可编辑 PPTX 和实际渲染的高清预览；
 用户复核通过后才定稿或归档，不自动绘制下一张图。
 ```
@@ -104,10 +108,10 @@ figure_design/
 |---|---|---|---|
 | F1 | RAC-MOT 总体架构 | [总体方法与集成流程](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/modules/common/README.md) | 精修版已通过用户复核；不因规范更新自动重绘 |
 | F2 | RA-GMC 模块结构 | [G 详细方法](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/materials/02_method_G.md) | 真实时序图版已通过用户复核；[归档记录](https://github.com/fushiqinghua/BOT-SORT-Plus/tree/paper_writing/paper_writing/figures/formal/F2_RA-GMC)，二进制待补交 |
-| F3 | AC-WOC 模块结构 | [W 详细方法](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/materials/02_method_W.md) | 待绘制、复核 |
+| F3 | AC-WOC 模块结构 | [W 详细方法](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/materials/02_method_W.md) | 英文候选图已绘制，中文化及复核待完成 |
 | F4 | STIR 模块结构 | [B 详细方法](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/materials/02_method_B.md) | 待绘制、复核 |
 
-F1、F2 已通过用户复核，不表示源 PPT 已经上传本分支。F2 的复核记录和指纹已提交 paper_writing；原始二进制文件待补交，以实际归档核验为准。F3/F4 尚未定稿。图件状态后续在 CHANGELOG 与资产清单同步维护。
+F1、F2 已通过用户复核，不表示源 PPT 已经上传本分支。F2 的复核记录和指纹已提交 paper_writing；原始二进制文件待补交，以实际归档核验为准。F3 英文候选图已绘制，需按 v1.2 中文化后复核；F4 待绘制。图件状态后续在 CHANGELOG 与资产清单同步维护。
 
 其他研究入口：[引言](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/materials/01_introduction.md) · [实验分析](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/materials/03_experiments_analysis.md) · [图表素材](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/figures/README.md)。
 
@@ -117,6 +121,7 @@ F1、F2 已通过用户复核，不表示源 PPT 已经上传本分支。F2 的�
 |---|---|
 | [v1.0](figure_design/guidelines/v1.0.md) | 从参考图和多轮反馈提炼配色、布局、视觉语法、宏观抽象及交付规则 |
 | [v1.1](figure_design/guidelines/v1.1.md) | 明确 CVPR/IEEE 学术方法图视觉目标，更新 Prompt 与验收清单 |
+| [v1.2](figure_design/guidelines/v1.2.md) | 中文硕士论文图件默认中文优先，保留必要缩写、专有名称及数学符号；同步字体、Prompt 和验收清单 |
 | 后续版本 | 仅在新经验得到复核后新增；暂不预设具体内容 |
 
 - 已确认的新经验写入 `guidelines/vX.Y.md`，不覆盖旧版本。

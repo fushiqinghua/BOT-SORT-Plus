@@ -4,7 +4,7 @@
   "branch": "figure_design",
   "base_branch": "paper_writing",
   "base_commit": "262ab3adf7eb4ef1599bada613de82b968c9a964",
-  "current_version": "1.1",
+  "current_version": "1.2",
   "guideline_files": [
     {
       "path": "guidelines/v1.0.md",
@@ -17,6 +17,12 @@
       "original_name": "论文方法图绘制规范_v1.1.md",
       "sha256": "d3916c1e281d57d53276ce87676d2ce7ed1844380f73febafed171713581d816",
       "git_blob": "71130f1ddf64399d9b89eaf39da37230a2a62084"
+    },
+    {
+      "path": "guidelines/v1.2.md",
+      "original_name": "论文方法图绘制规范_v1.2.md",
+      "sha256": "dd8c228ce6a00fee6d8565191b5c0acc7b99e4b274777f8e45508d8eb09199e9",
+      "git_blob": "48ba971296f186a20e3e70b7889ecda3a18ddcfc"
     }
   ],
   "current_path": "guidelines/CURRENT.md",
@@ -42,15 +48,15 @@
     },
     {
       "path": "guidelines/CURRENT.md",
-      "git_blob": "71130f1ddf64399d9b89eaf39da37230a2a62084"
+      "git_blob": "48ba971296f186a20e3e70b7889ecda3a18ddcfc"
     },
     {
       "path": "README.md",
-      "git_blob": "5d0d0ea825297bd6c6e418685ab3cc516d984c17"
+      "git_blob": "20c93f2785b969e101aebce826cb475f7e49311f"
     },
     {
       "path": "CHANGELOG.md",
-      "git_blob": "c2eb9916bca5aead55dd5ded883813d176a73b34"
+      "git_blob": "af12be71a169de3ee31a6e09700da097ae25f6db"
     },
     {
       "path": "palette.json",
@@ -58,11 +64,11 @@
     },
     {
       "path": "templates/figure_prompt.md",
-      "git_blob": "944d5a7e966ec47493f023f308a5a0cab9d068fa"
+      "git_blob": "aa3e0ef848fbf884b6c85023e890fde6c689a6a8"
     },
     {
       "path": "templates/review_checklist.md",
-      "git_blob": "256f0775247eb9b52a1f719cece609a513113577"
+      "git_blob": "aed567a7d63cd5d96a8a01c0c5a5c1154ddd201c"
     },
     {
       "path": "references/README.md",
@@ -71,12 +77,16 @@
     {
       "path": "references/visual_grammar.svg",
       "git_blob": "a88d61cf37a816a977bdfe1770cca9f4d4704650"
+    },
+    {
+      "path": "guidelines/v1.2.md",
+      "git_blob": "48ba971296f186a20e3e70b7889ecda3a18ddcfc"
     }
   ],
   "figure_status": {
     "F1": "user_reviewed",
     "F2": "user_reviewed_binary_upload_pending",
-    "F3": "pending",
+    "F3": "english_draft_chinese_revision_pending",
     "F4": "pending"
   },
   "figure_archive": {
@@ -89,5 +99,10 @@
       "status_at_review_record": "BINARY_UPLOAD_PENDING",
       "verification": "See paper_writing archive manifest and actual files."
     }
+  },
+  "language_policy": {
+    "default": "zh-CN",
+    "scope": "Chinese master's thesis figures",
+    "exceptions": "Necessary algorithm abbreviations, proper names, mathematical notation, formulae and units; English/bilingual figure only on explicit task request."
   }
 }
