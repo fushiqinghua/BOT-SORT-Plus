@@ -1,0 +1,662 @@
+{
+  "schema": "r6_extended_plan_v1",
+  "status": "PLANNED_NOT_RUN",
+  "source_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "publication_commit": "bf2fd873f15fe7b39316aa18c655ab3dc606521a",
+  "trackeval_commit": "12c8791b303e0a0b50f753af204249e622d0281a",
+  "scope": "official_test_development_not_held_out",
+  "reference": "native",
+  "r6_arms": [
+    "bytetrack",
+    "ocsort",
+    "botsort_no_reid",
+    "native",
+    "BG_R_low10",
+    "BG_R_low075",
+    "BG_R_low05",
+    "Final"
+  ],
+  "extra_arms": [
+    "deepsort",
+    "strongsort",
+    "deepocsort",
+    "imprassoc"
+  ],
+  "main_arms": [
+    "deepsort",
+    "strongsort",
+    "bytetrack",
+    "ocsort",
+    "deepocsort",
+    "imprassoc",
+    "botsort_no_reid",
+    "native",
+    "Final"
+  ],
+  "threshold_arms": [
+    "BG_R_low10",
+    "BG_R_low075",
+    "BG_R_low05",
+    "Final"
+  ],
+  "lengths": {
+    "DJI_0028_3": 570,
+    "DJI_0030_2": 590,
+    "DJI_0032_3": 290,
+    "DJI_0049_2": 90,
+    "DJI_0051_2": 580,
+    "DJI_0061_2": 240,
+    "DJI_0073_3": 360,
+    "DJI_0109_1": 90,
+    "DJI_0119_2": 180,
+    "DJI_0129_2": 590,
+    "DJI_0141_2": 410,
+    "DJI_0155_2": 410,
+    "DJI_0159_2": 250,
+    "DJI_0169_3": 290,
+    "DJI_0173_2": 450,
+    "DJI_0181_3": 320,
+    "DJI_0221_2": 590,
+    "DJI_0225_1": 329,
+    "DJI_0237_2": 410,
+    "DJI_0255_1": 600,
+    "DJI_0257_2": 590,
+    "DJI_0277_2": 366,
+    "DJI_0283_1": 450,
+    "DJI_0303_2": 577,
+    "DJI_0307_2": 180,
+    "DJI_0309_4": 603,
+    "DJI_0325_2": 595,
+    "DJI_0327_3": 390,
+    "DJI_0339_2": 600,
+    "DJI_0345_2": 600
+  },
+  "expected_gt_instances": 179772,
+  "expected_metric_rows": 372,
+  "expected_mot_files": 360,
+  "original_protocol_sha256": "9f89e3c08f9d0c8c9ce2dbd54302776f153900060846251cbba4fa9ee99d9d06",
+  "r5b_audit_sha256": "105478b94df64e0c2f1efd57ac598bef28107d7a574e6bc60841505ea1aeac9c",
+  "frozen_source_blobs": {
+    "tools/evaluate_vttiny.py": "8bc8d8101b39f05bd09c249711e5f3a4027be792",
+    "tools/evaluate_botsort_plus.py": "bea38792ccb56f0c401524cfca142f9b9ce511b2",
+    "tools/vttiny_tracking_common.py": "1bee7a4cede336133e4394f715c27308a5cc015e",
+    "botsort_plus/io.py": "e65f1ab6225a86f553442dad1adcd46524182ec0",
+    "provenance/trackeval.json": "c3f3c22ab08b3b20fc0cf53dc8ffcec918a4f447"
+  },
+  "reference_blobs": {
+    "results/vttiny/thesis-finalization/r6/protocol.json": "f6cfb29e4b8f95a95a0894a2bc03caf66433e82a",
+    "results/vttiny/thesis-finalization/r6/metrics/summary.json": "de9f6b0f765bd786063c54a925b52f3ef03158ce",
+    "results/vttiny/thesis-finalization/r6/score_complete.json": "d7c6ed2e03be1ccbc6d3ba290cef78b23a04be35",
+    "results/vttiny/yolo11m_rgb_rgbt/rgbt/metrics/summary.json": "72e4fe372b907fe3305d85f959c51ec2aa0f8589",
+    "results/vttiny/yolo11m_rgb_rgbt/rgbt/original_detection_sha256.json": "da7b95b45242e8fb109f2687465b2a86bc56f5a2",
+    "results/vttiny/yolo11m_rgb_rgbt/rgbt/reid_encoder.json": "d11c376b36af4b89cc8c1b74301cd76662884a60",
+    "results/vttiny/rgb_reid_calibration/selection.json": "d94074060eea4203abd84dab621ab93319218438"
+  },
+  "historical_mot": {
+    "deepsort": {
+      "DJI_0028_3": {
+        "git_blob": "1afd48d304b2001350598241181a444d5f66d100",
+        "bytes": 430401
+      },
+      "DJI_0030_2": {
+        "git_blob": "e02d5b2eebf232191358cad1a8f2a451f9d01731",
+        "bytes": 220656
+      },
+      "DJI_0032_3": {
+        "git_blob": "8e2bcffd3a307a97d9cc75aa06cd449d835f8991",
+        "bytes": 311638
+      },
+      "DJI_0049_2": {
+        "git_blob": "aefcc57676ae94e386c3df2e1c3e4226fe70badd",
+        "bytes": 8882
+      },
+      "DJI_0051_2": {
+        "git_blob": "eaba97c29c37348fe6184bf242fb10cb0d6afa03",
+        "bytes": 74708
+      },
+      "DJI_0061_2": {
+        "git_blob": "c03e00b614d912ae623e9fd21348ae5c6d0c181d",
+        "bytes": 979631
+      },
+      "DJI_0073_3": {
+        "git_blob": "d4a465b9a2a77d0557fe2220f89dc60b07f5cfa8",
+        "bytes": 1353595
+      },
+      "DJI_0109_1": {
+        "git_blob": "db5e63f305e1ba5bb80fa9697320058109876167",
+        "bytes": 6724
+      },
+      "DJI_0119_2": {
+        "git_blob": "c7b83171998f57d1d172798987af0d5c2196f715",
+        "bytes": 17418
+      },
+      "DJI_0129_2": {
+        "git_blob": "f9243c230edd759c3d60816d5b74f2aab1ec078f",
+        "bytes": 53562
+      },
+      "DJI_0141_2": {
+        "git_blob": "f5924d2e8c474733087ee0eb327a5de774002c73",
+        "bytes": 734681
+      },
+      "DJI_0155_2": {
+        "git_blob": "ff5aaf43b66750b7b76307b96766acfc8ae96e1b",
+        "bytes": 6850
+      },
+      "DJI_0159_2": {
+        "git_blob": "86cf99903b1da645852de200d2e548288121b857",
+        "bytes": 2855
+      },
+      "DJI_0169_3": {
+        "git_blob": "f1907b9dd04060f87c5792e75362f88a596024ca",
+        "bytes": 396952
+      },
+      "DJI_0173_2": {
+        "git_blob": "84d22c76c4593b21967358ef559bd015daf9e4d8",
+        "bytes": 44232
+      },
+      "DJI_0181_3": {
+        "git_blob": "c0ebcdb1fdf06cba8fd71a1653174d637c5b2129",
+        "bytes": 448958
+      },
+      "DJI_0221_2": {
+        "git_blob": "a19b9e9a17947efe42e8975ff4fd67925a35354b",
+        "bytes": 21032
+      },
+      "DJI_0225_1": {
+        "git_blob": "4655a65918ff30c020a040fa7af6f6513858a8ae",
+        "bytes": 211195
+      },
+      "DJI_0237_2": {
+        "git_blob": "3c4dbdcd8dff28aa4feb9f98356b2f36a9f5a2ed",
+        "bytes": 51168
+      },
+      "DJI_0255_1": {
+        "git_blob": "3c4a083055523f3ae87bdca924df4c2cbbfb3630",
+        "bytes": 40402
+      },
+      "DJI_0257_2": {
+        "git_blob": "98d3caee4a702a269549f34c3ce8242c785fece0",
+        "bytes": 72884
+      },
+      "DJI_0277_2": {
+        "git_blob": "aabe551199cc664c14082f8ed8008397d53cceb8",
+        "bytes": 81161
+      },
+      "DJI_0283_1": {
+        "git_blob": "0937bcb5b5a8f06354074bf0e7f2465ff4770c86",
+        "bytes": 445822
+      },
+      "DJI_0303_2": {
+        "git_blob": "81d10c86b773483328092a6c3f3d71f38c38763d",
+        "bytes": 97883
+      },
+      "DJI_0307_2": {
+        "git_blob": "e469b9184e8478a7b6b9767f457723a68cb6a483",
+        "bytes": 3306
+      },
+      "DJI_0309_4": {
+        "git_blob": "cb51ef306a55937535abd7755bfbd8514b58d8f7",
+        "bytes": 33375
+      },
+      "DJI_0325_2": {
+        "git_blob": "0bb361e43f65dcb98b3553e6d8dd9cbab76ed879",
+        "bytes": 3015
+      },
+      "DJI_0327_3": {
+        "git_blob": "bae4b638838a0f786314479f09363a37b96e74a9",
+        "bytes": 787358
+      },
+      "DJI_0339_2": {
+        "git_blob": "5b462a50658eecd30f17bf591b2107cb1df677b4",
+        "bytes": 122486
+      },
+      "DJI_0345_2": {
+        "git_blob": "558bd29778ecb03cdc45216115f455882b23877d",
+        "bytes": 75066
+      }
+    },
+    "strongsort": {
+      "DJI_0028_3": {
+        "git_blob": "9976438dcab4b7b8107c215a83881bd9bee06f82",
+        "bytes": 396791
+      },
+      "DJI_0030_2": {
+        "git_blob": "a45cbc47800bd9c5c979db5a31097e3cefc27745",
+        "bytes": 165474
+      },
+      "DJI_0032_3": {
+        "git_blob": "94f80b4af75faa54e6d9bf540f4f371fa9af7d3e",
+        "bytes": 285047
+      },
+      "DJI_0049_2": {
+        "git_blob": "5fdb8e92c1c2337cb6f5e10df6f164df03156d78",
+        "bytes": 3246
+      },
+      "DJI_0051_2": {
+        "git_blob": "db90537c3e94804986c811efbce780d06a092ec6",
+        "bytes": 67507
+      },
+      "DJI_0061_2": {
+        "git_blob": "7c2082b7c4e710d865961189cc63a012bbc0e4dc",
+        "bytes": 734858
+      },
+      "DJI_0073_3": {
+        "git_blob": "25c5dd44119915e7ce381f55c38e8c2537b0c81e",
+        "bytes": 1218622
+      },
+      "DJI_0109_1": {
+        "git_blob": "8ce2ee4f796f8d210dca1532fd07c284ed1efe00",
+        "bytes": 5464
+      },
+      "DJI_0119_2": {
+        "git_blob": "c34a11255eb15fff9a6bd21d652525a3a7922458",
+        "bytes": 13722
+      },
+      "DJI_0129_2": {
+        "git_blob": "69d158bfa702785b69fcc212b92b263b38e3ee1d",
+        "bytes": 40008
+      },
+      "DJI_0141_2": {
+        "git_blob": "94b0f378d2da80e849cffa39fd701a63347e5be9",
+        "bytes": 628543
+      },
+      "DJI_0155_2": {
+        "git_blob": "26e14ba68bf58057d51a2fe0864355b4908ce12f",
+        "bytes": 4087
+      },
+      "DJI_0159_2": {
+        "git_blob": "e9e04e0de27a962d17c0c97d48d042f808272c0e",
+        "bytes": 107
+      },
+      "DJI_0169_3": {
+        "git_blob": "5fdf474a84d22aab5fa00b93c257fa480a4d653c",
+        "bytes": 314905
+      },
+      "DJI_0173_2": {
+        "git_blob": "809d7891bed786fd786d992be1b05878595a26b5",
+        "bytes": 23325
+      },
+      "DJI_0181_3": {
+        "git_blob": "ff3f0ef51e0ba5f2344df5435de9aaed6c134bc1",
+        "bytes": 388096
+      },
+      "DJI_0221_2": {
+        "git_blob": "1dff83dffe34c61412ec5b296c6a4ad59d893dde",
+        "bytes": 11828
+      },
+      "DJI_0225_1": {
+        "git_blob": "775a5e1280a123762a8ae4c55d0a5deabfb7ac99",
+        "bytes": 193127
+      },
+      "DJI_0237_2": {
+        "git_blob": "26fcd85e5e3062bc3bffe7826ba7c230a11c5bab",
+        "bytes": 46985
+      },
+      "DJI_0255_1": {
+        "git_blob": "3a7e7272e178c6a9d2ca0136010dd1744fefabf5",
+        "bytes": 23865
+      },
+      "DJI_0257_2": {
+        "git_blob": "88bb6af82e6e32bed2d83b31ba83447d556e1cde",
+        "bytes": 60798
+      },
+      "DJI_0277_2": {
+        "git_blob": "68d4691e884176f80262a328b426e14a5a877fc6",
+        "bytes": 80347
+      },
+      "DJI_0283_1": {
+        "git_blob": "a2694e065e9517138fd2bced3184cfd47dbb266e",
+        "bytes": 394362
+      },
+      "DJI_0303_2": {
+        "git_blob": "c5a1e41afb149e07f44b2de71edf4f6567c96997",
+        "bytes": 85326
+      },
+      "DJI_0307_2": {
+        "git_blob": "d96bbaa69399bdf998888d205b6189cdc7aa1a0b",
+        "bytes": 2350
+      },
+      "DJI_0309_4": {
+        "git_blob": "6df2ca5f96ce533acc58627b0b85f342a62f5646",
+        "bytes": 17381
+      },
+      "DJI_0325_2": {
+        "git_blob": "e0efef0980c4451b7cd327e0a88dfaa8d598106a",
+        "bytes": 2038
+      },
+      "DJI_0327_3": {
+        "git_blob": "702b9d5119d473721762a6a73739b8122c6f6296",
+        "bytes": 503404
+      },
+      "DJI_0339_2": {
+        "git_blob": "b851dc4a00370cb29937bf630e2eb4caf6deea03",
+        "bytes": 95664
+      },
+      "DJI_0345_2": {
+        "git_blob": "950850517a44b9469b4bfb29355ced275e34b34d",
+        "bytes": 57111
+      }
+    },
+    "deepocsort": {
+      "DJI_0028_3": {
+        "git_blob": "2dfbd27449530f48733c411def61385539af8215",
+        "bytes": 386150
+      },
+      "DJI_0030_2": {
+        "git_blob": "8ea01679713dd82920cf07597a597ccd1b3f1a91",
+        "bytes": 186911
+      },
+      "DJI_0032_3": {
+        "git_blob": "f9c57e961442705658c3fd60cf28e3254162eb42",
+        "bytes": 281692
+      },
+      "DJI_0049_2": {
+        "git_blob": "dfb602133442cd1263d3b17d12e503baa9a3e701",
+        "bytes": 3885
+      },
+      "DJI_0051_2": {
+        "git_blob": "7d88e1d8bccab3c0a6cd92da3c84ddec572c0f1e",
+        "bytes": 65226
+      },
+      "DJI_0061_2": {
+        "git_blob": "c3a3005c41ae8215e8c222e625ef3a8cd2da3ab3",
+        "bytes": 753836
+      },
+      "DJI_0073_3": {
+        "git_blob": "dcea720b96f1d81728da5fbc8335c79f6b907b49",
+        "bytes": 1181397
+      },
+      "DJI_0109_1": {
+        "git_blob": "79ef9b1e3420611eb01f18ba2e2c96ebe3f576cc",
+        "bytes": 4985
+      },
+      "DJI_0119_2": {
+        "git_blob": "835aeeddf8961b4a97f084dc4fd9ccb2895714c6",
+        "bytes": 14137
+      },
+      "DJI_0129_2": {
+        "git_blob": "0441c9fffcf812a81c801133e44f7a3a884077f0",
+        "bytes": 41444
+      },
+      "DJI_0141_2": {
+        "git_blob": "0cdb8783d1d7184371f6e2286e0e382818d960fb",
+        "bytes": 659129
+      },
+      "DJI_0155_2": {
+        "git_blob": "cebb8b6976aa2bdbe0514d6cc84064f0b773f3d0",
+        "bytes": 4372
+      },
+      "DJI_0159_2": {
+        "git_blob": "e310583b251958735ac962d690bb0f37d1e9a189",
+        "bytes": 2099
+      },
+      "DJI_0169_3": {
+        "git_blob": "2fb78df4d0db42479d7f0bad66e2c73d53d877ea",
+        "bytes": 337594
+      },
+      "DJI_0173_2": {
+        "git_blob": "e816b919ca7d76cf5b8487148c686f8805541d3c",
+        "bytes": 38804
+      },
+      "DJI_0181_3": {
+        "git_blob": "16ea1de92007f15e5e82802b5f83364d15265423",
+        "bytes": 388077
+      },
+      "DJI_0221_2": {
+        "git_blob": "3468658177fd0fc675563bab4a302360461acc79",
+        "bytes": 15767
+      },
+      "DJI_0225_1": {
+        "git_blob": "90c11be307c1c2ba16a5fa537cbce8f51379f130",
+        "bytes": 186229
+      },
+      "DJI_0237_2": {
+        "git_blob": "1bfa588538365135dc5d0be1d4a3a9159bc7cccf",
+        "bytes": 46257
+      },
+      "DJI_0255_1": {
+        "git_blob": "d4d603d43f26f98928f4bfd39245559c8f7cc449",
+        "bytes": 25710
+      },
+      "DJI_0257_2": {
+        "git_blob": "7e25734cf8ec1322acb5f67295f78527988a0764",
+        "bytes": 63733
+      },
+      "DJI_0277_2": {
+        "git_blob": "e529226b98144624a05803366555f6b54ab66da8",
+        "bytes": 77764
+      },
+      "DJI_0283_1": {
+        "git_blob": "94e9650d43d8305ec0623243ff87c2f0a8bc8b60",
+        "bytes": 384862
+      },
+      "DJI_0303_2": {
+        "git_blob": "1457648528498999d47654ab278893ccaead7917",
+        "bytes": 88620
+      },
+      "DJI_0307_2": {
+        "git_blob": "52b3352bc9dce95972f6498b486055729f8516fc",
+        "bytes": 2390
+      },
+      "DJI_0309_4": {
+        "git_blob": "d1dec43955cd2edcbe90f20b1c7ab7e5722dd84e",
+        "bytes": 22699
+      },
+      "DJI_0325_2": {
+        "git_blob": "628dedc47678d4a8005f6614ff1a224ea96e2552",
+        "bytes": 1327
+      },
+      "DJI_0327_3": {
+        "git_blob": "9e5faaf6064255c4e3cf4786619b694d1cf80063",
+        "bytes": 583853
+      },
+      "DJI_0339_2": {
+        "git_blob": "dc4f7b7558d751305dc7eda00a5c1fca0be67522",
+        "bytes": 97525
+      },
+      "DJI_0345_2": {
+        "git_blob": "ec7564a62068204d4755aeae58962faf6d194bdd",
+        "bytes": 59600
+      }
+    },
+    "imprassoc": {
+      "DJI_0028_3": {
+        "git_blob": "ea674aeb7e7f8e77e56bc720cf4737d1e43a8720",
+        "bytes": 468361
+      },
+      "DJI_0030_2": {
+        "git_blob": "7e7db2516f44e709d9748c5c756e54e54fc9f5c1",
+        "bytes": 259303
+      },
+      "DJI_0032_3": {
+        "git_blob": "8f1f1e3bbd0b38122c1b0acb8a6fdcc4b384a613",
+        "bytes": 340497
+      },
+      "DJI_0049_2": {
+        "git_blob": "70229d2648e2750b8bd792dd3c61949c291a1b16",
+        "bytes": 16115
+      },
+      "DJI_0051_2": {
+        "git_blob": "3687e0e4fa0c4b5eaba4b57161775cb266cae0d7",
+        "bytes": 85381
+      },
+      "DJI_0061_2": {
+        "git_blob": "ebba05784c2ecaf578790cf6686808667499a8ef",
+        "bytes": 1063105
+      },
+      "DJI_0073_3": {
+        "git_blob": "c1190194e81fb5e357830602e2cda496bcc48622",
+        "bytes": 1386268
+      },
+      "DJI_0109_1": {
+        "git_blob": "f4b0a46892cb61d9fb80a73331c429006bad5336",
+        "bytes": 7264
+      },
+      "DJI_0119_2": {
+        "git_blob": "605a744adca052022d98a15a114d663a6b581cd2",
+        "bytes": 18697
+      },
+      "DJI_0129_2": {
+        "git_blob": "dc77543e06b4fc0f185d93338dd408bdb9ddb3dc",
+        "bytes": 57850
+      },
+      "DJI_0141_2": {
+        "git_blob": "9d8f27b5fe6d2266e96039686a61943449014880",
+        "bytes": 851325
+      },
+      "DJI_0155_2": {
+        "git_blob": "a0cb42994ac372da6c3a6f3d6b6db15fd384d205",
+        "bytes": 8704
+      },
+      "DJI_0159_2": {
+        "git_blob": "ead61ed2e8e70faecf0c2150f4d5ddcf9fe19c2d",
+        "bytes": 4167
+      },
+      "DJI_0169_3": {
+        "git_blob": "3de18b6b5f116df7ec3e8f4cd36c158f7efb9fda",
+        "bytes": 459559
+      },
+      "DJI_0173_2": {
+        "git_blob": "46819eca422492c73c8378935c290aa8acbe151e",
+        "bytes": 45247
+      },
+      "DJI_0181_3": {
+        "git_blob": "4efb4f27afcff7d82d71a3743dca5b7a303c9b91",
+        "bytes": 498403
+      },
+      "DJI_0221_2": {
+        "git_blob": "73f081dce64fc214e18741a6ae1fb0bdbadaff5e",
+        "bytes": 26167
+      },
+      "DJI_0225_1": {
+        "git_blob": "a8f30cf4e5bd72bb2f867cdabebcaa687f4ed0cc",
+        "bytes": 234815
+      },
+      "DJI_0237_2": {
+        "git_blob": "09a3beb1612b41b6ec2da386f733da02f345fd48",
+        "bytes": 57470
+      },
+      "DJI_0255_1": {
+        "git_blob": "132b8f4d8a471213668356dfc9a5855434429ef6",
+        "bytes": 42169
+      },
+      "DJI_0257_2": {
+        "git_blob": "f7f91f9b6e43e0e88d084bb63a78a409d56564e7",
+        "bytes": 81367
+      },
+      "DJI_0277_2": {
+        "git_blob": "0031edb9b2ca8d67cf373ab76e63e98f99ab3c3a",
+        "bytes": 97074
+      },
+      "DJI_0283_1": {
+        "git_blob": "903a0d8e5645e55aba4b635514e32796be6d3746",
+        "bytes": 484178
+      },
+      "DJI_0303_2": {
+        "git_blob": "3e11bb1e9f786f1c0c65782f7800df12dc3987cb",
+        "bytes": 121406
+      },
+      "DJI_0307_2": {
+        "git_blob": "79ab177026b4683360d067eb9eab1c10e9046be0",
+        "bytes": 4152
+      },
+      "DJI_0309_4": {
+        "git_blob": "aa06bfdb05fa3934ce3166f8aa75c6215ab7185a",
+        "bytes": 64229
+      },
+      "DJI_0325_2": {
+        "git_blob": "68fd13a9e86e9b90c2b9cfd9061ca1e9777a96b2",
+        "bytes": 3214
+      },
+      "DJI_0327_3": {
+        "git_blob": "a477d3ae2b2193ef30d02eb7688529c200825584",
+        "bytes": 1098826
+      },
+      "DJI_0339_2": {
+        "git_blob": "f9701d1eb75032ea160a0c3136284a4790218e3d",
+        "bytes": 154463
+      },
+      "DJI_0345_2": {
+        "git_blob": "1063a241e33d0081b62cafc43c3c03f98ab585e3",
+        "bytes": 100832
+      }
+    }
+  },
+  "extra_parameters": {
+    "deepsort": {
+      "min_conf": 0.5,
+      "confidence_comparison": ">",
+      "max_cos_dist": 0.7,
+      "max_iou_dist": 0.7,
+      "max_age": 30,
+      "n_init": 3,
+      "nn_budget": 100,
+      "output_max_time_since_update": 1,
+      "reid": "CLIP-VeRi shared cache"
+    },
+    "strongsort": {
+      "min_conf": 0.6,
+      "max_cos_dist": 0.7,
+      "max_iou_dist": 0.7,
+      "max_age": 30,
+      "n_init": 3,
+      "nn_budget": 100,
+      "mc_lambda": 0.98,
+      "ema_alpha": 0.9
+    },
+    "deepocsort": {
+      "det_thresh": 0.5,
+      "max_age": 30,
+      "min_hits": 3,
+      "iou_threshold": 0.05,
+      "delta_t": 3,
+      "inertia": 0.2,
+      "w_association_emb": 0.75,
+      "alpha_fixed_emb": 0.95,
+      "aw_param": 0.5,
+      "embedding_off": false,
+      "cmc_off": false,
+      "aw_off": false,
+      "Q_xy_scaling": 0.01,
+      "Q_s_scaling": 0.0001
+    },
+    "imprassoc": {
+      "track_high_thresh": 0.5,
+      "track_low_thresh": 0.1,
+      "new_track_thresh": 0.5,
+      "track_buffer": 60,
+      "frame_rate": 15,
+      "match_thresh": 0.85,
+      "second_match_thresh": 0.19,
+      "overlap_thresh": 0.55,
+      "proximity_thresh": 0.1,
+      "appearance_thresh": 0.25,
+      "lambda_": 0.05,
+      "with_reid": true
+    }
+  },
+  "extra_method_notes": {
+    "deepsort": {
+      "label": "DeepSORT",
+      "implementation": "Official core + reporting adapter; RGB ReID cache",
+      "gmc": "none in adapter"
+    },
+    "strongsort": {
+      "label": "StrongSORT (online)",
+      "implementation": "BoxMOT online; no AFLink/GSI; RGB ReID cache",
+      "gmc": "historical native behavior; do not equate to G"
+    },
+    "deepocsort": {
+      "label": "Deep OC-SORT",
+      "implementation": "BoxMOT; RGB ReID cache",
+      "gmc": "cmc_off=false (native)"
+    },
+    "imprassoc": {
+      "label": "ImprAsso",
+      "implementation": "boxmot_legacy ImprAssocTrack; RGB ReID cache",
+      "gmc": "historical native behavior; do not equate to G"
+    }
+  },
+  "tolerance_pp": 1e-9,
+  "policy": "Reuse only after input, protocol, prediction and evaluator provenance checks; fail closed, no automatic inference or retuning. Reevaluate all 12 arms; compare original 8 and new 4 to full-precision frozen historical metrics. Publish only aggregate results."
+}

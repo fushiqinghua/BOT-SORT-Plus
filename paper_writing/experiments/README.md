@@ -22,6 +22,10 @@
 
 [全精度](factorial.csv) · [条件增量](conditional_effects.csv) · [交互](interactions.csv) · [原始 R5-A](../../results/vttiny/thesis-finalization/r5/a-factorial/report/REPORT.md)。GW、BG_core_W 是 R5 新科学回放，其余六组复用；G/BG_core off 全量校验；八组统一重评。Final 相对 N HOTA+1.1731、IDF1+1.7864、DetA+1.0549、AssA+1.2240 pp；FN−2921、IDSW−70、FP+3126、MOTA−0.0751 pp。B 是主要增益，G 主要降低换号，W 主要增加覆盖。二阶 B×G、B×W HOTA 为负，功能互补不等于强正协同。
 
+## 待执行的 R6-Extended 扩展横向统一复评
+
+[任务及执行说明](r6_extended/README.md) · [冻结计划与120份历史MOT来源](r6_extended/protocol.json) · [执行入口](../../tools/run_r6_extended.py)。新增四种历史外观跟踪配置（DeepSORT、在线 StrongSORT、Deep OC-SORT、ImprAsso）；既有R6八组作为复评控制。共12组、360份轨迹、372条指标记录，统一评价后筛出八基线+Final九组横向主表，三档低阈值另列。当前仅安排任务（PLANNED_NOT_RUN），未产生新复评结果，不改动历史T4、算法和冻结原始证据。官方test历史校准限制仍保留。预检失败先恢复冻结资产，确需重放时只重放受影响方法并另行记录，不自动重跑或调参。
+
 ## 模块内部实验集中入口
 | 板块 | 模块对应结果 | 直接写作依据 |
 |---|---|---|
