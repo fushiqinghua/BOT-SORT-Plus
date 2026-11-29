@@ -2,6 +2,9 @@
 
 最终 G_core = adaptive GMC + dual_low。R 为 G/B 联合长间隔保护，R5 三因子八组组合中关闭，Final 含 R。原生 KF 不变；不是 IR GMC、图像去模糊、三维运动估计或新 LightGlue 模型。此处为论文阅读快照，不是独立运行包。原始位置与 Git blob 在 [manifest](manifest.json)，集成见 [公共实现](../common/README.md)。
 
+## 方法详细素材（已归档）
+- [02_method_G.md](../../materials/02_method_G.md)：现实问题、D2诊断、G1背景留出可靠性评估、G2多候选变换、G3双重几何低分保护、数学公式、伪代码、398/409帧反事实、R的组合边界、消融与效率；配套 [21张SVG](../../figures/method_G/)。2026-11-29 按用户要求直接归档，非论文正式初稿。
+
 ## 实现入口
 - [frozen_gmc.py](code/frozen_gmc.py)：POLICY、foreground_free、heldout、residual、Matcher；原生像素坐标、前景屏蔽、4×4空间分区、留出 LK 双向光流验证、SuperPoint+LightGlue。
 - [gmc_variants.py](code/gmc_variants.py)：Selector.apply、fit_lightglue、qualified。背景支持≥12点/≥4格，原生残差中位数>1px 或 P80>2px 触发；在恒等与重估候选中选择合格最优，改善≥max(0.35px,20%原中位残差)，P80增量≤0.25px，未通过保留原生 SOF。LightGlue 仿射需满足 RANSAC 与尺度/位移约束。
