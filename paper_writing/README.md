@@ -8,11 +8,12 @@
 | 素材 | 入口 | 当前状态 |
 |---|---|---|
 | 01 引言、研究意义与问题定位 | [01_introduction.md](materials/01_introduction.md) | 已完成 Word→Markdown，保留 E01–E16；第 02 节内嵌 [问题映射图 I-1](figures/intro_problem_mapping.svg) 及实证解释 |
-| 02 方法素材 | [公共集成](modules/common/README.md)、[G](modules/G/README.md)、[W](modules/W/README.md)、[B](modules/B/README.md) | 已归并源码副本、真实参数、关键实现边界；深入数学推导/伪代码待下一批 |
+| 02 方法素材 | [B 详细方法素材（02_method_B.md）](materials/02_method_B.md)；[公共集成](modules/common/README.md)、[G](modules/G/README.md)、[W](modules/W/README.md)、[B 源码与实验索引](modules/B/README.md) | B 已完成并经用户复核（数学推导、机制、伪代码、实例、证据索引及18张SVG）；G、W 详细方法素材待整理 |
 | 03 实验素材 | [实验总览](experiments/README.md)、[完整数值底稿](../docs/botsort_plus/thesis_writing/EVIDENCE_TABLES.md) | 全因子、各模块内部消融、阈值强对照、横向比较、分层、效率已索引 |
-| 04 可视化素材 | [图表入口](figures/README.md) | 已有 F5–F10 源图与数据保留；真实图卡需本地、正式方法图待整理 |
+| 04 可视化素材 | [图表入口](figures/README.md) | 已有 F5–F10 源图与数据保留；B 方法素材配套18张SVG已归档；真实图卡需本地、正式方法图待整理 |
 
 ## 文件组织
+- `materials/02_method_B.md` 与 `figures/method_B/`：2026-11-29 经用户复核的 B 方法详细素材及18张 SVG（正文相对引用）；保留原复核稿字节，非论文正式初稿。G、W 后续沿用这一组织方式。
 - `modules/G|W|B/code/`：实际源码及配置的冻结阅读副本；`experiments/`（每模块内）：实际历史与最终消融的原始 CSV/JSON 和本模块四个条件增量。
 - `modules/common/code/`：原始集成、调用链、配置、评测、R5/R8 复现源码的阅读副本。
 - 各目录 `manifest.json` 保留快照提交、原始路径、Git blob SHA、整理后的路径。原表及源码通过原 blob 引用，派生条件表另注明过滤规则，禁止把副本当作新的独立实现或另一次实验。

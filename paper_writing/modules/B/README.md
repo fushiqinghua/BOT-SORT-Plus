@@ -2,6 +2,9 @@
 
 **最终选用 B_early_moderate**，不是 B_ref、B_confirmed_early、early_motion2、C2 或弱起轨 A。此目录为论文阅读整理，不替代原代码、不能单独作为运行包。code/ 是下列冻结源码的逐字节副本（以 Git blob 校验），实验表源文件同理；原代码依赖、运行入口见 [公共集成](../common/README.md)。来源见 [manifest](manifest.json)。
 
+## 方法详细素材（已复核）
+- [02_method_B.md](../../materials/02_method_B.md)：现实问题、科学问题、尺度感知几何、候选短轨迹、同帧多时刻验证、提前恢复、双向竞争、正式状态更新、伪代码、真实案例和证据索引；配套 [18 张 SVG](../../figures/method_B/)。2026-11-29 经用户复核后归档，非论文正式初稿。
+
 ## 实现入口
 - [recovery.py](code/recovery.py)：RecoveryConfig / RecoveryMatcher._pair / match，最近5帧的因果候选历史、逐时刻预测、几何和有效外观、恢复年龄、行列竞争、保留候选、拒绝与一对一。
 - [candidates.py](code/candidates.py)：CandidatePool / Candidate，维护不具公开ID的残余检测短轨迹；不把 A 的弱新生当作 B。
@@ -24,4 +27,4 @@
 - [D1 预测/检测误差](experiments/D1_paired_by_group.csv)、[D3 后续保持](experiments/D3_recovery_windows.csv)；来源 [v0.4 D1/D3](../../../results/vttiny/iterations/v0.4-motion-blur/README.md)，基底 B_early_moderate。11–30帧配对预测误差14.157px，检测0.818px；935次恢复端点同GT302、异GT26、未知607。287个可观察10帧窗口中77个全程保持原ID；210首次中断中188缺满足几何与分数的检测。不是 Final 恢复统计，不将未知判为误报。
 - 三个模块都使用 RGB-T 前端，但 B 不直接读 IR。完整证据见 [引言素材](../../materials/01_introduction.md) 与 [实验总览](../../experiments/README.md)。
 
-方法详细推导与正式论文正文留待后续素材任务。
+方法详细推导已整理至上述 02-B 素材；正式论文正文留待后续写作阶段。
