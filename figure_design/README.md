@@ -26,7 +26,7 @@
 3. 明确图的宏观抽象层次，按真实信息流安排非均匀空间。使用白底、低饱和度色块、黑色细线与箭头，短标签和可编辑变量；不照搬参考图算法。
 4. 提交可编辑 PPTX 与高清 PNG；实际渲染、缩小检查、逐张人工复核。未复核图不得标作最终论文图。
 
-F1 已经通过用户复核；F2 尚未定稿。当前绘图规范 v1.1 并不意味着 F2/F3/F4 已经生成或验收。
+F1、F2 已通过用户复核；F2 最终采用 v1.1 规范及真实时序 RGB frame pair。[F2 归档记录](https://github.com/fushiqinghua/BOT-SORT-Plus/tree/paper_writing/paper_writing/figures/formal/F2_RA-GMC) 已提交 paper_writing；二进制原件待补交，以实际文件与指纹核验为准。F3/F4 待绘制和复核。规范版本仍为 v1.1。
 
 ## 版本管理
 

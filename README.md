@@ -103,11 +103,11 @@ figure_design/
 | 图号 | 正式名称 | 方法素材 | 当前复核状态 |
 |---|---|---|---|
 | F1 | RAC-MOT 总体架构 | [总体方法与集成流程](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/modules/common/README.md) | 精修版已通过用户复核；不因规范更新自动重绘 |
-| F2 | RA-GMC 模块结构 | [G 详细方法](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/materials/02_method_G.md) | 待按新规范重新绘制及复核 |
+| F2 | RA-GMC 模块结构 | [G 详细方法](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/materials/02_method_G.md) | 真实时序图版已通过用户复核；[归档记录](https://github.com/fushiqinghua/BOT-SORT-Plus/tree/paper_writing/paper_writing/figures/formal/F2_RA-GMC)，二进制待补交 |
 | F3 | AC-WOC 模块结构 | [W 详细方法](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/materials/02_method_W.md) | 待绘制、复核 |
 | F4 | STIR 模块结构 | [B 详细方法](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/materials/02_method_B.md) | 待绘制、复核 |
 
-F1 已通过复核不表示其源 PPT 已经上传本分支；F2–F4 尚未定稿。图件状态后续在 CHANGELOG 与资产清单同步维护。
+F1、F2 已通过用户复核，不表示源 PPT 已经上传本分支。F2 的复核记录和指纹已提交 paper_writing；原始二进制文件待补交，以实际归档核验为准。F3/F4 尚未定稿。图件状态后续在 CHANGELOG 与资产清单同步维护。
 
 其他研究入口：[引言](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/materials/01_introduction.md) · [实验分析](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/materials/03_experiments_analysis.md) · [图表素材](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/paper_writing/paper_writing/figures/README.md)。
 

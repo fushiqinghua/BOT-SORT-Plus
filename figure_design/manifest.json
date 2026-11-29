@@ -46,11 +46,11 @@
     },
     {
       "path": "README.md",
-      "git_blob": "3e1e2927a65e63cadddacc8969fd66ecab82f530"
+      "git_blob": "5d0d0ea825297bd6c6e418685ab3cc516d984c17"
     },
     {
       "path": "CHANGELOG.md",
-      "git_blob": "1206ee819adba7850d2bfbf83a889495fba37ce8"
+      "git_blob": "c2eb9916bca5aead55dd5ded883813d176a73b34"
     },
     {
       "path": "palette.json",
@@ -75,8 +75,19 @@
   ],
   "figure_status": {
     "F1": "user_reviewed",
-    "F2": "pending_redesign",
+    "F2": "user_reviewed_binary_upload_pending",
     "F3": "pending",
     "F4": "pending"
+  },
+  "figure_archive": {
+    "F2": {
+      "review_status": "USER_REVIEWED",
+      "review_date": "2026-11-29",
+      "archive_branch": "paper_writing",
+      "archive_path": "paper_writing/figures/formal/F2_RA-GMC",
+      "metadata_commit": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69",
+      "status_at_review_record": "BINARY_UPLOAD_PENDING",
+      "verification": "See paper_writing archive manifest and actual files."
+    }
   }
 }
