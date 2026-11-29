@@ -9,6 +9,7 @@
 - [真实共同实现和执行顺序](paper_writing/modules/common/README.md)
 - [全部消融与论文数值](paper_writing/experiments/README.md) · [完整数值底稿](docs/botsort_plus/thesis_writing/EVIDENCE_TABLES.md)
 - [已有图表与可视化入口](paper_writing/figures/README.md)
+- **[VIS-R1 真实可视化素材提取专项（待执行）](paper_writing/figures/real_visualization/README.md)**：优势主图与局限性图分开归档
 - [R5–R8 原始实验归档](results/vttiny/thesis-finalization/README.md) · [历史 README（冻结）](https://github.com/fushiqinghua/BOT-SORT-Plus/blob/c739cc84a37d9073219d6bebd0e2f8b0afb023d2/README.md)
 
 **当前阶段：研究素材整理，不是论文初稿。** 只整理已验证的 B/G/W，TCMO 尚在独立研究分支。阅读副本不是重新实现，也不能单独运行；历史复现仍在原目录。后续新会话从素材库入口读取，按证据编号和固定提交追溯。

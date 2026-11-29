@@ -1,0 +1,449 @@
+{
+  "schema": "vis_r1_plan_v1",
+  "batch": "VIS-R1",
+  "status": "PLANNED_NOT_RUN",
+  "date": "2026-11-30",
+  "branch": "paper_writing",
+  "base_commit": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69",
+  "design": {
+    "branch": "figure_design",
+    "commit": "c14cb07bd33f891e97b730c1d896af24b1c6741d",
+    "version": "1.2",
+    "path": "figure_design/guidelines/CURRENT.md",
+    "blob": "48ba971296f186a20e3e70b7889ecda3a18ddcfc"
+  },
+  "source_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "evidence_commit": "fb3f6967d010633af95fd3bf6ac14b86bc30e0fb",
+  "trackeval_commit": "12c8791b303e0a0b50f753af204249e622d0281a",
+  "scope": "official_test_development_not_held_out",
+  "coordinate": "RGB native 640x512",
+  "detector": "frozen YOLO11-M RGB-T",
+  "policy": {
+    "positive_gallery": "V-01 to V-05: select strongest verified visible relative benefits; no neutral/negative quota in main gallery; do not omit material adverse frames within a selected event",
+    "limitations_gallery": "V-06: separate neutral, mixed, degraded, failed examples; no substitution for positive panels",
+    "audit": "retain candidate/rejected selections, real events and all aggregate results; no prevalence claims based on selected examples",
+    "generated_images": false,
+    "synthetic_tracks": false,
+    "default_new_tracker_runs": 0,
+    "retrain_or_retune": false,
+    "selective_replay": "missing essential diagnostics only; request approval for a new run; isolate and label, verify frozen inputs/outputs; never overwrite historical files",
+    "public_release": "sanitized indices and reports only; raw pixels, complete GT/MOT, weights, cache and private paths stay local pending authorization",
+    "visual_data_required": true
+  },
+  "arms": {
+    "native": "BoT-SORT RGB ReID+SOF",
+    "Final": "B+G+R+W0 low=.10",
+    "BG_R_low10": "B+G+R low=.10 W off",
+    "BG_R_low05": "B+G+R low=.05 W off",
+    "BG_W0_emit_only": "historical emit-only; verify cohort",
+    "BG_W0_relaxed_anchor": "historical relaxed-anchor; verify cohort",
+    "B_ref": "historical three-observation version",
+    "B_early_moderate": "historical STIR; not full Final"
+  },
+  "stages": [
+    {
+      "id": "VIS-0",
+      "name": "recover R7",
+      "expected": {
+        "windows": 4,
+        "paired_frames": 31,
+        "png_pages": 12,
+        "pdf_documents": 3
+      }
+    },
+    {
+      "id": "V-01",
+      "name": "overall positive comparison",
+      "methods": [
+        "bytetrack",
+        "ocsort",
+        "native",
+        "Final"
+      ],
+      "positive_candidates": [
+        "DJI_0109_1",
+        "DJI_0159_2",
+        "DJI_0030_2",
+        "DJI_0028_3",
+        "DJI_0327_3"
+      ],
+      "target_scenes": 4,
+      "frames": "scan verified frame-level results; no invented frame numbers",
+      "optional_methods": [
+        "deepsort"
+      ]
+    },
+    {
+      "id": "V-02",
+      "name": "positive temporal continuity",
+      "methods": [
+        "native",
+        "Final"
+      ],
+      "positive_candidates": [
+        "DJI_0109_1",
+        "DJI_0028_3",
+        "DJI_0327_3",
+        "DJI_0030_2"
+      ],
+      "target_clips": 3,
+      "keyframes_range": [
+        4,
+        6
+      ],
+      "frames": "scan GT-linked complete events"
+    },
+    {
+      "id": "V-03",
+      "name": "RA-GMC relative benefit",
+      "cases": [
+        {
+          "id": "g_identity",
+          "sequence": "DJI_0109_1",
+          "window": [
+            1,
+            90
+          ],
+          "keyframes": null,
+          "arms": [
+            "native",
+            "historical adaptive GMC"
+          ],
+          "note": "G historical comparison 13→0 IDSW; identify actual events"
+        },
+        {
+          "id": "g_dual_low",
+          "sequence": "DJI_0030_2",
+          "window": [
+            397,
+            407
+          ],
+          "keyframes": [
+            397,
+            398,
+            399,
+            403,
+            406,
+            407
+          ],
+          "arms": [
+            "adaptive GMC without dual-low",
+            "same adaptive GMC with dual-low"
+          ],
+          "note": "398 prediction-detection IoU .878/.378, 398–406 nine extra FP suppressed"
+        },
+        {
+          "id": "g_counterfactual",
+          "sequence": "DJI_0030_2",
+          "window": [
+            408,
+            413
+          ],
+          "keyframes": [
+            408,
+            409,
+            412,
+            413
+          ],
+          "optional": true,
+          "note": "409 intervention and 412 actual GT2 identity; use original replay only"
+        }
+      ]
+    },
+    {
+      "id": "V-04",
+      "name": "AC-WOC relative benefit",
+      "cases": [
+        {
+          "id": "w_feedback",
+          "sequence": "DJI_0327_3",
+          "window": [
+            227,
+            237
+          ],
+          "keyframes": [
+            227,
+            228,
+            229,
+            230,
+            233,
+            236,
+            237
+          ],
+          "gt": 16,
+          "group_id": 55,
+          "cohorts": [
+            {
+              "source": "R4.2",
+              "arms": [
+                "BG_off",
+                "emit_only",
+                "W0"
+              ]
+            },
+            {
+              "source": "R7/R5-B",
+              "arms": [
+                "BG_R_low10",
+                "BG_R_low05",
+                "Final"
+              ]
+            }
+          ],
+          "note": "228–229 W0 unmatched, 230–236 seven same-ID hits; R7 0327 does not include emit-only"
+        },
+        {
+          "id": "w_anchor",
+          "sequence": "DJI_0339_2",
+          "window": [
+            94,
+            100
+          ],
+          "keyframes": [
+            94,
+            95,
+            96,
+            97,
+            98,
+            99
+          ],
+          "group_id": 2,
+          "gt": null,
+          "arms": [
+            "BG_W0_relaxed_anchor",
+            "Final"
+          ],
+          "note": "97 strict rejects, relaxed FP; 99 B FP remains"
+        },
+        {
+          "id": "w_threshold",
+          "sequence": "DJI_0339_2",
+          "window": [
+            47,
+            54
+          ],
+          "keyframes": [
+            47,
+            48,
+            49,
+            51,
+            53,
+            54
+          ],
+          "group_id": 2,
+          "gt": null,
+          "arms": [
+            "BG_R_low10",
+            "BG_R_low05",
+            "Final"
+          ],
+          "note": "48 both FP; 49–53 W0 no focused output; 54 B FP remains"
+        }
+      ]
+    },
+    {
+      "id": "V-05",
+      "name": "STIR relative benefit",
+      "cases": [
+        {
+          "id": "b_early",
+          "sequence": "DJI_0028_3",
+          "window": [
+            179,
+            191
+          ],
+          "keyframes": [
+            179,
+            180,
+            181,
+            182,
+            186,
+            191
+          ],
+          "gt": 10,
+          "group_id": 48,
+          "candidate_id": 88,
+          "arms": [
+            "B_ref",
+            "B_early_moderate"
+          ],
+          "note": "historical D3 181 two-observation recovery, 10/10 next same ID; comparator actual recovery timing must be checked"
+        }
+      ]
+    },
+    {
+      "id": "V-06",
+      "name": "separate limitations and neutral gallery",
+      "cases": [
+        {
+          "id": "neutral",
+          "sequence": "DJI_0119_2",
+          "window": null,
+          "arms": [
+            "native",
+            "Final"
+          ],
+          "note": "sequence metrics equal; verify frame-level outputs before declaring equal"
+        },
+        {
+          "id": "mixed",
+          "sequence": "DJI_0181_3",
+          "window": [
+            57,
+            61
+          ],
+          "keyframes": [
+            57,
+            58,
+            59,
+            60,
+            61
+          ],
+          "gt": 22,
+          "group_id": 21,
+          "arms": [
+            "BG_R_low10",
+            "BG_W0_emit_only",
+            "Final"
+          ],
+          "note": "59 improvement, 60 FP and target FN, 61 hit"
+        },
+        {
+          "id": "degraded",
+          "sequence": "DJI_0339_2",
+          "window": [
+            47,
+            54
+          ],
+          "reuse": "V-04/w_threshold",
+          "note": "also scan other verified degradation events"
+        },
+        {
+          "id": "tiny",
+          "sequence": "DJI_0327_3",
+          "window": [
+            1,
+            390
+          ],
+          "gt": 40,
+          "arms": [
+            "native",
+            "Final"
+          ],
+          "note": "baseline candidate IoU<.10; verify Final before interpreting"
+        }
+      ],
+      "target_cases": 3
+    },
+    {
+      "id": "VIS-6",
+      "name": "audit and private return",
+      "status": "pending"
+    }
+  ],
+  "optional": {
+    "id": "V-07",
+    "status": "DEFERRED",
+    "note": "self-collected maritime footage requires verified actual inference and separate evaluation scope"
+  },
+  "sources": [
+    {
+      "path": "paper_writing/materials/03_experiments_analysis.md",
+      "git_blob": "97b1efe8d81f8a4d8907c0ec254f0def9fd7f20a",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "paper_writing/materials/02_method_B.md",
+      "git_blob": "5018ba3ae72c7171a24b790a9cf5c644ebb8977a",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "paper_writing/materials/02_method_G.md",
+      "git_blob": "416c0132a33589dc5a3318ee0236d90d1a8e98e9",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "paper_writing/materials/02_method_W.md",
+      "git_blob": "ed1cb8ee68ce6f125d15e243cf7af0c4cefd448c",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "paper_writing/modules/common/README.md",
+      "git_blob": "064dd6201aa0f6c8d2eff91764f1116db18f3684",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "paper_writing/experiments/analysis/final_vs_native_per_sequence.csv",
+      "git_blob": "a09a918d3385a0d5d2c9de5161f8c68e96ee6a2a",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "paper_writing/experiments/r6_extended/README.md",
+      "git_blob": "2bfe2b922dfdc3a8ba59d8ea4b750ce0ebf05868",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "paper_writing/experiments/r6_extended/protocol.json",
+      "git_blob": "2d0b31bd539dc157de6fe8718e77f24c5d31fcc7",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "results/vttiny/thesis-finalization/r6-extended/protocol.json",
+      "git_blob": "b8954f4e4f89f588b790cb8751a26d9ea4f882c2",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "tools/run_r6_extended.py",
+      "git_blob": "d80b4e75315a9ec6cbc742569f39d5a35da6d78e",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "paper_writing/experiments/case_index.csv",
+      "git_blob": "a81814aaecd4b23f7c934b51c1e58d677da2a013",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "results/vttiny/thesis-finalization/r7/README.md",
+      "git_blob": "a7879f9b4ae4cc1f8b1d0ec45369ca5e3eb539c6",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "results/vttiny/thesis-finalization/r7/case_events.csv",
+      "git_blob": "0553dfcab42eb48d25139e47c73af5958bd71239",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "results/vttiny/thesis-finalization/r7/provenance.json",
+      "git_blob": "80814dd9aafe97acbe1ddc1430daa8ab069dfaa9",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "results/vttiny/thesis-finalization/r7/repro/README.md",
+      "git_blob": "644380134d786a27c54f4a7555f80f710d8d5d34",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "results/vttiny/thesis-finalization/r7/repro/collect_real_cards.py",
+      "git_blob": "9956ffb37b22b4f70a52f65822c1e03cfda8fa2d",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    },
+    {
+      "path": "results/vttiny/thesis-finalization/r7/repro/render_real_cards.py",
+      "git_blob": "7753b436289fdf633eca1f032dbe721e75955d5f",
+      "ref": "1088a3ea59e6cee7211f3418e69f8c322d0ddb69"
+    }
+  ],
+  "outputs": [
+    "preflight.json",
+    "case_selection.csv",
+    "asset_index.csv",
+    "panel_index.csv",
+    "events.csv",
+    "missing_assets.csv",
+    "replay_log.json",
+    "REPORT.md",
+    "validation.json",
+    "complete.json",
+    "private_review_bundle.zip"
+  ]
+}

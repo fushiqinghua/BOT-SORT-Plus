@@ -35,7 +35,11 @@
 |---|---|---|
 | F1 · RAC-MOT | 用户已复核；源图另行归档 | 原候选源文件保留本地 |
 | F2 · RA-GMC | 真实时序图版用户已复核 | [版本记录与原件指纹](formal/F2_RA-GMC/README.md)（初始索引提交时二进制待补交，以实际文件与 manifest 校验为准） |
-| F3 · AC-WOC | 待绘制、复核 | [W 方法](../materials/02_method_W.md) |
-| F4 · STIR | 待绘制、复核 | [B 方法](../materials/02_method_B.md) |
+| F3 · AC-WOC | 中文一体化精修候选已生成；原件待归档 | [W 方法](../materials/02_method_W.md) |
+| F4 · STIR | 机制/流程候选已生成；原件待归档 | [B 方法](../materials/02_method_B.md) |
 
 绘图规范见 [figure_design 分支](https://github.com/fushiqinghua/BOT-SORT-Plus/tree/figure_design)。B/G/W 真实场景正负图像补充、R7 本地图卡最终选图及配色统一仍属第四阶段工作。禁止用示意图代替真实跟踪输出或将 IR 背景当作独立 IR 跟踪机制。引言中 D1 SVG 基于原 Word 表格的相同 5 个桶数值重新绘制，非原 PNG 像素副本。
+
+## 05 真实可视化专项（VIS-R1，待执行）
+
+[执行入口](real_visualization/README.md) · [逐图任务](real_visualization/TASKS.md) · [本地执行手册](real_visualization/EXECUTE.md)。V-01～V-05优先选择最明显且有真实证据的优势画面；中性、混合、退化、失败单独归入V-06。保留完整因果窗口、所有候选选片记录及既有全量定量结果，禁止生成式伪造跟踪结果。R7原件优先恢复；仅提取已冻结资产，不默认重跑全量实验。正式图件原件与私有图卡不因本次任务安排自动标为已上传。
