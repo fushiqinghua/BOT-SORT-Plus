@@ -1,0 +1,35 @@
+{
+  "status": "R6_EXTENDED_COMPLETE",
+  "arms": [
+    "bytetrack",
+    "ocsort",
+    "botsort_no_reid",
+    "native",
+    "BG_R_low10",
+    "BG_R_low075",
+    "BG_R_low05",
+    "Final",
+    "deepsort",
+    "strongsort",
+    "deepocsort",
+    "imprassoc"
+  ],
+  "sequences": 30,
+  "frames_per_arm": 12590,
+  "mot_files": 360,
+  "metric_rows": 372,
+  "metric_checks": 2976,
+  "new_tracking_runs": 0,
+  "publish_sha256": {
+    "protocol.json": "2569677e760576e35d6ee266e70c029728420d499f32c50c84d5ffad96697665",
+    "preflight.json": "b3636741d77afc3ca546d5da26581c70c766d9e1957c1957473f0ea8158082b2",
+    "metric_audit.json": "82990d23f4a9241c6da2f256f3fd4094b03c501e89cce9aa1334144ce7e36aaf",
+    "metrics/summary.json": "4df0202e5963427f986d16400887d26210036b5ce2518f233976a8379a87fc8f",
+    "report/REPORT.md": "6832e61d0796f175e45188d516a87fab7d8459e59f671bce35bfadf33bc6a30b",
+    "report/t4_extended_all12.csv": "dd56842e5ed41d008f6ef5f916ebb4e2ce1073878588d31c0934c8a79ea776c6",
+    "report/t4_extended_main9.csv": "ace3eb505d513897215b0ee391e87edc082b4e4dce6e879a31328f3758d9e4c5",
+    "report/threshold_controls4.csv": "ea0b559803b475ff5cdce05c5a0c81071eb22a42f33d58541340c55ac5a4b69f",
+    "report/t4_extended_per_sequence.csv": "3c73e5b3b6d6bdabbd0e24354b5e3e138676c08304076414b9fedb1b7c9cfc1d",
+    "report/final_pairwise.csv": "4dd81d06907a318973a0facd02963474097e550e056233d8fc6739232fb7187d"
+  }
+}

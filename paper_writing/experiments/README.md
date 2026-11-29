@@ -22,9 +22,9 @@
 
 [全精度](factorial.csv) · [条件增量](conditional_effects.csv) · [交互](interactions.csv) · [原始 R5-A](../../results/vttiny/thesis-finalization/r5/a-factorial/report/REPORT.md)。GW、BG_core_W 是 R5 新科学回放，其余六组复用；G/BG_core off 全量校验；八组统一重评。Final 相对 N HOTA+1.1731、IDF1+1.7864、DetA+1.0549、AssA+1.2240 pp；FN−2921、IDSW−70、FP+3126、MOTA−0.0751 pp。B 是主要增益，G 主要降低换号，W 主要增加覆盖。二阶 B×G、B×W HOTA 为负，功能互补不等于强正协同。
 
-## 待执行的 R6-Extended 扩展横向统一复评
+## R6-Extended 扩展横向统一复评
 
-[任务及执行说明](r6_extended/README.md) · [冻结计划与120份历史MOT来源](r6_extended/protocol.json) · [执行入口](../../tools/run_r6_extended.py)。新增四种历史外观跟踪配置（DeepSORT、在线 StrongSORT、Deep OC-SORT、ImprAsso）；既有R6八组作为复评控制。共12组、360份轨迹、372条指标记录，统一评价后筛出八基线+Final九组横向主表，三档低阈值另列。当前仅安排任务（PLANNED_NOT_RUN），未产生新复评结果，不改动历史T4、算法和冻结原始证据。官方test历史校准限制仍保留。预检失败先恢复冻结资产，确需重放时只重放受影响方法并另行记录，不自动重跑或调参。
+**已完成。** 使用同一套冻结输入和 TrackEval 复评 12 组、30 段共 360 份历史轨迹。372 条指标记录的 2,976 项核对全部通过。主表汇总八个基线和 Final，三档 `BG_R` 低分阈值与 Final 单列为强对照。历史参数使用过官方测试集选择，本轮属于同域开发集比较。[复评报告](../../results/vttiny/thesis-finalization/r6-extended/report/REPORT.md) · [12 组全量](../../results/vttiny/thesis-finalization/r6-extended/report/t4_extended_all12.csv) · [九组主表](../../results/vttiny/thesis-finalization/r6-extended/report/t4_extended_main9.csv) · [阈值对照](../../results/vttiny/thesis-finalization/r6-extended/report/threshold_controls4.csv) · [逐序列指标](../../results/vttiny/thesis-finalization/r6-extended/report/t4_extended_per_sequence.csv) · [校验回执](../../results/vttiny/thesis-finalization/r6-extended/complete.json) · [复现说明](r6_extended/README.md)
 
 ## 模块内部实验集中入口
 | 板块 | 模块对应结果 | 直接写作依据 |

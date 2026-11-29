@@ -1,6 +1,7 @@
 # R6-Extended｜主流跟踪器扩展横向比较与统一协议重评
 
-**状态：PLANNED_NOT_RUN（已安排执行任务，尚未产生新复评结果）**  
+**状态 `R6_EXTENDED_COMPLETE`（12 组统一复评已验收）**
+
 **分支：`paper_writing`**  
 **目标：** 为 03 实验分析补齐此前未纳入 R6 的 DeepSORT、在线 StrongSORT、Deep OC-SORT、ImprAsso 四种历史跟踪配置；在不改动 Final、检测器、ReID、原始轨迹或历史参数的前提下完成统一 TrackEval 复评，并生成正式横向对比的数值底稿。
 
@@ -144,6 +145,6 @@ python -u tools/run_r6_extended.py score \
 
 ## 6. 当前验收状态
 
-- 已组织：任务计划、历史参数/轨迹来源锁定、可执行预检/复评/汇总入口、标准库单元测试。
-- 未执行：本轮私有环境预检、完整TrackEval复评、单元测试及选择性重放。
-- 不启动任何新训练或模型推理；没有新性能数字。
+服务器使用 `paper_writing` 提交 `4a7de2ec5f9b63fada566e8fea5c0897a3947505` 提供的入口完成复评。4 项单元测试和完整预检通过，12 组统一使用 30 段官方 RGB 真值评测。360 份轨迹均来自冻结历史归档，新增跟踪运行数为 0。372 条指标记录共 2,976 项校验通过，源轨迹与真值通过评测后的字节核对。历史参数使用过官方测试集选择，按同域开发集比较解读。`protocol.json` 中的 `PLANNED_NOT_RUN` 是冻结计划的发布时状态，实际运行状态见完成回执。
+
+[复评报告](../../../results/vttiny/thesis-finalization/r6-extended/report/REPORT.md) · [核验清单](../../../results/vttiny/thesis-finalization/r6-extended/preflight.json) · [逐项差异审计](../../../results/vttiny/thesis-finalization/r6-extended/metric_audit.json) · [完成回执与文件哈希](../../../results/vttiny/thesis-finalization/r6-extended/complete.json)

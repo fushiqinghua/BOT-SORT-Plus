@@ -9,6 +9,7 @@ results/vttiny/iterations/**/*.csv -text whitespace=cr-at-eol
 results/vttiny/iterations/**/object_summary.txt -text whitespace=cr-at-eol
 results/vttiny/iterations/**/source_snapshot/** -whitespace
 results/vttiny/iterations/**/logs/*.log -whitespace
+results/vttiny/thesis-finalization/r6-extended/report/*.csv -text whitespace=cr-at-eol
 experiments/vttiny_motion_345/results/**/*.csv -text whitespace=cr-at-eol
 experiments/vttiny_evidence_overlap/results/**/*.csv -text whitespace=cr-at-eol
 experiments/vttiny_overlap_forensics/results/**/*.csv -text whitespace=cr-at-eol
