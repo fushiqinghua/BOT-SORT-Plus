@@ -9,7 +9,7 @@
 |---|---|---|
 | 01 引言、研究意义与问题定位 | [01_introduction.md](materials/01_introduction.md) | 已完成 Word→Markdown，保留 E01–E16；第 02 节内嵌 [问题映射图 I-1](figures/intro_problem_mapping.svg) 及实证解释 |
 | 02 方法素材 | [B 详细方法素材](materials/02_method_B.md)、[G 详细方法素材](materials/02_method_G.md)、[W 详细方法素材](materials/02_method_W.md)；[公共集成](modules/common/README.md)、[B](modules/B/README.md)、[G](modules/G/README.md)、[W](modules/W/README.md) 源码与实验索引 | 三模块详细方法全部完成归档（B 18张、G 21张、W 27张SVG），含问题、数学、机制、伪代码、实例与证据；B经用户复核，G/W按用户确认直接归档 |
-| 03 实验素材 | [实验总览](experiments/README.md)、[完整数值底稿](../docs/botsort_plus/thesis_writing/EVIDENCE_TABLES.md) | 全因子、各模块内部消融、阈值强对照、横向比较、分层、效率已索引。[R6-Extended](experiments/r6_extended/README.md) 已完成 12 组统一复评 |
+| 03 实验素材 | [实验分析](materials/03_experiments_analysis.md)、[实验总览](experiments/README.md)、[完整数值底稿](../docs/botsort_plus/thesis_writing/EVIDENCE_TABLES.md) | R6-Extended 九组横向比较、阈值强对照及 Final 的定型取舍已整理 |
 | 04 可视化素材 | [图表入口](figures/README.md) | 已有 F5–F10 源图与数据保留；B/G/W 方法素材配套18/21/27张SVG已归档；真实图卡需本地、正式方法图待整理 |
 
 ## 文件组织
