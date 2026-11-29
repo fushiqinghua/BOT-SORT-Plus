@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420">
+<title>Reusable paper figure visual grammar</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#000"/></marker></defs>
+<rect width="960" height="420" fill="#fff"/>
+<g font-family="Times New Roman,serif" fill="#000" stroke-width="2">
+<rect x="36" y="50" width="116" height="218" rx="5" fill="#EDF9FF" stroke="#000"/>
+<g fill="#ABC8E8" stroke="#000"><rect x="61" y="69" width="66" height="40" rx="4"/><rect x="61" y="139" width="66" height="40" rx="4"/><rect x="61" y="209" width="66" height="40" rx="4"/></g>
+<g stroke="#000" fill="none" marker-end="url(#a)"><path d="M152 159 H188 V100 H233"/><path d="M188 159 V219 H233"/><path d="M450 100 H500 V135 H554"/><path d="M404 219 H500 V186 H554"/><path d="M742 160 H795"/></g>
+<rect x="233" y="55" width="217" height="90" rx="4" fill="#D2E8FF" stroke="#000"/><rect x="233" y="183" width="171" height="72" rx="4" fill="#FFE0C2" stroke="#000"/>
+<rect x="554" y="105" width="188" height="110" rx="4" fill="#F5FFEA" stroke="#000"/>
+<rect x="795" y="118" width="123" height="84" rx="4" fill="#FFDBDB" stroke="#000"/>
+<g font-size="23" text-anchor="middle" font-weight="bold"><text x="342" y="108">Operation A</text><text x="318" y="226">Operation B</text><text x="648" y="154">Core</text><text x="648" y="183">Decision</text><text x="857" y="169">Output</text></g>
+<g text-anchor="middle" font-size="19"><text x="94" y="301">Inputs</text><text x="342" y="301">Parallel paths</text><text x="648" y="301">Aggregation</text></g>
+<line x1="36" y1="324" x2="918" y2="324" stroke="#000" stroke-dasharray="8 6"/>
+<text x="480" y="369" font-size="27" font-weight="bold" text-anchor="middle">Reusable Visual Grammar</text><text x="480" y="396" font-size="17" text-anchor="middle">Independent schematic — not an algorithm or an experimental figure</text>
+</g></svg>

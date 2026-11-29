@@ -1,0 +1,12 @@
+{
+  "canvas": "#FFFFFF",
+  "ink": "#000000",
+  "input": "#EDF9FF",
+  "feature": "#ABC8E8",
+  "operation": "#D2E8FF",
+  "secondary_operation": "#E5F1FF",
+  "intermediate": "#ECE4F2",
+  "decision": "#F5FFEA",
+  "auxiliary": "#FFE0C2",
+  "output": "#FFDBDB"
+}

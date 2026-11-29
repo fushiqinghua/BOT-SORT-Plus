@@ -1,0 +1,82 @@
+{
+  "schema": "figure_design_archive_v1",
+  "created": "2026-11-29",
+  "branch": "figure_design",
+  "base_branch": "paper_writing",
+  "base_commit": "262ab3adf7eb4ef1599bada613de82b968c9a964",
+  "current_version": "1.1",
+  "guideline_files": [
+    {
+      "path": "guidelines/v1.0.md",
+      "original_name": "论文方法图绘制规范_v1.0.md",
+      "sha256": "2c74380479b06611cb73064f94bf4666ce343def83de526e2ad3cbcb85845650",
+      "git_blob": "222c819b6fa39a3957039c70deff7ae015e6d999"
+    },
+    {
+      "path": "guidelines/v1.1.md",
+      "original_name": "论文方法图绘制规范_v1.1.md",
+      "sha256": "d3916c1e281d57d53276ce87676d2ce7ed1844380f73febafed171713581d816",
+      "git_blob": "71130f1ddf64399d9b89eaf39da37230a2a62084"
+    }
+  ],
+  "current_path": "guidelines/CURRENT.md",
+  "reference": {
+    "name": "image(20261129-141056).png",
+    "size": 168308,
+    "width": 911,
+    "height": 598,
+    "sha256": "965644067b1eee3cf95fe424a6f7af1149d2928b5aab6b1cc2f978a20d0a38df",
+    "expected_git_blob": "f6e857fc5f3314a644f4289e4638de58acec212f",
+    "status": "LOCAL_ONLY_NOT_UPLOADED",
+    "reason": "Connector exposes an image handle rather than original bytes; original publication and public redistribution permission unverified.",
+    "index": "references/README.md"
+  },
+  "assets": [
+    {
+      "path": "guidelines/v1.0.md",
+      "git_blob": "222c819b6fa39a3957039c70deff7ae015e6d999"
+    },
+    {
+      "path": "guidelines/v1.1.md",
+      "git_blob": "71130f1ddf64399d9b89eaf39da37230a2a62084"
+    },
+    {
+      "path": "guidelines/CURRENT.md",
+      "git_blob": "71130f1ddf64399d9b89eaf39da37230a2a62084"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "3e1e2927a65e63cadddacc8969fd66ecab82f530"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "git_blob": "1206ee819adba7850d2bfbf83a889495fba37ce8"
+    },
+    {
+      "path": "palette.json",
+      "git_blob": "263185ba444ea7ff9fdc736545f5fa25afbd3622"
+    },
+    {
+      "path": "templates/figure_prompt.md",
+      "git_blob": "944d5a7e966ec47493f023f308a5a0cab9d068fa"
+    },
+    {
+      "path": "templates/review_checklist.md",
+      "git_blob": "256f0775247eb9b52a1f719cece609a513113577"
+    },
+    {
+      "path": "references/README.md",
+      "git_blob": "8716bd79fb6efa5d675e43ac7c8c298719f27574"
+    },
+    {
+      "path": "references/visual_grammar.svg",
+      "git_blob": "a88d61cf37a816a977bdfe1770cca9f4d4704650"
+    }
+  ],
+  "figure_status": {
+    "F1": "user_reviewed",
+    "F2": "pending_redesign",
+    "F3": "pending",
+    "F4": "pending"
+  }
+}
