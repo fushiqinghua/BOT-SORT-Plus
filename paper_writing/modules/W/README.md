@@ -2,6 +2,9 @@
 
 **最终为 W0**，真实 S0 检测更新正式状态；保留原锚点约束和弱续接预算。W1/W2/W3、relaxed_anchor、emit_only、W_old、coast、原生降阈值只作消融或历史对照。本目录 code/ 为冻结源码阅读副本，文件可能改短名，不能从此处直接 import 执行；原路径及 blob 见 [manifest](manifest.json)。完整执行入口见 [公共实现](../common/README.md)。
 
+## 方法详细素材（已归档）
+- [02_method_W.md](../../materials/02_method_W.md)：现实问题、D3诊断、W-A独立可靠历史锚点、W-B多重几何及所有权准入、W-C正式弱量测反馈与私有预演、数学推导、伪代码、真实案例、历史评分消融、锚点与反馈消融、原生低阈值强对照、覆盖归因及困难分层；配套 [27张SVG](../../figures/method_W/)。2026-11-29 按用户确认直接归档，非论文正式初稿。W-A/B/C仅为论文内部组织编号，勿与历史W1/W2/W3评分版本混用。第19节给出三模块统一研究逻辑及真实执行顺序。
+
 ## 实现入口
 - [r41_online.py](code/r41_online.py)：ClosedLoop.finish_before_output、_update_anchors；后置于原生高/低分、B 和正常起轨之后、正式整理前。仅帧首 confirmed active 当前 lost 且无常规匹配；独立 anchor ready、unspent、observed=t−1，与正式预测 IoU≥.5；真实 S0 band 且 .05≤score≤.1；对正式/anchor/适用备用框 IoU≥.5；排除已用/预留与 IoU≥.90近重复，最多5个几何候选组。
 - [r31_engine.py](code/r31_engine.py)：evaluate_frame、_decision、_assign；W0 utility=IoU，分数/原检测行号稳定平局处理，按真实框分组一对一及零效用 dummy。W1 增加运动，W2 软外观，W3 相对竞争均为历史试验，不进入主方法。
