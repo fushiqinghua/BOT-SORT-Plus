@@ -10,7 +10,7 @@
 | 01 引言、研究意义与问题定位 | [01_introduction.md](materials/01_introduction.md) | 已完成 Word→Markdown，保留 E01–E16；第 02 节内嵌 [问题映射图 I-1](figures/intro_problem_mapping.svg) 及实证解释 |
 | 02 方法素材 | [B 详细方法素材](materials/02_method_B.md)、[G 详细方法素材](materials/02_method_G.md)、[W 详细方法素材](materials/02_method_W.md)；[公共集成](modules/common/README.md)、[B](modules/B/README.md)、[G](modules/G/README.md)、[W](modules/W/README.md) 源码与实验索引 | 三模块详细方法全部完成归档（B 18张、G 21张、W 27张SVG），含问题、数学、机制、伪代码、实例与证据；B经用户复核，G/W按用户确认直接归档 |
 | 03 实验素材 | [03_experiments_analysis.md](materials/03_experiments_analysis.md)、[实验总览](experiments/README.md)、[原数值底稿](../docs/botsort_plus/thesis_writing/EVIDENCE_TABLES.md) | 已完成详细实验素材；R6-Extended 12组统一复评，九组主表、消融、强对照、错因、分层、跨序列与效率；配套26张SVG和3份派生CSV |
-| 04 可视化素材 | [图表入口](figures/README.md) | 已有 F5–F10 源图与数据保留；B/G/W 方法素材配套18/21/27张SVG、实验素材26张SVG已归档；04正式图表与真实图卡待整理 |
+| 04 可视化素材 | [图表入口](figures/README.md) | 已有 F5–F10 源图与数据保留；B/G/W 方法素材配套18/21/27张SVG、实验素材26张SVG已归档；F1、F2已通过用户复核；[F2真实时序图版索引](figures/formal/F2_RA-GMC/README.md) 已归档，二进制原件以清单实际核验为准；F3/F4及真实图卡待整理 |
 
 ## 文件组织
 - `materials/03_experiments_analysis.md`、`figures/experiments_analysis/` 和 `experiments/analysis/`：2026-11-29 按用户确认归档16节实验分析（含R6-Extended九组主表、全部8项指标、原始协议与数值、B/G/W全因子及关键内部消融、阈值强对照、基线错因、R5-C/R6分层、R5-D敏感性、完整Final对N逐序列变化与R8效率），26张SVG（其中5张原blob复用）及3份全精度派生CSV；[manifest](experiments/analysis/manifest.json) 记录精确原始提交和来源。原R5–R8与R6-Extended结果均不修改。01/02/03素材已齐，04正式图卡和图表仍待整理。

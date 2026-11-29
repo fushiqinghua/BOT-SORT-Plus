@@ -29,4 +29,13 @@
 
 [实验正文与图表完整索引](../materials/03_experiments_analysis.md) · [实验SVG目录](experiments_analysis/) · [来源与Git blob清单](../experiments/analysis/manifest.json)。2026-11-29依据已确认的实验解读和R6-Extended完成结果归档。E-01/E-03/E-22为组织或协议示意；E-10/E-11/E-12/E-17/E-18沿用B/G/W既有原SVG；E-16/E-25/E-26为已有数值派生，E-21为真实事件摘要（非视频截图）；其他为原始实测数据重绘。E-25/E-26为Final对N的完整算法逐序列比较，不等同W对BG_R；E-05/E-06为统一复评后的九组主表。图号为临时素材编号，不和引言E01–E16证据编号混用。既有F5–F10及方法素材原图保持不变；正式论文编号、统一排版和真实图卡仍留04阶段。
 
-F1–F4 正式方法图、B/G/W 真实场景正负图像补充、R7 本地图卡最终选图及配色统一留给第四阶段素材整理。禁止用示意图代替真实跟踪输出或将 IR 背景当作独立 IR 跟踪机制。引言中 D1 SVG 基于原 Word 表格的相同 5 个桶数值重新绘制，非原 PNG 像素副本。
+## 04 正式方法图
+
+| 图号 | 复核状态 | 归档入口 |
+|---|---|---|
+| F1 · RAC-MOT | 用户已复核；源图另行归档 | 原候选源文件保留本地 |
+| F2 · RA-GMC | 真实时序图版用户已复核 | [版本记录与原件指纹](formal/F2_RA-GMC/README.md)（初始索引提交时二进制待补交，以实际文件与 manifest 校验为准） |
+| F3 · AC-WOC | 待绘制、复核 | [W 方法](../materials/02_method_W.md) |
+| F4 · STIR | 待绘制、复核 | [B 方法](../materials/02_method_B.md) |
+
+绘图规范见 [figure_design 分支](https://github.com/fushiqinghua/BOT-SORT-Plus/tree/figure_design)。B/G/W 真实场景正负图像补充、R7 本地图卡最终选图及配色统一仍属第四阶段工作。禁止用示意图代替真实跟踪输出或将 IR 背景当作独立 IR 跟踪机制。引言中 D1 SVG 基于原 Word 表格的相同 5 个桶数值重新绘制，非原 PNG 像素副本。

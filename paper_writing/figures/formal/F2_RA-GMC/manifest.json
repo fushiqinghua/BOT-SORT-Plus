@@ -1,0 +1,68 @@
+{
+  "schema": "approved_figure_archive_v1",
+  "figure_id": "F2",
+  "algorithm": "RAC-MOT",
+  "module": "RA-GMC",
+  "title": "Reliability-guided Adaptive Global Motion Compensation",
+  "review": {
+    "status": "USER_REVIEWED",
+    "date": "2026-11-29",
+    "edition": "real_temporal_rgb_pair",
+    "note": "用户确认本图暂时告一段落并授权提交；保留已复核原件，不重绘。"
+  },
+  "archive": {
+    "branch": "paper_writing",
+    "directory": "paper_writing/figures/formal/F2_RA-GMC/",
+    "status_at_index_commit": "BINARY_UPLOAD_PENDING",
+    "completion_rule": "All three named files must exist in the repository and match these exact SHA-256 and Git blob hashes. The metadata commit alone is not a completed binary archive.",
+    "reason": "The original binary files are in the local artifact container. The connected GitHub tool accepts text or base64 values but has no local-file input bridge; direct Git connectivity unavailable. An exact binary Git patch is supplied locally."
+  },
+  "guideline": {
+    "branch": "figure_design",
+    "commit": "e2ddec81e91d8701db2751105144aebd5524fc48",
+    "version": "1.1",
+    "blob": "71130f1ddf64399d9b89eaf39da37230a2a62084"
+  },
+  "method": {
+    "branch": "paper_writing",
+    "commit": "262ab3adf7eb4ef1599bada613de82b968c9a964",
+    "path": "paper_writing/materials/02_method_G.md",
+    "blob": "416c0132a33589dc5a3318ee0236d90d1a8e98e9"
+  },
+  "frame_pair": {
+    "previous": "DJI_20260514183632_0315_W.JPG",
+    "current": "DJI_20260514183634_0316_W.JPG",
+    "filename_time_difference_seconds": 2,
+    "note": "User-supplied real sequential scene images. Same ROI crop; complete original JPEGs embedded in PPTX. Illustrative temporal pair, not asserted consecutive video frames or measured tracking outputs."
+  },
+  "assets": [
+    {
+      "file": "F2_RA-GMC.pptx",
+      "role": "editable source",
+      "original_name": "F2_RA-GMC_真实时序图_可编辑.pptx",
+      "bytes": 1985086,
+      "sha256": "130b1149ac9630dde37828f4808c27a498aa2d87d551d48de05a5510bfb16a1e",
+      "git_blob": "9947f0ae8abe6e5819098f18d3978af5e19e9491",
+      "slides": 1,
+      "shapes": 165
+    },
+    {
+      "file": "F2_RA-GMC.png",
+      "role": "rendered preview",
+      "original_name": "F2_RA-GMC_真实时序图_预览.png",
+      "bytes": 470154,
+      "sha256": "e9b1a0b1588e1613d2c141ea6def73fae75fd13ac6317701cc770a3c55a37902",
+      "git_blob": "3f4c5a56329b92a2fba9caafaf76e631231053db",
+      "width": 3200,
+      "height": 1913
+    },
+    {
+      "file": "F2_RA-GMC.pdf",
+      "role": "exported paper figure",
+      "original_name": "F2_RA-GMC_真实时序图_可编辑.pdf",
+      "bytes": 368029,
+      "sha256": "1b07471cd04d445c036f7e7bbe6511f7890f5a1f29629999104c009033ba7e0d",
+      "git_blob": "f6eb5b56ae4b12f3c62a3f70944d626db5787635"
+    }
+  ]
+}
