@@ -1,6 +1,8 @@
 # VIS-R1｜真实可视化素材提取任务
 
-**状态：PLANNED_NOT_RUN（任务已安排，尚未执行）｜分支：paper_writing**
+**历史任务计划（VIS-R1）｜分支：paper_writing**
+
+**最新进度（2026-11-30）：** [VIS-R1实际回传](results/VIS-R1/REPORT.md) 为 PARTIAL，14组正向/4组局限；[30张公开正向预览](results/VIS-R1/previews/) 已归档。基于逐页复核新增 **[VIS-R2 水域优先专项](VIS-R2/README.md)**（PLANNED_NOT_RUN），后续本地执行以新任务入口为准。以下保留VIS-R1原任务安排，实际状态以 results/VIS-R1/complete.json 为准。
 
 F1–F4 方法图已经完成候选绘制，下一步准备真实定性实验素材。本批次首先服务于向外展示算法优势；主图与局限性图分开制作，使用相同冻结实验事实。只做真实图像和结果提取、初步图卡与证据核验，不把生成式图片当作实测结果，不在本批次重新设计跟踪算法。
 

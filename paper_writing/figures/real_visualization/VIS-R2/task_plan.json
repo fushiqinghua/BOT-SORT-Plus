@@ -1,0 +1,209 @@
+{
+  "schema": "vis_r2_maritime_evidence_v1",
+  "batch": "VIS-R2",
+  "status": "PLANNED_NOT_RUN",
+  "date": "2026-11-30",
+  "branch": "paper_writing",
+  "base_commit": "8ad666b04ed5fff6340defb4cf415d6dd27d9198",
+  "source_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "evidence_commit": "fb3f6967d010633af95fd3bf6ac14b86bc30e0fb",
+  "trackeval_commit": "12c8791b303e0a0b50f753af204249e622d0281a",
+  "figure_design_commit": "c14cb07bd33f891e97b730c1d896af24b1c6741d",
+  "scope": {
+    "dataset": "VT-Tiny-MOT official test development split",
+    "sequence_count": 30,
+    "frames": 12590,
+    "coordinate": "native RGB (640x512)",
+    "gt": "class-agnostic, pooled seven detector classes, DO_PREPROC=False",
+    "detector": "frozen YOLO11-M RGB-T",
+    "reid": "frozen RGB ReID",
+    "final": "B_early_moderate + adaptive GMC + dual_low + R + W0, native low=.10",
+    "not_held_out": true
+  },
+  "sequences": [
+    "DJI_0028_3",
+    "DJI_0030_2",
+    "DJI_0032_3",
+    "DJI_0049_2",
+    "DJI_0051_2",
+    "DJI_0061_2",
+    "DJI_0073_3",
+    "DJI_0109_1",
+    "DJI_0119_2",
+    "DJI_0129_2",
+    "DJI_0141_2",
+    "DJI_0155_2",
+    "DJI_0159_2",
+    "DJI_0169_3",
+    "DJI_0173_2",
+    "DJI_0181_3",
+    "DJI_0221_2",
+    "DJI_0225_1",
+    "DJI_0237_2",
+    "DJI_0255_1",
+    "DJI_0257_2",
+    "DJI_0277_2",
+    "DJI_0283_1",
+    "DJI_0303_2",
+    "DJI_0307_2",
+    "DJI_0309_4",
+    "DJI_0325_2",
+    "DJI_0327_3",
+    "DJI_0339_2",
+    "DJI_0345_2"
+  ],
+  "classification": {
+    "P0": "confirmed person in water; semantic and water location evidence required",
+    "P1": "verified water-surface target; subtype or unknown explicitly recorded",
+    "P2": "waterfront/water-associated scene; focus on shore or uncertain",
+    "P3": "other",
+    "UNKNOWN": "unverified scene or target location"
+  },
+  "policy": {
+    "scene_census_first": true,
+    "main_water_share_target": [
+      0.7,
+      0.8
+    ],
+    "quota_not_acceptance_gate": true,
+    "main_water_share_denominator": "unique main-gallery case windows; repeated panels or same event arms not double-counted",
+    "positive_and_limitations_separate": true,
+    "default_new_tracker_runs": 0,
+    "diagnostic_replay": "only after researcher approval of exact requests; full causal prefix from sequence start, equivalence audit, separate directory",
+    "no_train_detect_reid_retune": true,
+    "do_not_change_archives": true,
+    "public_publish": "sanitized text/indexes/checksums only; images or complete GT/MOT/cache require separate authorization",
+    "optional_self_collected": "separate cohort; not part of default R2 or public benchmark"
+  },
+  "arms": {
+    "joint": [
+      "bytetrack",
+      "ocsort",
+      "native",
+      "Final"
+    ],
+    "joint_optional": [
+      "botsort_no_reid",
+      "deepsort",
+      "strongsort",
+      "deepocsort",
+      "imprassoc"
+    ],
+    "g_factorial": [
+      "native",
+      "skip_only",
+      "lightglue_only",
+      "adaptive_gmc"
+    ],
+    "g_guard": [
+      "adaptive_gmc",
+      "dual_low"
+    ],
+    "w_threshold": [
+      "BG_R_low10",
+      "BG_R_low075",
+      "BG_R_low05",
+      "Final"
+    ],
+    "w_r42": [
+      "BG_off",
+      "BG_W0_emit_only",
+      "BG_W0",
+      "BG_W0_relaxed_anchor",
+      "BG_lower_low"
+    ],
+    "b_pair": [
+      "N",
+      "B"
+    ],
+    "b_internal": [
+      "B_ref",
+      "B_early_moderate"
+    ]
+  },
+  "tasks": [
+    {
+      "id": "R2-01",
+      "priority": "P0",
+      "title": "全30段场景普查",
+      "deliverable": "30段均有核验状态；每段至少首/中/尾代表帧，场景变化处补帧"
+    },
+    {
+      "id": "R2-02",
+      "priority": "P0",
+      "title": "完整算法横向与时序优势",
+      "deliverable": "4–6组新增或升级水域候选；至少覆盖连续覆盖与身份保持两类"
+    },
+    {
+      "id": "R2-03",
+      "priority": "P1",
+      "title": "RA-GMC可靠性与自适应补偿",
+      "deliverable": "2–3组候选，至少尝试真实变换选择→预测→关联链"
+    },
+    {
+      "id": "R2-04",
+      "priority": "P0",
+      "title": "AC-WOC真实水上目标弱续接",
+      "deliverable": "2–3组候选；先逐一定位7个冻结W量测新增命中"
+    },
+    {
+      "id": "R2-05",
+      "priority": "P1",
+      "title": "AC-WOC水面错误续接抑制",
+      "deliverable": "1–2组候选，强调水面焦点及同底座强对照"
+    },
+    {
+      "id": "R2-06",
+      "priority": "P0",
+      "title": "STIR失联后恢复旧ID",
+      "deliverable": "2–3组候选，包含B开关对照，优先较长实际失联"
+    },
+    {
+      "id": "R2-07",
+      "priority": "P1",
+      "title": "STIR相近目标身份恢复",
+      "deliverable": "1–2组候选；实际时序及竞争证据"
+    },
+    {
+      "id": "R2-08",
+      "priority": "P1",
+      "title": "VIS-R1两项内部证据缺口",
+      "deliverable": "优先恢复原记录；缺失时仅提交限定回放请求"
+    },
+    {
+      "id": "R2-09",
+      "priority": "P2",
+      "title": "正式候选图件重排及统一验收",
+      "deliverable": "主图/补充/局限分库；关键帧+完整真实时间线"
+    }
+  ],
+  "seeds_file": "seed_windows.csv",
+  "sources": {
+    "paper_writing/figures/real_visualization/results/VIS-R1/REPORT.md": "37c9f51f9d3500d9e206269bcc7c71ac2c020f63",
+    "paper_writing/figures/real_visualization/results/VIS-R1/complete.json": "5c776549d94f4f5dc8b8d096d204f41de9925785",
+    "paper_writing/figures/real_visualization/results/VIS-R1/case_selection.csv": "132967a40498fc1977f1420572fe29045891c030",
+    "paper_writing/figures/real_visualization/results/VIS-R1/events.csv": "dc9825c612cdabd15c4a31f818dd3e6c71487772",
+    "paper_writing/figures/real_visualization/results/VIS-R1/missing_assets.csv": "051ddfdd36e875ac430c51fd9a59cd76a24f7095",
+    "results/vttiny/thesis-finalization/r6-extended/report/t4_extended_per_sequence.csv": "4efa7b7021f0a4cbce19a700191e7046e9cd4942",
+    "paper_writing/modules/G/experiments/gmc_factorial_by_sequence.csv": "48189a16e5a7e3228fdd29e123fa651a2d09efa1",
+    "paper_writing/modules/G/experiments/dji0030_single_frame_intervention.csv": "d4881c3f5e581fa99c4544229e140993c7b6509a",
+    "paper_writing/modules/W/experiments/r5_gains_by_origin.csv": "b28f318a54d1f1d087383c6e1163a6dd238f030f",
+    "results/vttiny/thesis-finalization/r5/c-attribution/coverage.csv": "81801f3717f5b69d338025bb68fc620a7392d0a4",
+    "paper_writing/modules/B/experiments/D3_recovery_windows.csv": "6d3c4aae61e99cee472216cb253a1a23419aa92f",
+    "results/vttiny/wem_r4_2/full_20261128/README.md": "25a4455f933d336acc904db264c76c711c53af80",
+    "provenance/dataset/preparation_summary.json": "921b795a5269cb83705eec20ae0cddf6b13898f4",
+    "paper_writing/modules/common/README.md": "064dd6201aa0f6c8d2eff91764f1116db18f3684",
+    "paper_writing/experiments/r6_extended/README.md": "2bfe2b922dfdc3a8ba59d8ea4b750ce0ebf05868"
+  },
+  "outputs": {
+    "repo_return": "paper_writing/figures/real_visualization/results/VIS-R2/",
+    "private_root": "VIS-R2/",
+    "private_bundle": "private_review_bundle.zip",
+    "status_values": [
+      "VIS_R2_COMPLETE",
+      "PARTIAL",
+      "BLOCKED"
+    ],
+    "review_status": "PENDING_RESEARCHER_REVIEW"
+  }
+}

@@ -1,0 +1,25 @@
+seed_id,task_id,sequence,focus_gt,window_start,window_end,source_status,hits_bytetrack_ocsort_native_final,notes
+J1,R2-02,DJI_0028_3,5,275,285,R1_selected,0|0|0|11,海面已目视; 保留并重排
+J2,R2-02,DJI_0030_2,2,577,587,R1_selected,0|0|0|11,开阔水域已目视; 保留并重排
+J3,R2-02,DJI_0028_3,9,189,201,R1_selected,,海面相近目标; N ID12→50→12; Final ID44
+J4,R2-02,DJI_0028_3,10,287,297,R1_numeric_unreviewed,0|0|0|11,重新视觉核验
+J5,R2-02,DJI_0028_3,10,298,308,R1_numeric_unreviewed,0|0|0|11,与J4合并扫描长时序; 不重复计数
+J6,R2-02,DJI_0028_3,10,379,389,R1_numeric_unreviewed,0|0|0|11,不同时间窗口; 视觉待核验
+J7,R2-02,DJI_0028_3,5,308,318,R1_numeric_unreviewed,11|6|1|11,强对照ByteTrack也命中; 如实保留
+J8,R2-02,DJI_0028_3,10,335,345,R1_numeric_unreviewed,11|9|1|11,强对照ByteTrack也命中; 如实保留
+J9,R2-02,DJI_0030_2,2,565,575,R1_numeric_unreviewed,6|0|6|11,与J2一起扫描恢复前后过程
+G1,R2-03,DJI_0030_2,6,397,407,R1_selected,,398–406阻断9个FP; 407复现; 非恢复TP
+G2,R2-03,DJI_0030_2,2,408,413,historical_intervention,,409撤回/412换号反事实; 必须核验同组完整MOT
+G3,R2-03,DJI_0028_3,,,,sequence_scan,,历史adaptive_gmc vs native IDSW 35→31
+G4,R2-03,DJI_0173_2,,,,sequence_scan,,历史adaptive_gmc vs native IDSW 31→25; 场景未知
+W1,R2-04,DJI_0028_3,,,,attribution_scan,,R5-C Final相对low10: W_measurement新增命中6个
+W2,R2-04,DJI_0030_2,,,,attribution_scan,,R5-C Final相对low10: W_measurement新增命中1个
+W3,R2-05,DJI_0339_2,,47,54,R1_selected,,岸边灯光而非水面; 仅作滨水候补; 54误报复现
+W4,R2-05,DJI_0339_2,,94,100,R1_selected,,岸边灯光; 同底座R4.2严格/放宽重核
+B1,R2-06,DJI_0028_3,10,179,191,R1_selected,,B_early_moderate 181 vs B_ref 182; 只证明提前一帧
+B2,R2-06,DJI_0028_3,10,231,231,D3_recovery_event,,恢复事件; 同GT后续10/10; 往前追溯最后观测
+B3,R2-06,DJI_0028_3,5,275,275,D3_recovery_event,,恢复事件; 同GT后续10/10; D3组ID50不等于Final ID49
+B4,R2-06,DJI_0028_3,10,287,287,D3_recovery_event,,恢复事件; 同GT后续10/10
+B5,R2-06,DJI_0028_3,10,374,374,D3_recovery_event,,恢复事件; 同GT后续10/10
+B6,R2-07,DJI_0028_3,12,176,176,D3_recovery_event,,同GT后续8/10; 保留7帧偏移处首次中断; 竞争证据待核实
+B7,R2-07,DJI_0030_2,1|2,413,413,D3_recovery_event,,两个同GT恢复事件各10/10; 不预判两者发生竞争
