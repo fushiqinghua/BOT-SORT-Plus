@@ -1,0 +1,8 @@
+{
+  "new_tracker_runs": 0,
+  "train_runs": 0,
+  "new_det_runs": 0,
+  "reid_runs": 0,
+  "retuning_runs": 0,
+  "operation": "Offline targeted CLEAR joins, verified frame extraction and rendering"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "VERIFIED_TARGETED_INPUTS",
+  "plan_commit": "293c5a32a7a886bc77ed307883170f43c4fda1e0",
+  "source_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "trackeval_commit": "12c8791b303e0a0b50f753af204249e622d0281a",
+  "frozen_plan_blob_checks": 17,
+  "r6e_completed_mot_files": 360,
+  "r6e_metric_checks": 2976,
+  "r7_paired_frames": 31,
+  "protected_archives": true,
+  "original_source_modified": false,
+  "extraction_methods": "Historical MOT and official CLEAR for target sequences, input JPEG hash verification"
+}

@@ -1,0 +1,31 @@
+{
+  "batch": "VIS-R1",
+  "status": "PARTIAL",
+  "source_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "plan_commit": "293c5a32a7a886bc77ed307883170f43c4fda1e0",
+  "task_status": {
+    "VIS-0": "VERIFIED_ORIGINAL",
+    "V-01": "COMPLETE",
+    "V-02": "COMPLETE",
+    "V-03": "PARTIAL",
+    "V-04": "COMPLETE",
+    "V-05": "PARTIAL",
+    "V-06": "COMPLETE",
+    "VIS-6": "COMPLETE"
+  },
+  "positive_case_count": 14,
+  "limitation_case_count": 4,
+  "new_tracker_runs": 0,
+  "publish_sha256": {
+    "preflight.json": "b41d10e356f8a2ab4f182ed39f013c89906aeb2278b00d86db65bcae16e54ff2",
+    "case_selection.csv": "cb0a70aeffc02baef4a09769f40be3569802e42c17ad9034932690a0b01aea73",
+    "asset_index.csv": "c987089949dd916db9f64c319e11551b358ac5d03ac1f0727ec992224f64b6a7",
+    "panel_index.csv": "1eba53a3759ca48db780292cecbeacb2a342baee315c3a9c7bfcaee42975e483",
+    "events.csv": "2d577880cc7daaf301c84fe5fa92d81d3a9b52a21a207502d0c9a795767eaa07",
+    "missing_assets.csv": "3a4d8362f20c3b5f867eaa09c5cca883443ffadaf827c6d8f857b1a1ec31c0f6",
+    "replay_log.json": "0dd439f8f1d8a256d3ada7f09cce68ac758ba86f7b7196fbe248b35bec8509a2",
+    "REPORT.md": "9cebc5ca43a87b65ba01b8983f83a17de819f5995f03396d24255a7765498bd2",
+    "validation.json": "23728092abb0f8cdfbd5850b22f26766e9fc234570701979e48934edd0e2da24"
+  },
+  "private_bundle_sha256": "853d3a3a686a4e28201f2781c2c2f03da00225ca06e73fbb09a31af75786248d"
+}

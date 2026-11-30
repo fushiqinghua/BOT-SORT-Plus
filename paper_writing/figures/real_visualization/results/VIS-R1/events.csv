@@ -1,0 +1,298 @@
+case_id,sequence,frame,arm,gt_id,track_id,det_index,detector_score,clear_status,target_coverage,association_stage,output_iou_gt,detector_iou_gt,selected_iou_det,backup_iou_det,source_ref
+v02_0109_identity,DJI_0109_1,47,native,1,1,0,0.7469738721847534,tp,matched,native high,0.880080496012699,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0109_identity,DJI_0109_1,47,Final,1,1,0,0.7469738721847534,tp,matched,native high,0.8808516506216424,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0109_identity,DJI_0109_1,48,native,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0109_identity,DJI_0109_1,48,Final,1,1,0,0.7564566731452942,tp,matched,native high,0.7466322928747989,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0109_identity,DJI_0109_1,49,native,1,2,0,0.7767117619514465,tp,matched,unconfirmed,0.8521373989581867,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0109_identity,DJI_0109_1,49,Final,1,1,0,0.7767117619514465,tp,matched,native high,0.8557040770207984,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0109_identity,DJI_0109_1,51,native,1,1,0,0.7694472670555115,tp,matched,native high,0.804749197461058,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0109_identity,DJI_0109_1,51,Final,1,1,0,0.7694472670555115,tp,matched,native high,0.8204120400183482,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0109_identity,DJI_0109_1,54,native,1,2,0,0.7272281050682068,tp,matched,native high,0.669713716590223,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0109_identity,DJI_0109_1,54,Final,1,1,0,0.7272281050682068,tp,matched,native high,0.6866568104929076,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0109_identity,DJI_0109_1,58,native,1,1,0,0.547228991985321,tp,matched,native high,0.7056217053540851,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0109_identity,DJI_0109_1,58,Final,1,1,0,0.547228991985321,tp,matched,native high,0.6862492465932862,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,70,bytetrack,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,70,ocsort,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,70,native,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,70,Final,1,1,0,0.597489058971405,tp,matched,native high,0.7036993866327893,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,72,bytetrack,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,72,ocsort,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,72,native,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,72,Final,1,1,0,0.15972034633159637,tp,matched,native low,0.7660024663549503,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,74,bytetrack,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,74,ocsort,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,74,native,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,74,Final,1,1,0,0.2323402613401413,tp,matched,native low,0.9122107804483676,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,76,bytetrack,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,76,ocsort,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,76,native,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,76,Final,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,78,bytetrack,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,78,ocsort,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,78,native,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,78,Final,1,1,0,0.2972399890422821,tp,matched,B recovery,0.6998698541708045,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,80,bytetrack,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,80,ocsort,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,80,native,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0159_recovery,DJI_0159_2,80,Final,1,1,0,0.14909306168556213,tp,matched,native low,0.5901271515227143,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,577,bytetrack,2,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,577,ocsort,2,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,577,native,2,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,577,Final,2,1,6,0.45469942688941956,tp,matched,native low,0.5091996936892039,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,579,bytetrack,2,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,579,ocsort,2,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,579,native,2,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,579,Final,2,1,7,0.41754862666130066,tp,matched,native low,0.5810048180828709,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,582,bytetrack,2,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,582,ocsort,2,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,582,native,2,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,582,Final,2,1,7,0.32865187525749207,tp,matched,native low,0.5994681415728081,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,585,bytetrack,2,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,585,ocsort,2,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,585,native,2,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,585,Final,2,1,7,0.3963049650192261,tp,matched,native low,0.6050464844199107,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,587,bytetrack,2,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,587,ocsort,2,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,587,native,2,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0030_recovery,DJI_0030_2,587,Final,2,1,7,0.24160486459732056,tp,matched,native low,0.5973736879627705,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,275,bytetrack,5,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,275,ocsort,5,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,275,native,5,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,275,Final,5,49,7,0.13914333283901215,tp,matched,B recovery,0.735840532124987,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,277,bytetrack,5,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,277,ocsort,5,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,277,native,5,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,277,Final,5,49,7,0.18514567613601685,tp,matched,native low,0.726374843882455,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,279,bytetrack,5,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,279,ocsort,5,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,279,native,5,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,279,Final,5,49,7,0.21643060445785522,tp,matched,native low,0.7145642916306841,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,282,bytetrack,5,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,282,ocsort,5,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,282,native,5,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,282,Final,5,49,6,0.17958886921405792,tp,matched,native low,0.7462146983369764,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,285,bytetrack,5,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,285,ocsort,5,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,285,native,5,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0028_recovery,DJI_0028_3,285,Final,5,49,7,0.12446785718202591,tp,matched,native low,0.6913241470231855,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0028_identity,DJI_0028_3,189,native,9,12,0,0.8498766422271729,tp,matched,native high,0.7550630787485616,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0028_identity,DJI_0028_3,189,Final,9,44,0,0.8498766422271729,tp,matched,native high,0.7760520249079508,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0028_identity,DJI_0028_3,190,native,9,12,0,0.8415476679801941,tp,matched,native high,0.7672380078270963,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0028_identity,DJI_0028_3,190,Final,9,44,0,0.8415476679801941,tp,matched,native high,0.7815840892826504,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0028_identity,DJI_0028_3,191,native,9,50,0,0.8441166877746582,tp,matched,native high,0.8779858196131006,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0028_identity,DJI_0028_3,191,Final,9,44,0,0.8441166877746582,tp,matched,native high,0.8398383298334474,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0028_identity,DJI_0028_3,195,native,9,50,0,0.8380494713783264,tp,matched,native high,0.8646705755617698,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0028_identity,DJI_0028_3,195,Final,9,44,0,0.8380494713783264,tp,matched,native high,0.850371279155143,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0028_identity,DJI_0028_3,196,native,9,12,1,0.8152371048927307,tp,matched,native high,0.8203307333349367,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0028_identity,DJI_0028_3,196,Final,9,44,1,0.8152371048927307,tp,matched,native high,0.8268699961821577,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0028_identity,DJI_0028_3,201,native,9,12,3,0.8084613680839539,tp,matched,native high,0.8092319999984922,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0028_identity,DJI_0028_3,201,Final,9,44,3,0.8084613680839539,tp,matched,native high,0.8079928601363563,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,68,bytetrack,68,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,68,ocsort,68,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,68,native,68,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,68,Final,68,17,15,0.45187705755233765,tp,matched,native low,0.5050128265881622,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,70,bytetrack,68,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,70,ocsort,68,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,70,native,68,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,70,Final,68,17,19,0.353774756193161,tp,matched,native low,0.5184372575178864,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,73,bytetrack,68,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,73,ocsort,68,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,73,native,68,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,73,Final,68,17,21,0.3421068787574768,tp,matched,native low,0.5655781643063599,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,76,bytetrack,68,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,76,ocsort,68,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,76,native,68,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,76,Final,68,17,26,0.25424614548683167,tp,matched,native low,0.596750774269021,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,78,bytetrack,68,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,78,ocsort,68,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,78,native,68,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v01_0327_recovery,DJI_0327_3,78,Final,68,17,29,0.2243887186050415,tp,matched,native low,0.547604090620964,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0327_track,DJI_0327_3,353,native,70,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0327_track,DJI_0327_3,353,Final,70,7,21,0.4256807565689087,tp,matched,native low,0.7066917120049392,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0327_track,DJI_0327_3,354,native,70,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0327_track,DJI_0327_3,354,Final,70,7,22,0.41583213210105896,tp,matched,native low,0.7152450328124699,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0327_track,DJI_0327_3,359,native,70,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0327_track,DJI_0327_3,359,Final,70,7,19,0.4754642844200134,tp,matched,native low,0.6811597214992187,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0327_track,DJI_0327_3,363,native,70,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0327_track,DJI_0327_3,363,Final,70,7,13,0.6103008389472961,tp,matched,native high,0.6550864544606073,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0327_track,DJI_0327_3,364,native,70,101,14,0.5447543263435364,tp,matched,unconfirmed,0.6388474956676448,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0327_track,DJI_0327_3,364,Final,70,7,14,0.5447543263435364,tp,matched,native high,0.6424560993104196,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0327_track,DJI_0327_3,366,native,70,101,14,0.5651416778564453,tp,matched,native high,0.601450776585364,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v02_0327_track,DJI_0327_3,366,Final,70,7,14,0.5651416778564453,tp,matched,native high,0.603256178482286,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v06_0327_detector,DJI_0327_3,101,native,40,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v06_0327_detector,DJI_0327_3,101,Final,40,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v06_0327_detector,DJI_0327_3,200,native,40,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v06_0327_detector,DJI_0327_3,200,Final,40,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v06_0327_detector,DJI_0327_3,300,native,40,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v06_0327_detector,DJI_0327_3,300,Final,40,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v06_0119_neutral,DJI_0119_2,12,native,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v06_0119_neutral,DJI_0119_2,12,Final,1,,,,fn,missed,,,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v06_0119_neutral,DJI_0119_2,14,native,1,1,0,0.6295735239982605,tp,matched,unconfirmed,0.8149245546906534,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v06_0119_neutral,DJI_0119_2,14,Final,1,1,0,0.6295735239982605,tp,matched,unconfirmed,0.8149245546906534,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v06_0119_neutral,DJI_0119_2,18,native,1,1,0,0.5570566654205322,tp,matched,native high,0.8919329636268034,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v06_0119_neutral,DJI_0119_2,18,Final,1,1,0,0.5570566654205322,tp,matched,native high,0.8919329636268034,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v06_0119_neutral,DJI_0119_2,22,native,1,1,0,0.7406688928604126,tp,matched,native high,0.8125440033580174,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+v06_0119_neutral,DJI_0119_2,22,Final,1,1,0,0.7406688928604126,tp,matched,native high,0.8125440033580174,,,,R6-Extended frozen historical MOT and official TrackEval CLEAR
+g_identity,DJI_0109_1,70,adaptive_gmc,1,1,,,tp,matched,,0.7224409170918448,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/02-factorial/
+g_identity,DJI_0109_1,70,native,1,,,,fn,missed,,,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/02-factorial/
+g_identity,DJI_0109_1,72,adaptive_gmc,1,1,,,tp,matched,,0.7964671194621421,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/02-factorial/
+g_identity,DJI_0109_1,72,native,1,,,,fn,missed,,,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/02-factorial/
+g_identity,DJI_0109_1,73,adaptive_gmc,1,1,,,tp,matched,,0.6851814493824258,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/02-factorial/
+g_identity,DJI_0109_1,73,native,1,2,,,tp,matched,,0.689339890017935,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/02-factorial/
+g_identity,DJI_0109_1,74,adaptive_gmc,1,1,,,tp,matched,,0.9205488286800182,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/02-factorial/
+g_identity,DJI_0109_1,74,native,1,2,,,tp,matched,,0.9145556506153968,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/02-factorial/
+g_identity,DJI_0109_1,76,adaptive_gmc,1,1,,,tp,matched,,0.7238060323148181,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/02-factorial/
+g_identity,DJI_0109_1,76,native,1,1,,,tp,matched,,0.707572023171767,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/02-factorial/
+g_identity,DJI_0109_1,81,adaptive_gmc,1,1,,,tp,matched,,0.7714482234989019,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/02-factorial/
+g_identity,DJI_0109_1,81,native,1,1,,,tp,matched,,0.8023719800506666,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/02-factorial/
+g_dual_low,DJI_0030_2,397,adaptive_gmc,,4,3,0.6384774446487427,fp,,,,,0.5283331792888231,0.5283331792888231,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,397,adaptive_gmc,6,,,,fn,missed,,,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,397,dual_low,,4,3,0.6384774446487427,fp,,,,,0.5283331792888231,0.5283331792888231,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,397,dual_low,6,,,,fn,missed,,,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,398,dual_low,,4,3,0.4692875146865845,,no_focal_output,低分双几何拒配,,,0.87798359018852,0.3777638345790488,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,398,adaptive_gmc,,4,3,0.4692875146865845,fp,,,,,0.8779835748314195,0.3777638297086396,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,398,adaptive_gmc,6,,,,fn,missed,,,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,398,dual_low,6,,,,fn,missed,,,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,399,adaptive_gmc,,4,2,0.25802916288375854,fp,,,,,0.5787192427048969,0.5787192427048969,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,399,adaptive_gmc,6,,,,fn,missed,,,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,399,dual_low,6,,,,fn,missed,,,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,403,adaptive_gmc,,4,3,0.26037275791168213,fp,,,,,0.7949572579526426,0.7949572579526426,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,403,adaptive_gmc,6,,,,fn,missed,,,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,403,dual_low,6,,,,fn,missed,,,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,406,adaptive_gmc,,4,3,0.23536179959774017,fp,,,,,0.8887129576016014,0.8887129576016014,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,406,adaptive_gmc,6,,,,fn,missed,,,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,406,dual_low,6,,,,fn,missed,,,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,407,adaptive_gmc,,4,2,0.5949539542198181,fp,,,,,0.9012988563480876,0.9012988563480876,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,407,adaptive_gmc,6,,,,fn,missed,,,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,407,dual_low,,4,2,0.5949539542198181,fp,,,,,0.458647197734219,0.458647197734219,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+g_dual_low,DJI_0030_2,407,dual_low,6,,,,fn,missed,,,,,,results/vttiny/iterations/v0.4-motion-blur/gmc/03-dji0030/
+w_feedback,DJI_0327_3,227,BG_off,,55,34,0.18146710097789764,fp,,native low,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,227,BG_off,16,,,,fn,missed,,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,227,BG_W0_emit_only,,55,34,0.18146710097789764,fp,,native low,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,227,BG_W0_emit_only,16,,,,fn,missed,,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,227,BG_W0,,55,34,0.18146710097789764,fp,,native low,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,227,BG_W0,16,,,,fn,missed,,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,228,BG_off,16,,,,fn,missed,,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,228,BG_W0_emit_only,,55,42,0.07474648952484131,fp,,weak emit-only,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,228,BG_W0_emit_only,16,,,,fn,missed,,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,228,BG_W0,,55,42,0.07474648952484131,fp,,weak W0,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,228,BG_W0,16,,,,fn,missed,,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,229,BG_off,16,,,,fn,missed,,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,229,BG_W0_emit_only,16,,,,fn,missed,,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,229,BG_W0,,55,34,0.2300909012556076,fp,,native low,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,229,BG_W0,16,,,,fn,missed,,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,230,BG_off,16,,,,fn,missed,,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,230,BG_W0_emit_only,16,,,,fn,missed,,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,230,BG_W0,16,55,35,0.1809566468000412,tp,matched,native low,0.5582334744635211,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,233,BG_off,16,,,,fn,missed,,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,233,BG_W0_emit_only,16,,,,fn,missed,,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,233,BG_W0,16,55,28,0.3335755169391632,tp,matched,native low,0.6379032963985325,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,236,BG_off,16,,,,fn,missed,,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,236,BG_W0_emit_only,16,,,,fn,missed,,,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,236,BG_W0,16,55,27,0.3520614802837372,tp,matched,native low,0.793316954083079,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,237,BG_off,16,55,20,0.5437278747558594,tp,matched,native high,0.7405655890467879,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,237,BG_W0_emit_only,16,55,20,0.5437278747558594,tp,matched,native high,0.7405655890467879,,,,W R4.2 formal feedback
+w_feedback,DJI_0327_3,237,BG_W0,16,55,20,0.5437278747558594,tp,matched,native high,0.7729036545023253,,,,W R4.2 formal feedback
+w_feedback_threshold,DJI_0327_3,227,BG_R_low10,,55,34,0.18146710097789764,fp,,native low,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,227,BG_R_low10,16,,,,fn,missed,,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,227,BG_R_low05,,55,43,0.08889634162187576,fp,,native low,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,227,BG_R_low05,16,,,,fn,missed,,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,227,Final,,55,34,0.18146710097789764,fp,,native low,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,227,Final,16,,,,fn,missed,,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,228,BG_R_low10,16,,,,fn,missed,,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,228,BG_R_low05,,55,44,0.06359400600194931,fp,,native low,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,228,BG_R_low05,16,,,,fn,missed,,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,228,Final,,55,42,0.07474648952484131,fp,,weak W0,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,228,Final,16,,,,fn,missed,,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,229,BG_R_low10,16,,,,fn,missed,,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,229,BG_R_low05,16,,,,fn,missed,,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,229,Final,,55,34,0.2300909012556076,fp,,native low,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,229,Final,16,,,,fn,missed,,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,230,BG_R_low10,16,,,,fn,missed,,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,230,BG_R_low05,16,,,,fn,missed,,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,230,Final,16,55,35,0.1809566468000412,tp,matched,native low,0.5582334744635211,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,233,BG_R_low10,16,,,,fn,missed,,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,233,BG_R_low05,16,55,28,0.3335755169391632,tp,matched,B recovery,0.5668434243080178,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,233,Final,16,55,28,0.3335755169391632,tp,matched,native low,0.6379032963985325,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,236,BG_R_low10,16,,,,fn,missed,,,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,236,BG_R_low05,16,55,27,0.3520614802837372,tp,matched,native low,0.7985127455720574,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,236,Final,16,55,27,0.3520614802837372,tp,matched,native low,0.793316954083079,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,237,BG_R_low10,16,55,20,0.5437278747558594,tp,matched,native high,0.7405655890467879,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,237,BG_R_low05,16,55,20,0.5437278747558594,tp,matched,native high,0.7805168778075036,,,,R5-B/R7 threshold controls
+w_feedback_threshold,DJI_0327_3,237,Final,16,55,20,0.5437278747558594,tp,matched,native high,0.7729036545023253,,,,R5-B/R7 threshold controls
+w_anchor,DJI_0339_2,94,BG_W0_relaxed_anchor,,2,3,0.11005686223506927,fp,,native low,,,,,W R4.2 strict/relaxed anchor
+w_anchor,DJI_0339_2,94,Final,,2,3,0.11005686223506927,fp,,native low,,,,,W R4.2 strict/relaxed anchor
+w_anchor,DJI_0339_2,95,BG_W0_relaxed_anchor,,2,4,0.09015900641679764,fp,,weak W0,,,,,W R4.2 strict/relaxed anchor
+w_anchor,DJI_0339_2,95,Final,,2,4,0.09015900641679764,fp,,weak W0,,,,,W R4.2 strict/relaxed anchor
+w_anchor,DJI_0339_2,96,BG_W0_relaxed_anchor,,2,3,0.1262727677822113,fp,,native low,,,,,W R4.2 strict/relaxed anchor
+w_anchor,DJI_0339_2,96,Final,,2,3,0.1262727677822113,fp,,native low,,,,,W R4.2 strict/relaxed anchor
+w_anchor,DJI_0339_2,97,BG_W0_relaxed_anchor,,2,4,0.06396198272705078,fp,,weak W0,,,,,W R4.2 strict/relaxed anchor
+w_anchor,DJI_0339_2,97,Final,,,,,,no_focal_output,,,,,,W R4.2 strict/relaxed anchor
+w_anchor,DJI_0339_2,98,BG_W0_relaxed_anchor,,2,2,0.1477290838956833,fp,,native low,,,,,W R4.2 strict/relaxed anchor
+w_anchor,DJI_0339_2,98,Final,,,,,,no_focal_output,,,,,,W R4.2 strict/relaxed anchor
+w_anchor,DJI_0339_2,99,BG_W0_relaxed_anchor,,2,3,0.11019255965948105,fp,,native low,,,,,W R4.2 strict/relaxed anchor
+w_anchor,DJI_0339_2,99,Final,,2,3,0.11019255965948105,fp,,B recovery,,,,,W R4.2 strict/relaxed anchor
+w_threshold,DJI_0339_2,47,BG_R_low10,,2,5,0.13529086112976074,fp,,B recovery,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,47,BG_R_low05,,2,5,0.13529086112976074,fp,,native low,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,47,Final,,2,5,0.13529086112976074,fp,,native low,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,48,BG_R_low10,,,,,,no_focal_output,,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,48,BG_R_low05,,2,7,0.0680130273103714,fp,,native low,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,48,Final,,2,7,0.0680130273103714,fp,,weak W0,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,49,BG_R_low10,,,,,,no_focal_output,,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,49,BG_R_low05,,2,3,0.0973251610994339,fp,,native low,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,49,Final,,,,,,no_focal_output,,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,51,BG_R_low10,,,,,,no_focal_output,,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,51,BG_R_low05,,2,5,0.0856049656867981,fp,,native low,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,51,Final,,,,,,no_focal_output,,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,53,BG_R_low10,,,,,,no_focal_output,,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,53,BG_R_low05,,2,4,0.20003670454025269,fp,,native low,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,53,Final,,,,,,no_focal_output,,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,54,BG_R_low10,,2,4,0.16465185582637787,fp,,B recovery,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,54,BG_R_low05,,2,4,0.16465185582637787,fp,,native low,,,,,R5-B/R7 threshold controls
+w_threshold,DJI_0339_2,54,Final,,2,4,0.16465185582637787,fp,,B recovery,,,,,R5-B/R7 threshold controls
+b_early,DJI_0028_3,179,B_ref,10,48,2,0.7434154748916626,tp,matched,native high,0.676280058462926,,,,frozen STIR ablation and D3 capture
+b_early,DJI_0028_3,179,B_early_moderate,10,48,2,0.7434154748916626,tp,matched,native high,0.676280058462926,,,,frozen STIR ablation and D3 capture
+b_early,DJI_0028_3,180,B_ref,10,,,,fn,missed,,,,,,frozen STIR ablation and D3 capture
+b_early,DJI_0028_3,180,B_early_moderate,10,,,,fn,missed,,,,,,frozen STIR ablation and D3 capture
+b_early,DJI_0028_3,181,B_ref,10,,,,fn,missed,,,,,,frozen STIR ablation and D3 capture
+b_early,DJI_0028_3,181,B_early_moderate,10,48,7,0.47094500064849854,tp,matched,B recovery,0.8221370243575392,,,,frozen STIR ablation and D3 capture
+b_early,DJI_0028_3,182,B_ref,10,48,6,0.45630374550819397,tp,matched,B recovery,0.8107575704713796,,,,frozen STIR ablation and D3 capture
+b_early,DJI_0028_3,182,B_early_moderate,10,48,6,0.45630374550819397,tp,matched,native low,0.7877808237868272,,,,frozen STIR ablation and D3 capture
+b_early,DJI_0028_3,186,B_ref,10,48,8,0.4072747230529785,tp,matched,native low,0.7611548119709705,,,,frozen STIR ablation and D3 capture
+b_early,DJI_0028_3,186,B_early_moderate,10,48,8,0.4072747230529785,tp,matched,native low,0.7611021657378991,,,,frozen STIR ablation and D3 capture
+b_early,DJI_0028_3,191,B_ref,10,48,8,0.3210621774196625,tp,matched,native low,0.7306313596370213,,,,frozen STIR ablation and D3 capture
+b_early,DJI_0028_3,191,B_early_moderate,10,48,8,0.3210621774196625,tp,matched,native low,0.731699467998813,,,,frozen STIR ablation and D3 capture
+V06_R7_0181_feedback,DJI_0181_3,57,BG_R_low10,22,21,13,0.3396969139575958,tp,matched,native low,0.6101125180056386,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0181_feedback,DJI_0181_3,57,BG_W0_emit_only,22,21,13,0.3396969139575958,tp,matched,native low,0.6101125180056386,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0181_feedback,DJI_0181_3,57,Final,22,21,13,0.3396969139575958,tp,matched,native low,0.6101125180056386,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0181_feedback,DJI_0181_3,58,BG_R_low10,22,,,,fn,missed,,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0181_feedback,DJI_0181_3,58,BG_W0_emit_only,22,21,37,0.0777193158864975,tp,matched,weak emit-only,0.5421649215321527,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0181_feedback,DJI_0181_3,58,Final,22,21,37,0.0777193158864975,tp,matched,weak W0,0.5421649215321527,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0181_feedback,DJI_0181_3,59,BG_R_low10,22,,,,fn,missed,,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0181_feedback,DJI_0181_3,59,BG_W0_emit_only,22,,,,fn,missed,,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0181_feedback,DJI_0181_3,59,Final,22,21,18,0.30554676055908203,tp,matched,native low,0.6093955193078706,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0181_feedback,DJI_0181_3,60,BG_R_low10,22,,,,fn,missed,,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0181_feedback,DJI_0181_3,60,BG_W0_emit_only,22,,,,fn,missed,,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0181_feedback,DJI_0181_3,60,Final,,21,11,0.4709917902946472,fp,,native low,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0181_feedback,DJI_0181_3,60,Final,22,,,,fn,missed,,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0181_feedback,DJI_0181_3,61,BG_R_low10,22,21,12,0.4482307434082031,tp,matched,B recovery,0.7483312548527132,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0181_feedback,DJI_0181_3,61,BG_W0_emit_only,22,21,12,0.4482307434082031,tp,matched,B recovery,0.7483312548527132,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0181_feedback,DJI_0181_3,61,Final,22,21,12,0.4482307434082031,tp,matched,native low,0.7050034474400989,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0181_feedback
+V06_R7_0339_low_chain,DJI_0339_2,47,BG_R_low10,,2,5,0.13529086112976074,fp,,B recovery,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,47,BG_R_low05,,2,5,0.13529086112976074,fp,,native low,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,47,Final,,2,5,0.13529086112976074,fp,,native low,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,48,BG_R_low10,,,,,,no_focal_output,,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,48,BG_R_low05,,2,7,0.0680130273103714,fp,,native low,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,48,Final,,2,7,0.0680130273103714,fp,,weak W0,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,49,BG_R_low10,,,,,,no_focal_output,,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,49,BG_R_low05,,2,3,0.0973251610994339,fp,,native low,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,49,Final,,,,,,no_focal_output,,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,51,BG_R_low10,,,,,,no_focal_output,,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,51,BG_R_low05,,2,5,0.0856049656867981,fp,,native low,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,51,Final,,,,,,no_focal_output,,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,53,BG_R_low10,,,,,,no_focal_output,,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,53,BG_R_low05,,2,4,0.20003670454025269,fp,,native low,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,53,Final,,,,,,no_focal_output,,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,54,BG_R_low10,,2,4,0.16465185582637787,fp,,B recovery,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,54,BG_R_low05,,2,4,0.16465185582637787,fp,,native low,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain
+V06_R7_0339_low_chain,DJI_0339_2,54,Final,,2,4,0.16465185582637787,fp,,B recovery,,,,,results/vttiny/thesis-finalization/r7/case_index.csv#0339_low_chain

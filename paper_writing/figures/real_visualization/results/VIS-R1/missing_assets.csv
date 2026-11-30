@@ -1,0 +1,3 @@
+case_id,required_asset,checked_source,reason,impact,next_action,status
+g_identity,原始留出 LK 点坐标和前景掩膜,历史 GMC 因子归档及逐帧 warps,存档保留实际矩阵、候选、残差和点数，未见留出点的逐点坐标和掩膜原件。,图卡为轨迹和变换结果对照，无法逐点核验背景匹配。,后续如需点线图，先确认可用原件或授权诊断回放。,PARTIAL
+b_early,B_ref 的同帧 KF/GMC 内部快照及两组逐候选竞争间隔,B_ref 原始恢复事件、B_early_moderate 原始事件和 D3 日志,可核验双方恢复时刻及候选原框，只有 STIR 组留有 D3 预测快照。,双方正式框和提前一帧恢复可核实，不能并排展示双方完整内部预测／竞争量。,如需内部反事实，先确认历史快照或授权诊断回放。,PARTIAL
