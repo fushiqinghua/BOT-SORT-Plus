@@ -1,0 +1,13 @@
+{
+  "new_tracker_runs": 0,
+  "offline_CLEAR_from_frozen_MOT": true,
+  "diagnostic_replays": [],
+  "pending_requests": [
+    "VIS-R2-G-LK-01",
+    "VIS-R2-B-SNAPSHOT-01",
+    "VIS-R2-G-409-01",
+    "W-R2-01",
+    "W-R2-02",
+    "B-INT-02"
+  ]
+}

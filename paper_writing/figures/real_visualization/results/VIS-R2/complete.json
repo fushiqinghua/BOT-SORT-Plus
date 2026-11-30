@@ -1,0 +1,51 @@
+{
+  "batch": "VIS-R2",
+  "status": "PARTIAL",
+  "base_commit": "8ad666b04ed5fff6340defb4cf415d6dd27d9198",
+  "plan_commit": "e3744bd0fb1fa0bcbea14b335ee5196ad4ac635d",
+  "source_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "task_status": {
+    "R2-01": "COMPLETE",
+    "R2-02": "COMPLETE",
+    "R2-03": "PARTIAL",
+    "R2-04": "COMPLETE",
+    "R2-05": "COMPLETE",
+    "R2-06": "COMPLETE",
+    "R2-07": "PARTIAL",
+    "R2-08": "PARTIAL",
+    "R2-09": "COMPLETE"
+  },
+  "main_case_count": 8,
+  "water_focus_case_count": 8,
+  "water_focus_ratio": 1.0,
+  "water_positive_count": 7,
+  "water_false_output_count": 1,
+  "P0_person_count": 0,
+  "module_water_case_counts": {
+    "G": 1,
+    "W": 2,
+    "B": 1
+  },
+  "distinct_main_sequences": 2,
+  "new_tracker_runs": 0,
+  "researcher_review": "PENDING_RESEARCHER_REVIEW",
+  "private_bundle_sha256": "f37910d85bd1ae5750d336d3c6bcc36acbe7c0735e455606039b79b978e2bf1f",
+  "publish_sha256": {
+    "asset_index.csv": "f4451cdef763a82224694a0cc19fc1331f111e39ec4e250d24a49b60319ac247",
+    "case_selection.csv": "e79bccc44b4d4a3372363675865c18b289b1f28864bf5ba6c0c4ae72bf7cf5e7",
+    "events.csv": "d265567969f24d367e933dc8661b6c14d152199317b6419126ce444f84dccf3d",
+    "evidence_overview.svg": "d32970520d35ebd2e1d3f307a278af62545aff777ba802456d83af682d8ee0e6",
+    "joint_window_comparisons.csv": "980e6cfea7bd3d222dbdf920abb165f35ba7bb5ca5c017c806d5e50eedc6030d",
+    "missing_assets.csv": "07749c8ba7575aa0e6b9e828d602d1cc2e6dba5b72b05336cc99302edfe7941e",
+    "panel_index.csv": "8e6f16311e9fa146843dc8b24405fc6d4b5b8886c05bfb2ae42d5a3fba4e2534",
+    "replay_log.json": "1ed6604ed96aacd3de7f51a73a36fb04884870de3d9fbfc4342a7500b27de842",
+    "replay_requests.csv": "531d452a967231dc6d97bd476a45691bd95929ad8e071da1ce64398e273b586f",
+    "REPORT.md": "1a7d514c300cca1549d7796e6ae4e02a3ff9ea59ca5224a5ffaf1934a4d674e8",
+    "scene_census_receipt.json": "c7c93b192e2d20c1ce4d66b8b9899687165aee2a4872fa17061ac1d5bdac086e",
+    "scene_inventory.csv": "40c0c6f3bf3a975cea9c15c8c7178703e7e6a4057377598327232a14c3e10c62",
+    "scene_segments.csv": "d1f44dea9803a0b0f336154b00c9854993d52f6e59feae490b47d796aca8e2f5",
+    "seed_resolution.csv": "739853f49e0b64f4280568a43d04e23124f28bfefc8bc8298bf5e21cfa5396c3",
+    "validation.json": "b89b79c268b1f450b5102b666bc58530f6ec74b4e3e110031704ad1636673bf3",
+    "w_direct_gain_audit.csv": "1a7ff099f63ae45176310952dd011abaf48e2832eab8715f9419b7b0f10a2c28"
+  }
+}

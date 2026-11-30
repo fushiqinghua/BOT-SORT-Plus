@@ -1,0 +1,25 @@
+seed_id,sequence,window,actual_focus_gt,source_verified,visual_review,selected_case_id,status,reason
+J1,DJI_0028_3,275–285,5,yes,model-assisted,J01,selected,重排；Final独有覆盖。
+J2,DJI_0030_2,577–587,2,yes,model-assisted,J02,selected,与J9合并；后段11/11。
+J3,DJI_0028_3,189–201,9,yes,model-assisted,J03,selected,两个原版换号；其他强对照存在并列。
+J4,DJI_0028_3,287–297,10,yes,model-assisted,J08,selected,与J5合并；与B长间隔同事件组。
+J5,DJI_0028_3,298–308,10,yes,model-assisted,J08,selected,与J4合并。
+J6,DJI_0028_3,379–389,10,yes,model-assisted,,rejected,同GT与B后段重复；保留冻结对账。
+J7,DJI_0028_3,308–318,5,yes,model-assisted,J04,selected,ByteTrack和ImprAssoc同样11/11。
+J8,DJI_0028_3,335–345,10,yes,model-assisted,J05,selected,ByteTrack、DeepSORT和ImprAssoc同样11/11。
+J9,DJI_0030_2,565–575,2,yes,model-assisted,J02,selected,保留565–575间歇期及f576反例。
+G1,DJI_0030_2,397–407,6,yes,model-assisted,g_dual_low,selected,保留f407再次误报；判读物体受限。
+G2,DJI_0030_2,408–413,2,yes,model-assisted,G02,selected,历史单帧撤除与三组MOT核验。
+G3,DJI_0028_3,sequence_scan,9,yes,model-assisted,G28_GT9,selected,真实水面，核验矩阵选择及官方CLEAR。
+G4,DJI_0173_2,sequence_scan,,yes,model-assisted; no confirmed focal,,rejected,全段历史换号31→25。真实图像是暗场景，未核实水域焦点。
+W1,DJI_0028_3,sequence_scan,6|5|10|7,yes,model-assisted,W-water-gt6-208,selected,6条均定位；各条见W归因审计。
+W2,DJI_0030_2,sequence_scan,2,yes,model-assisted,W-water-gt2-571,selected,f571原ID1；f576未匹配输出。
+W3,DJI_0339_2,47–54,,yes,model-assisted,W-shore-threshold-48,selected,岸灯续接、复现，仅局限。
+W4,DJI_0339_2,94–100,,yes,model-assisted,W-shore-anchor-97,selected,岸灯严格／放宽锚点，仅局限。
+B1,DJI_0028_3,179–191,10,yes,model-assisted,B_early_r1_f181,selected,R1 timing case. Age 2. B restores ID48 f181 and B_ref f182. Two hit vs three. N recovers its ID53 f187.
+B2,DJI_0028_3,231–231,10,yes,model-assisted,,rejected,Age 5 from f226. B ID48 restores GT10 at f231; N FN at f231 and IDSW f232. Same target as stronger f287 and f374.
+B3,DJI_0028_3,275–275,5,yes,model-assisted,,rejected,Age 7 from f268. B ID50 restores GT5 and keeps it for 10 further frames. N FN at f275. Different ID from Final and shorter interval than main candidates.
+B4,DJI_0028_3,287–287,10,yes,model-assisted,B_water_gt10_f287,selected,Age 15. B restores ID48 and keeps it 75 further frames. N FN at f287 and throughout archived post-recovery window. Water-surface small vessel.
+B5,DJI_0028_3,374–374,10,yes,model-assisted,B_water_gt10_f374,selected,Age 12. B restores ID48 and holds through remaining 196 frames. N FN at f374 and throughout archived post-recovery window. Same vessel as B4.
+B6,DJI_0028_3,176–176,12,yes,model-assisted,B_water_gt12_f176,selected,B restores ID26 and N changes 30 to 54. B holds 8 of next 10. First FN f183. Focus near pier. Actual pair grid contains no finite competitor for this edge.
+B7,DJI_0030_2,413–413,1|2,yes,model-assisted,B_water_two_targets_f413,selected,B ID2→GT1 and ID1→GT2 preserved. N switched 2→12 and 1→11 at f412. No finite cross-edge or same-row/column competitor.

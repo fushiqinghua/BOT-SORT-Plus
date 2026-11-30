@@ -1,0 +1,9 @@
+case_id,event_group_id,sequence,task_id,window_start,window_end,focus_gt,focus_kind,selection_reason
+J01,J-0028-5-275,DJI_0028_3,R2-02,275,285,5,true_target,f275–285 Final 11/11，八组历史对照均为0/11。完整保留此前和此后的原版命中。
+J02,J-W-0030-2-565,DJI_0030_2,R2-02,565,587,2,true_target,按f565–587合并间歇期和稳定期。Final 22/23，原版与ByteTrack各6/23；保留Final漏掉的一帧。
+J03,J-0028-9-189,DJI_0028_3,R2-02,189,201,9,true_target,GT9两组均13/13，原版两次换号，Final无换号。StrongSORT、DeepOCSORT、ImprAssoc及无ReID BoT-SORT同样13/13且无换号。
+J06,J-0028-6-560,DJI_0028_3,R2-02,560,570,6,true_target,Final 9/11，原版与ByteTrack均4/11；保留第564–565帧的连续漏检，时间线按真实命中绘制。
+G02,G-J-0030-2-409,DJI_0030_2,R2-03,408,413,2,true_target,两组使用自适应补偿时GT2保持ID1，仅跳过和历史409撤除均在412变为ID11；GT1各组仍有换号，部分补偿组f410仍有FP。
+W-water-gt6-208,W-0028-6-208,DJI_0028_3,R2-04,208,208,6,true_target,f208 分数0.08536，Final以原ID51命中，IoU 0.694。0.05当帧也命中；Final后10帧中7帧同ID，0 FP。
+W-water-strict-anchor-477,W-0028-FP-477,DJI_0028_3,R2-05,477,490,,water_false_output,同底座放宽组接收第12号检测行（0.081475），f477–489 连续13个未匹配输出；严格组未使用这些对应检测行。f481 严格组仍接了邻近误报，f490 原焦点再次有未匹配输出。
+B_water_gt10_f287,J-B-0028-10-287,DJI_0028_3,R2-06,272,297,10,true_target,GT10 由 f272 最后命中的 ID48 在 f287 恢复，中间14个完整帧；B关闭在恢复时漏检，开启后10/10同ID。

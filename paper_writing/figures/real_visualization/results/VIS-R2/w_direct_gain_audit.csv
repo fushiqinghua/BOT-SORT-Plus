@@ -1,0 +1,8 @@
+sequence,mot_frame,gt_id,source_origin,ref_arm,ref_status,arm,track_id,score,output_iou_gt,w_commit,anchor_ready,focus_location,semantic_status,event_group_id,verification_status
+DJI_0028_3,208,6,W_measurement,BG_R_low10,CLEAR_FN;same row has no output,Final,51,0.08536256104707718,0.6939259263399742,True,True,water_surface,vessel_like_model_assisted,DJI_0028_3-GT6-W208,VERIFIED_MATCH_AND_SOURCE
+DJI_0028_3,261,5,W_measurement,BG_R_low10,CLEAR_FN;same row has no output,Final,49,0.08679334819316864,0.8214267554553452,True,True,water_surface,unknown_water_target,DJI_0028_3-GT5-W261-269,VERIFIED_MATCH_AND_SOURCE
+DJI_0028_3,269,5,W_measurement,BG_R_low10,CLEAR_FN;same row has no output,Final,49,0.0879874974489212,0.6793240817313968,True,True,water_surface,unknown_water_target,DJI_0028_3-GT5-W261-269,VERIFIED_MATCH_AND_SOURCE
+DJI_0028_3,273,10,W_measurement,BG_R_low10,CLEAR_FN;same row has no output,Final,47,0.0556933730840683,0.6706773605162979,True,True,water_surface,vessel_like_model_assisted,DJI_0028_3-GT10-W273,VERIFIED_MATCH_AND_SOURCE
+DJI_0028_3,312,7,W_measurement,BG_R_low10,CLEAR_FN;same row has no output,Final,14,0.07869011163711548,0.7851718748499102,True,True,water_surface,vessel_like_model_assisted,DJI_0028_3-GT7-W312,VERIFIED_MATCH_AND_SOURCE
+DJI_0028_3,363,10,W_measurement,BG_R_low10,CLEAR_FN;same row has no output,Final,47,0.07084865123033524,0.7787885749345391,True,True,water_surface,vessel_like_model_assisted,DJI_0028_3-GT10-W363,VERIFIED_MATCH_AND_SOURCE
+DJI_0030_2,571,2,W_measurement,BG_R_low10,CLEAR_FN;same row has no output,Final,1,0.09323527663946152,0.6406571945693474,True,True,water_surface,unknown_water_target,DJI_0030_2-GT2-W571,VERIFIED_MATCH_AND_SOURCE

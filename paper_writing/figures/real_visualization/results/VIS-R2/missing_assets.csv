@@ -1,0 +1,6 @@
+case_id,required_asset,checked_source,reason,impact,next_action,status,module
+g_identity,原始 LK 留出点和前景掩膜,G 历史因子逐帧 warps、ORU及冻结写出代码,历史保留矩阵与统计，缺逐点坐标和前景掩膜原件。,不能逐点复核背景匹配。,需要点图时先申请有界回放。,PARTIAL,G
+G02,第408–413帧单帧撤除的内部矩阵、点和掩膜,G focus、trace、counterfactual 历史原始 MOT、配置、候选边,日志保留低分边和原输出。单帧撤除组缺实际逐点和矩阵写出。,撤除的关联因果有直接轨迹证据，内部图不绘。,需要时先批复限定回放。,PARTIAL,G
+B_early_r1_f181,B_ref 同期 KF／GMC 和逐候选成本快照,B_ref 历史恢复日志、B_early_moderate 原事件、D3 KF trace,B_ref 有真实恢复时刻和原候选，未落盘同期预测状态。,不能从两组恢复时刻反推内部精确差异。,必要时先批准两组同输入的前缀回放。,PARTIAL,B
+B_water_competition_unknown_f311,水域恢复且发生有限竞争的GT身份,历史 D3 全30段事件及同序列近邻窗口,两组水域近邻恢复种子缺通过门控的竞争边。另一实例有竞争但身份未知。,陆域竞争案例仅为机制辅助。,保留未知和反例。,PARTIAL,B
+W-water-gt6-208|W-water-gt2-571|W-water-strict-anchor-477,正式预测框／锚点预测框／生效时的备用预测框坐标,R4.2 原始接纳事件／候选分数／帧审计／状态链回执,原日志只落盘输出框和检测框坐标以及预测—检测 IoU 与几何门标记；内部预测坐标未落盘,可核验真实检测行／旧 ID／前后 CLEAR 和同状态选择差异；图卡不绘缺失预测框,如正式图必须并列三种内部预测才申请只读诊断回放,PARTIAL,W

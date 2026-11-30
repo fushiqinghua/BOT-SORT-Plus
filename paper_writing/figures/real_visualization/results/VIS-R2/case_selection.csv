@@ -1,0 +1,60 @@
+case_id,task_id,gallery,event_group_id,sequence,focus_gt,window_start,window_end,scene_priority,focus_location,focus_kind,target_semantics,selection_status,selection_reason,source_batch,review_status
+J01,R2-02,main_gallery,J-0028-5-275,DJI_0028_3,5,275,285,P1,water_surface,true_target,小型水面目标；细类未知,selected,f275–285 Final 11/11，八组历史对照均为0/11。完整保留此前和此后的原版命中。,R1_relayout,PENDING_RESEARCHER_REVIEW
+J02,R2-02,main_gallery,J-W-0030-2-565,DJI_0030_2,2,565,587,P1,water_surface,true_target,开阔水面小目标；细类未知,selected,按f565–587合并间歇期和稳定期。Final 22/23，原版与ByteTrack各6/23；保留Final漏掉的一帧。,R1_relayout,PENDING_RESEARCHER_REVIEW
+J03,R2-02,main_gallery,J-0028-9-189,DJI_0028_3,9,189,201,P1,water_surface,true_target,成列小型水面目标,selected,GT9两组均13/13，原版两次换号，Final无换号。StrongSORT、DeepOCSORT、ImprAssoc及无ReID BoT-SORT同样13/13且无换号。,R1_relayout,PENDING_RESEARCHER_REVIEW
+J04,R2-02,supplementary,J-0028-5-275,DJI_0028_3,5,308,318,P1,water_surface,true_target,小型水面目标；细类未知,selected,紧接J01的同目标原版长失配期。ByteTrack、ImprAssoc与Final均11/11且无换号。,R2_new,PENDING_RESEARCHER_REVIEW
+J05,R2-02,supplementary,J-B-0028-10-287,DJI_0028_3,10,335,345,P1,water_surface,true_target,成列小型水面目标,selected,ByteTrack、DeepSORT、ImprAssoc与Final均11/11且无换号，均优于此窗口的原版。,R2_new,PENDING_RESEARCHER_REVIEW
+J06,R2-02,main_gallery,J-0028-6-560,DJI_0028_3,6,560,570,P1,water_surface,true_target,艇状水面目标，RGB有尾迹,selected,Final 9/11，原版与ByteTrack均4/11；保留第564–565帧的连续漏检，时间线按真实命中绘制。,R2_new,PENDING_RESEARCHER_REVIEW
+J07,R2-02,supplementary,G-J-0030-2-409,DJI_0030_2,2,411,421,P1,water_surface,true_target,开阔水面小目标；细类未知,selected,与G02同一GT和换号时点。Final 11/11，原版10/11并换号一次。,R2_new,PENDING_RESEARCHER_REVIEW
+J08,R2-02,supplementary,J-B-0028-10-287,DJI_0028_3,10,287,308,P1,water_surface,true_target,近岸成列水面目标,selected,合并两个相邻种子。Final 22/22，八组对照均0/22；与B长失联案例共享事件组。,R2_new,PENDING_RESEARCHER_REVIEW
+G02,R2-03,main_gallery,G-J-0030-2-409,DJI_0030_2,2,408,413,P1,water_surface,true_target,海面小目标；细类未知,selected,两组使用自适应补偿时GT2保持ID1，仅跳过和历史409撤除均在412变为ID11；GT1各组仍有换号，部分补偿组f410仍有FP。,R2_new,PENDING_RESEARCHER_REVIEW
+g_dual_low,R2-03,supplementary,G-0030-FP-398,DJI_0030_2,6,397,407,P2,unknown,other_false_output,水域场景中的未匹配输出，焦点框物理位置需研究者确认,selected,保留第398–406帧减少的9个FP和407帧再次出现的FP。与后续第409帧撤除是不同证据链。,R1_relayout,PENDING_RESEARCHER_REVIEW
+g_identity,R2-03,supplementary,G-0109-1-73,DJI_0109_1,1,70,81,P3,other,true_target,陆域小目标,selected,保留真实矩阵和留出误差；无逐点LK坐标和前景掩膜原件。,R1_reuse,PENDING_RESEARCHER_REVIEW
+W-water-gt6-208,R2-04,main_gallery,W-0028-6-208,DJI_0028_3,6,208,208,P1,water_surface,true_target,vessel_like,selected,f208 分数0.08536，Final以原ID51命中，IoU 0.694。0.05当帧也命中；Final后10帧中7帧同ID，0 FP。,R2_new,PENDING_RESEARCHER_REVIEW
+W-water-gt5-261-269,R2-04,supplementary,W-0028-5-261-269,DJI_0028_3,5,261,269,P1,water_surface,true_target,unknown,selected,两个提交共享同一局部历史；完整255–280四组命中14/19/26/16，0.05覆盖更高。,R2_new,PENDING_RESEARCHER_REVIEW
+W-water-gt2-571,R2-04,supplementary,J-W-0030-2-565,DJI_0030_2,2,570,581,P1,water_surface,true_target,unknown,selected,f571 原框0.09324，Final以原ID1命中，IoU 0.641；0.10漏掉，该帧0.05也命中；f576 Final焦点ID1输出未匹配，0.05仍命中。与J02共享真实事件组。,R2_new,PENDING_RESEARCHER_REVIEW
+W-water-near-wake-fp-477,R2-05,supplementary,W-0028-FP-477,DJI_0028_3,,477,490,P1,water_surface,water_false_output,unknown,selected,R5-B不同阈值同底座；0.05在477–489有13帧未匹配输出。与严格锚点主案例同组计数；此图仅比较阈值。,R2_new,PENDING_RESEARCHER_REVIEW
+W-city-formal-feedback,R2-04,supplementary,DJI_0327_3-R1-W-feedback,DJI_0327_3,16,228,237,P3,other,true_target,unknown,selected,正式写回组 ID55 在 230–236 帧命中 GT16。关闭和仅输出组同期均漏检。,R1_relayout,PENDING_RESEARCHER_REVIEW
+W-shore-anchor-97,R2-05,limitations,DJI_0339_2-R1-W-anchor,DJI_0339_2,,94,100,P2,shore,other_false_output,shore_light,selected,第 97 帧仅有一次常规观测，放宽组产生第 97–98 帧误报，严格组同期不输出焦点 ID2。,R1_relayout,PENDING_RESEARCHER_REVIEW
+W-shore-threshold-48,R2-05,limitations,DJI_0339_2-R1-W-threshold,DJI_0339_2,,47,54,P2,shore,other_false_output,shore_light,selected,第 48 帧 Final 和 0.05 均接受同一弱框。第 49–53 帧 0.05 连续有 5 个 ID2 未匹配输出，Final 无 ID2。,R1_relayout,PENDING_RESEARCHER_REVIEW
+W-water-strict-anchor-477,R2-05,main_gallery,W-0028-FP-477,DJI_0028_3,,477,490,P1,water_surface,water_false_output,unknown,selected,同底座放宽组接收第12号检测行（0.081475），f477–489 连续13个未匹配输出；严格组未使用这些对应检测行。f481 严格组仍接了邻近误报，f490 原焦点再次有未匹配输出。,R2_new,PENDING_RESEARCHER_REVIEW
+W-water-gt10-273-limit,R2-04,limitations,DJI_0028_3-GT10-W273,DJI_0028_3,10,273,283,P1,water_surface,true_target,vessel_like,selected,第 273 帧 Final 以原 ID47 恢复 1 帧命中，检测 0.05569。,R2_new,PENDING_RESEARCHER_REVIEW
+W-water-gt7-312-limit,R2-04,limitations,DJI_0028_3-GT7-W312,DJI_0028_3,7,312,322,P1,water_surface,true_target,vessel_like,selected,第 312 帧 Final 以原 ID14 恢复 1 帧，检测 0.07869。,R2_new,PENDING_RESEARCHER_REVIEW
+W-water-gt10-363-limit,R2-04,limitations,DJI_0028_3-GT10-W363,DJI_0028_3,10,363,373,P1,water_surface,true_target,vessel_like,selected,第 363 帧 Final 以原 ID47 命中，检测 0.07085。与 273 帧触发相隔 90 帧。,R2_new,PENDING_RESEARCHER_REVIEW
+V06_R7_0181_feedback,R2-09,limitations,W-0181-22-58,DJI_0181_3,22,57,61,P3,other,true_target,陆域目标；W状态反馈反例,selected,第58帧正式写回和仅输出接受同一弱观测，第60帧正式写回继续输出未匹配的ID21，仅输出无该ID。,R1_reuse,PENDING_RESEARCHER_REVIEW
+G28_GT9,R2-03,supplementary,J-0028-9-189,DJI_0028_3,9,180,196,P1,water_surface,true_target,水面小目标，细类未确认,selected,四次历史 LightGlue 替换后的全序列 CLEAR 显示，GT9 在第180、191、196帧避免换号。原版与仅跳过组在这些帧换号，三组启用 LightGlue 的结果保留 ID50。第171帧五组均已发生换号。,R2_new,PENDING_RESEARCHER_REVIEW
+G28_GT12,R2-03,supplementary,DJI_0028_3_GT12_167_183,DJI_0028_3,12,175,176,P2,shore,true_target,岸线或码头边缘的小目标，类别未确认,selected,第169帧已采用 LightGlue。原版和仅跳过组第176帧 ID30→54；其余三组留住 ID30。小目标靠近码头边缘，水面身份待确认。,R2_new,PENDING_RESEARCHER_REVIEW
+G28_GT8,R2-03,limitations,DJI_0028_3_GT8_167_192,DJI_0028_3,8,180,185,P1,water_surface,true_target,留有明显尾迹的水面目标，细类未确认,selected,第180帧与第185帧在两种方法间出现反向命中差异，完整窗口各组覆盖相同；第175帧各组均发生换号。,R2_new,PENDING_RESEARCHER_REVIEW
+B_water_gt10_f287,R2-06,main_gallery,J-B-0028-10-287,DJI_0028_3,10,272,297,P1,water_surface,true_target,水面小目标，细类未知,selected,GT10 由 f272 最后命中的 ID48 在 f287 恢复，中间14个完整帧；B关闭在恢复时漏检，开启后10/10同ID。,R2_new,PENDING_RESEARCHER_REVIEW
+B_water_gt10_f374,R2-06,supplementary,B-0028-10-374,DJI_0028_3,10,362,384,P1,water_surface,true_target,水面小目标，细类未知,selected,GT10 由 f362 最后命中的 ID48 在 f374 恢复，中间11个完整帧；B关闭当帧漏检，开启后10/10同ID，至序列末保持。,R2_new,PENDING_RESEARCHER_REVIEW
+B_early_r1_f181,R2-06,supplementary,B-0028-10-181,DJI_0028_3,10,179,184,P1,water_surface,true_target,水面小目标，细类未知,selected,B_early_moderate 在181恢复，B_ref 在182恢复；仅代表早一帧，B_ref逐候选快照不足。,R1_relayout,PENDING_RESEARCHER_REVIEW
+B_water_gt12_f176,R2-07,limitations,B-0028-12-176,DJI_0028_3,12,175,186,P2,shore,true_target,车辆或岸边目标，详见原图,selected,同GT第176帧B保持原ID26，关闭组切至54；B后10帧8次同ID，第183帧首次中断，焦点在岸边码头邻近。,R2_new,PENDING_RESEARCHER_REVIEW
+B_water_two_targets_f413,R2-07,supplementary,G-J-0030-2-409,DJI_0030_2,2|1,409,423,P1,water_surface,true_target,水面小目标，细类未知,selected,两条旧ID各自保留10/10，同帧两个候选但日志无可过门控的竞争边。关闭组已在412换ID，不是413漏检。,R2_new,PENDING_RESEARCHER_REVIEW
+B_land_competition_f363,R2-07,supplementary,B-0327-208-363,DJI_0327_3,208,348,373,P3,other,true_target,车辆或岸边目标，详见原图,selected,陆地同GT有限列竞争。候选731选择旧ID80，旧ID68成本较高且2次观察未通过早期恢复证据门。,R2_new,PENDING_RESEARCHER_REVIEW
+B_water_competition_unknown_f311,R2-07,limitations,B-0028-unknown-311,DJI_0028_3,,310,321,P2,unknown,unknown,类别未知,selected,旧ID47有候选140/141竞争，成本差0.172533。恢复前后官方GT身份未知，不能算保住原ID。,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0028_3_02,R2-02,,,DJI_0028_3,5,289,299,,,,,rejected,相邻同GT合并为完整窗口，或重复机制／视觉信息较弱,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0028_3_03,R2-02,,,DJI_0028_3,10,287,297,,,,,rejected,相邻同GT合并为完整窗口，或重复机制／视觉信息较弱,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0028_3_04,R2-02,,,DJI_0028_3,10,374,384,,,,,rejected,相邻同GT合并为完整窗口，或重复机制／视觉信息较弱,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0028_3_07,R2-02,,,DJI_0028_3,9,186,196,,,,,rejected,相邻同GT合并为完整窗口，或重复机制／视觉信息较弱,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0028_3_08,R2-02,,,DJI_0028_3,10,231,241,,,,,rejected,相邻同GT合并为完整窗口，或重复机制／视觉信息较弱,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0028_3_09,R2-02,,,DJI_0028_3,10,181,191,,,,,rejected,相邻同GT合并为完整窗口，或重复机制／视觉信息较弱,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0028_3_10,R2-02,,,DJI_0028_3,10,388,398,,,,,rejected,相邻同GT合并为完整窗口，或重复机制／视觉信息较弱,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0030_2_01,R2-02,,,DJI_0030_2,2,577,587,,,,,rejected,相邻同GT合并为完整窗口，或重复机制／视觉信息较弱,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0030_2_03,R2-02,,,DJI_0030_2,2,563,573,,,,,rejected,相邻同GT合并为完整窗口，或重复机制／视觉信息较弱,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0061_2_01,R2-02,,,DJI_0061_2,126,103,113,,,,,rejected,焦点位于桥面或不能确认对应河道目标GT36,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0061_2_02,R2-02,,,DJI_0061_2,63,229,239,,,,,rejected,焦点位于桥面或不能确认对应河道目标GT36,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0061_2_03,R2-02,,,DJI_0061_2,93,65,75,,,,,rejected,焦点位于桥面或不能确认对应河道目标GT36,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0061_2_04,R2-02,,,DJI_0061_2,93,135,145,,,,,rejected,焦点位于桥面或不能确认对应河道目标GT36,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0061_2_05,R2-02,,,DJI_0061_2,131,64,74,,,,,rejected,焦点位于桥面或不能确认对应河道目标GT36,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0061_2_06,R2-02,,,DJI_0061_2,82,221,231,,,,,rejected,焦点位于桥面或不能确认对应河道目标GT36,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0061_2_07,R2-02,,,DJI_0061_2,68,45,55,,,,,rejected,焦点位于桥面或不能确认对应河道目标GT36,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0061_2_08,R2-02,,,DJI_0061_2,101,112,122,,,,,rejected,焦点位于桥面或不能确认对应河道目标GT36,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0061_2_09,R2-02,,,DJI_0061_2,112,107,117,,,,,rejected,焦点位于桥面或不能确认对应河道目标GT36,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0061_2_10,R2-02,,,DJI_0061_2,138,229,239,,,,,rejected,焦点位于桥面或不能确认对应河道目标GT36,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0061_2_11,R2-02,,,DJI_0061_2,30,49,59,,,,,rejected,焦点位于桥面或不能确认对应河道目标GT36,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0061_2_12,R2-02,,,DJI_0061_2,99,179,189,,,,,rejected,焦点位于桥面或不能确认对应河道目标GT36,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0155_2_01,R2-02,,,DJI_0155_2,1,108,118,,,,,rejected,目标实际水面位置未知，或附近有上岸证据,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0155_2_02,R2-02,,,DJI_0155_2,1,239,249,,,,,rejected,目标实际水面位置未知，或附近有上岸证据,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0155_2_03,R2-02,,,DJI_0155_2,1,81,91,,,,,rejected,目标实际水面位置未知，或附近有上岸证据,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0237_2_01,R2-02,,,DJI_0237_2,8,143,153,,,,,rejected,目标实际水面位置未知，或附近有上岸证据,R2_new,PENDING_RESEARCHER_REVIEW
+scan_0237_2_02,R2-02,,,DJI_0237_2,7,104,114,,,,,rejected,目标实际水面位置未知，或附近有上岸证据,R2_new,PENDING_RESEARCHER_REVIEW

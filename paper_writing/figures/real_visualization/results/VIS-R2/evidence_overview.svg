@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1110" height="476" viewBox="0 0 1110 476" role="img" aria-label="VIS-R2 evidence summary">
+<rect width="1110" height="476" fill="#f1f6f8"/><g font-family="Arial, Microsoft YaHei, sans-serif" fill="#163044">
+<text x="36" y="53" font-size="27" font-weight="bold">VIS-R2 Frozen water-scene evidence</text>
+<text x="36" y="81" font-size="16">VT-Tiny-MOT official test development split · Selected cases</text>
+<rect x="36" y="106" width="501" height="143" rx="11" fill="white" stroke="#cad9df"/>
+<text x="56" y="138" font-size="19" font-weight="bold">Complete tracker</text>
+<text x="56" y="167" font-size="15" font-weight="normal">DJI_0028_3 · GT9 · f189–201</text>
+<text x="56" y="196" font-size="17" font-weight="bold">13/13 matched in both; 2 → 0 ID switches</text>
+<text x="56" y="225" font-size="14" font-weight="normal">Four additional methods tie Final here</text>
+<rect x="558" y="106" width="501" height="143" rx="11" fill="white" stroke="#cad9df"/>
+<text x="578" y="138" font-size="19" font-weight="bold">G · Camera motion</text>
+<text x="578" y="167" font-size="15" font-weight="normal">DJI_0030_2 · GT2 · f409–412</text>
+<text x="578" y="196" font-size="17" font-weight="bold">Adaptive keeps ID1; removal produces ID11</text>
+<text x="578" y="225" font-size="14" font-weight="normal">GT1 still switches; the f410 FP is retained</text>
+<rect x="36" y="266" width="501" height="143" rx="11" fill="white" stroke="#cad9df"/>
+<text x="56" y="298" font-size="19" font-weight="bold">W · Weak observation</text>
+<text x="56" y="327" font-size="15" font-weight="normal">DJI_0028_3 · GT6 · f208</text>
+<text x="56" y="356" font-size="17" font-weight="bold">Score 0.08536; old ID51 recovered</text>
+<text x="56" y="385" font-size="14" font-weight="normal">0.05 also matches; Final holds 7 of next 10</text>
+<rect x="558" y="266" width="501" height="143" rx="11" fill="white" stroke="#cad9df"/>
+<text x="578" y="298" font-size="19" font-weight="bold">B · Recovery</text>
+<text x="578" y="327" font-size="15" font-weight="normal">DJI_0028_3 · GT10 · f272–287</text>
+<text x="578" y="356" font-size="17" font-weight="bold">Age 15; ID48 recovered and held 10/10</text>
+<text x="578" y="385" font-size="14" font-weight="normal">B-off misses on the recovery frame</text>
+<text x="36" y="456" font-size="14">Private RGB/IR cards are indexed by SHA-256. Newly run trackers: 0.</text></g></svg>

@@ -1,0 +1,115 @@
+{
+  "batch": "VIS-R2",
+  "status": "PARTIAL",
+  "base_commit": "8ad666b04ed5fff6340defb4cf415d6dd27d9198",
+  "plan_commit": "e3744bd0fb1fa0bcbea14b335ee5196ad4ac635d",
+  "source_commit": "6451312bf8c96d66291cf3a850d9f1770998331c",
+  "task_status": {
+    "R2-01": "COMPLETE",
+    "R2-02": "COMPLETE",
+    "R2-03": "PARTIAL",
+    "R2-04": "COMPLETE",
+    "R2-05": "COMPLETE",
+    "R2-06": "COMPLETE",
+    "R2-07": "PARTIAL",
+    "R2-08": "PARTIAL",
+    "R2-09": "COMPLETE"
+  },
+  "main_case_count": 8,
+  "water_focus_case_count": 8,
+  "water_focus_ratio": 1.0,
+  "water_positive_count": 7,
+  "water_false_output_count": 1,
+  "P0_person_count": 0,
+  "module_water_case_counts": {
+    "G": 1,
+    "W": 2,
+    "B": 1
+  },
+  "distinct_main_sequences": 2,
+  "new_tracker_runs": 0,
+  "researcher_review": "PENDING_RESEARCHER_REVIEW",
+  "scene_census": {
+    "task_id": "R2-01",
+    "status": "COMPLETE",
+    "plan_commit": "e3744bd0fb1fa0bcbea14b335ee5196ad4ac635d",
+    "scope": "VT-Tiny-MOT official test development",
+    "sequence_count": 30,
+    "protocol_frames": 12590,
+    "reviewed_paired_frames": 201,
+    "original_jpeg_files_verified": 402,
+    "scene_segments": 28,
+    "scene_priority_counts": {
+      "P0": 0,
+      "P1": 5,
+      "P2": 3,
+      "P3": 20,
+      "UNKNOWN": 2
+    },
+    "water_scene_sequences": [
+      "DJI_0028_3",
+      "DJI_0030_2",
+      "DJI_0061_2",
+      "DJI_0155_2",
+      "DJI_0237_2",
+      "DJI_0325_2",
+      "DJI_0339_2",
+      "DJI_0345_2"
+    ],
+    "water_focal_sequences": [
+      "DJI_0028_3",
+      "DJI_0030_2",
+      "DJI_0061_2",
+      "DJI_0339_2",
+      "DJI_0345_2"
+    ],
+    "explicit_unknown_sequences": [
+      "DJI_0173_2",
+      "DJI_0221_2"
+    ],
+    "primary_contact_sheets": 10,
+    "supplemental_contact_sheets": 15,
+    "pair_index_sha256": "8e0517b1fceef3db376bcbf913191c9f0f91193fd0a94e4facc297c69096084b",
+    "protocol_sha256": "2569677e760576e35d6ee266e70c029728420d499f32c50c84d5ffad96697665",
+    "source_review_method": "model-assisted",
+    "researcher_review": "PENDING_RESEARCHER_REVIEW",
+    "counts_unit": "sequence_has_at_least_one_confirmed_focal_type_at_representative_anchors",
+    "source_frames_missing": 0,
+    "tracker_runs": 0,
+    "limit": "Scene type and target location are judged from actual paired anchors; candidate windows require per-GT focal reassessment. Pooled GT does not identify specific object classes."
+  },
+  "selected_by_gallery": {
+    "main_gallery": 8,
+    "supplementary": 16,
+    "limitations": 9
+  },
+  "shortlisted_joint_windows": 31,
+  "raw_joint_scan_windows": {
+    "DJI_0028_3": 186,
+    "DJI_0030_2": 29,
+    "DJI_0061_2": 258,
+    "DJI_0155_2": 20,
+    "DJI_0237_2": 21,
+    "DJI_0339_2": 0,
+    "DJI_0345_2": 0
+  },
+  "w_direct_gain_instances": 7,
+  "all_required_seed_rows": 24,
+  "private_render_pages": 86,
+  "tests": {
+    "plan_git_sources_checked": 15,
+    "paired_frame_SHA_checked": true,
+    "full_sequence_CLEAR_checked": true,
+    "visual_review_cases": 33,
+    "source_not_modified": true,
+    "no_replay": true
+  },
+  "publication": {
+    "sanitized_only": true,
+    "public_pixel_figures": 0,
+    "public_schematic_figures": 1
+  },
+  "missing_assets_count": 5,
+  "replay_request_count": 6,
+  "private_bundle_manifest_count": 1959
+}
