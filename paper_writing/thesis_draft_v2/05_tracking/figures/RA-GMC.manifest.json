@@ -1,0 +1,19 @@
+{
+  "figure": "5-3",
+  "module": "RA-GMC",
+  "source": "研究者本轮上传的 RA-GMC(1).jpg；保持原件，不重绘、不压缩",
+  "path": "paper_writing/thesis_draft_v2/05_tracking/figures/RA-GMC.jpg",
+  "format": "JPEG",
+  "width": 2048,
+  "height": 1184,
+  "bytes": 274822,
+  "sha256": "cefeb7d57cf4e404096f9386433058f17ad373cc342a2fd5fc9fec3e05a8b09f",
+  "git_blob": "d6d1e63864768c250112543a62dc6bbeb0355c54",
+  "panels": [
+    "(a) 可靠性引导的变换选择",
+    "(b) 低分关联的双重几何保护"
+  ],
+  "archive_status_at_reference_commit": "BINARY_UPLOAD_PENDING",
+  "completion_rule": "目标JPEG存在且SHA-256与Git blob均匹配后即完成；图源引用提交本身不代表二进制已上传。",
+  "note": "使用本次交付的精确Git二进制补丁补交原始JPEG；保留既有G07及历史图件，不再将其作为图5-3正文图源。"
+}
