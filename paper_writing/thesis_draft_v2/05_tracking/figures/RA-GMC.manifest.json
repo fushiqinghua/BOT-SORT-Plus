@@ -13,7 +13,14 @@
     "(a) 可靠性引导的变换选择",
     "(b) 低分关联的双重几何保护"
   ],
-  "archive_status_at_reference_commit": "BINARY_UPLOAD_PENDING",
+  "archive_status_at_reference_commit": "SUPERSEDED_BY_USER_UPLOADED_JPEG",
   "completion_rule": "目标JPEG存在且SHA-256与Git blob均匹配后即完成；图源引用提交本身不代表二进制已上传。",
-  "note": "使用本次交付的精确Git二进制补丁补交原始JPEG；保留既有G07及历史图件，不再将其作为图5-3正文图源。"
+  "note": "历史补丁归档记录，不再要求补交旧路径；当前图5-3使用rac_mot_figures/01_ra_gmc.jpg。",
+  "superseded_by": {
+    "path": "paper_writing/thesis_draft_v2/rac_mot_figures/01_ra_gmc.jpg",
+    "commit": "73e0c39e89f6f6645d66140b2fc3772bfdbd3e39",
+    "bytes": 829124,
+    "git_blob": "409bb7165d742849a7824ba0a613c471f528f4ec",
+    "note": "最新用户上传正式JPEG已在仓库存在且已直接读图；旧补丁路径不再作为当前正文图源。原历史文件指纹仅对应先前上传的另一份JPEG，不用于校验当前文件。"
+  }
 }
