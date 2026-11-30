@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | 5.1 | 引言 | 研究者复核通过，已归档 | [5.1_introduction.md](05_tracking/5.1_introduction.md) |
 | 5.2 | RAC-MOT算法总体框架 | 研究者复核通过，已归档 | [5.2_overall_framework.md](05_tracking/5.2_overall_framework.md) |
-| 5.3 | 基于可靠性评估的自适应相机运动补偿与关联保护 | 待撰写与复核 | — |
+| 5.3 | 基于可靠性评估的自适应相机运动补偿与关联保护 | 研究者复核通过，已归档 | [5.3_ra_gmc.md](05_tracking/5.3_ra_gmc.md) |
 | 5.4 | 基于可靠历史锚点的受约束弱观测续接方法 | 待撰写与复核 | — |
 | 5.5 | 基于尺度感知与短轨迹时序证据的失联身份恢复方法 | 待撰写与复核 | — |
 | 5.6 | 多机制协同约束与完整跟踪算法构建 | 待撰写与复核 | — |
@@ -77,4 +77,44 @@ VT-Tiny-MOT 官方测试划分曾用于开发、调参和选模，按同域开�
 | (5-4) | RAC-MOT 在线状态递推与输出 |
 
 后续 5.3 从式（5-5）、图5-3 开始暂编，全文合稿时统一调整。主要符号沿用 5.2：t 为帧索引，i 为轨迹索引，j 为检测索引；检测框 b、置信度 s、运动状态 x、协方差 P、轨迹 ID、历史外观 f、生命周期 q、最近量测帧、检测集合、补偿后预测轨迹集合、已匹配轨迹集合、残余检测集合、失联轨迹集合、RGB 外观集合、内部状态 S 及输出 O 按正文定义。后续模块新增符号时注意区分尺度等效边长与置信度、量测矩阵与观测次数、量测噪声协方差与联合保护机制 R。
+
+## 5.3 RA-GMC · 配套写作说明（非论文正文）
+
+### 版本及理论结构
+
+- 本节归档为研究者复核通过的完整精修稿，保留 5.3.1～5.3.4 四个三级标题及全部正文、公式；在四个辅助图题前添加相对路径图片引用，未改动正文表述及公式。
+- 正文提交：[5da7dfa](https://github.com/fushiqinghua/BOT-SORT-Plus/commit/5da7dfa022626922da9c1c982ae69e44f0ea9137)，图件引用提交：[989ef5b](https://github.com/fushiqinghua/BOT-SORT-Plus/commit/989ef5b06d8286d5658bcd031e68fa5bae575422)。
+- 公式（5-5）～（5-31）共27组；主要创新表达为（5-8）误差分解、（5-11）尺度敏感性、（5-15）留出验证集合、（5-17）残差度量、（5-24）候选可行域、（5-25）变换决策、（5-29）条件保护、（5-30）几何关联可行集合。
+- 5.4从式（5-32）、图5-8继续编号，合稿时统一核定。
+
+### 图件归档
+
+| 图号 | 图件 | 状态与来源 |
+| --- | --- | --- |
+| 图5-3 | RA-GMC自适应相机运动补偿与关联保护机制 | 研究者自绘 RA-GMC.jpg；本次未上传原图，保留图题占位 |
+| 图5-4 | [目标尺度与空间预测误差对几何关联的影响](05_tracking/figures/ra_gmc/fig5-4_scale_iou.svg) | 临时可编辑SVG，基于式（5-11）及上一轮8/16/24 px、水平偏移3 px的理论示例 |
+| 图5-5 | [基于空间分区的背景留出验证与可靠性评价原理](05_tracking/figures/ra_gmc/fig5-5_background_holdout.svg) | 临时可编辑SVG，4×4棋盘格、前景掩膜、奇数格验证源点、统一背景评价 |
+| 图5-6 | [基于残差改善与退化约束的自适应运动变换决策原理](05_tracking/figures/ra_gmc/fig5-6_transform_decision.svg) | 临时可编辑SVG，按上一轮交互默认原生SOF中位残差2 px固定为静态例，最小改善0.40 px、P80增量上限0.25 px，A/B/C为假设候选 |
+| 图5-7 | [基于正式预测与备用预测的双重几何一致性约束原理](05_tracking/figures/ra_gmc/fig5-7_dual_geometry.svg) | 临时可编辑SVG，两组假设框及可行集合交集，IoU按示意坐标计算 |
+
+四幅辅助图根据上一轮对话中的临时排版示意重建为独立SVG，而非导出交互控件截图；调整了排版及标注，以正文公式为准。图5-5保证示意验证源点位于奇数格，图5-6的可行域边界按公式计算，图5-7标注示意框的实际IoU。所有辅助图均为理论或机制示意，不是实测结果，尚非正式论文终版图件。已保留原研究素材库图件，不覆盖既有素材。
+
+### 研究依据与章节边界
+
+- 主要来源：[RA-GMC详细方法素材](../materials/02_method_G.md)、[背景验证](../modules/G/code/frozen_gmc.py)、[候选变换选择](../modules/G/code/gmc_variants.py)、[双重几何保护](../../experiments/vttiny_gmc/native_botsort_gmc_0030_fp_v1/guard.py)。
+- 留出分区针对学习式候选的拟合源点与验证源点；不宣称与原生SOF完全统计独立。背景支持不足时回退SOF，并不证明SOF可靠。经验阈值、原生KF、候选筛选条件、双重几何门控及备用投影均保持冻结实现。双重几何门不保证正确关联。
+- D2诊断为历史B配置下的同状态原生SOF补偿对照；具体统计、反事实例及消融放在5.7。长间隔联合保护R放在5.6；更完整的弱量测反馈与状态提交理论放在5.4。
+- 5.4承接5.3结尾：可靠空间预测不足以解决检测置信度退化引起的有效观测缺失，转入独立历史锚点约束下的弱观测续接。
+- 本次未重跑实验、未改算法代码。
+
+### 新增参考文献候选
+
+沿用上一轮临时编号；合稿时应再核对出版信息并统一编号。本次归档不重新检索出版元数据。
+
+| 临时编号 | 文献 |
+| --- | --- |
+| 文献6 | LUCAS B D, KANADE T. An Iterative Image Registration Technique with an Application to Stereo Vision[C]//IJCAI. 1981. |
+| 文献7 | DETONE D, MALISIEWICZ T, RABINOVICH A. SuperPoint: Self-Supervised Interest Point Detection and Description[C]//CVPR Workshops. 2018. |
+| 文献8 | LINDENBERGER P, SARLIN P E, POLLEFEYS M. LightGlue: Local Feature Matching at Light Speed[C]//ICCV. 2023: 17627–17638. |
+| 文献9 | FISCHLER M A, BOLLES R C. Random Sample Consensus: A Paradigm for Model Fitting with Applications to Image Analysis and Automated Cartography[J]. Communications of the ACM, 1981, 24(6): 381–395. |
 
